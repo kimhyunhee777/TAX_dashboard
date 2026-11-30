@@ -1,335 +1,5 @@
 [
   {
-    "id": "news-tax-law-revision-43c8c89d26359356",
-    "type": "news",
-    "topicId": "news-tax-law-revision",
-    "label": "이형일 부총리, 세법 개정안 관련 제안설명",
-    "topic": "세법개정안 뉴스",
-    "detectedAt": "2026-10-01T10:22:23+09:00",
-    "plainSummary": "이형일 부총리, 세법 개정안 관련 제안설명",
-    "source": "뉴시스",
-    "publishedAt": "2026-09-28T15:33:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0RjZKVUZXUjJIaHFhMkxQTnVla0hFM3JYeHFhaVJKa0JZR3BNVXZ4Q1l1cE14SkFndjlNMmdHQzFDRnhxRVU5R19sMzFiS0ltRkJtQTJJNTVkdmhhaVRoTjNENUdPTWNzaW5GRGU1cnRvREd1dGhyU9IBeEFVX3lxTFA0RjZKVUZXUjJIaHFhMkxQTnVla0hFM3JYeHFhaVJKa0JZR3BNVXZ4Q1l1cE14SkFndjlNMmdHQzFDRnhxRVU5R19sMzFiS0ltRkJtQTJJNTVkdmhhaVRoTjNENUdPTWNzaW5GRGU1cnRvREd1dGhyUw?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-ctpa-revision-6c35268a3c78f187",
-    "type": "news",
-    "topicId": "news-ctpa-revision",
-    "label": "조승래, 대기업 통합고용세액공제 기간 2년→3년 연장 추진",
-    "topic": "조세특례제한법 개정 뉴스",
-    "detectedAt": "2026-10-01T10:22:23+09:00",
-    "plainSummary": "조승래, 대기업 통합고용세액공제 기간 2년→3년 연장 추진",
-    "source": "sejungilbo.com",
-    "publishedAt": "2026-09-30T20:50:30+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vQmFTaWpqZGJaRjNfalFZenUyZTFBMVIxNmwtRkFiN2xJT3dld0dWNnhTRVJPTW5lZ08zSVpXdUZ3eFdVN1JvTXRLYmhBNVJtU2pURnJTeXIzSGRNdmFqLVRSRjBibVgySHl3Zg?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-ctpa-revision-bd59c8f6e4c67dc1",
-    "type": "news",
-    "topicId": "news-ctpa-revision",
-    "label": "김성범 의원, 농어업 세제지원 2030년까지 연장 추진",
-    "topic": "조세특례제한법 개정 뉴스",
-    "detectedAt": "2026-10-01T10:22:23+09:00",
-    "plainSummary": "김성범 의원, 농어업 세제지원 2030년까지 연장 추진",
-    "source": "축산신문",
-    "publishedAt": "2026-09-30T09:11:20+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rTFNSQzdpRmhzVXJZYWlSSzZuWEJ2VUZLTFBGU3pvTlZuT1JCUnZIeUtudkVLNmdnRUF3cHZTSm0zNmIzbTM1Z2tkLWNKa2JyUnhXWWN0bW9OclQwVl9nRlF2Q0RKMm8?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-ctpa-revision-a7c1cf17a6152c07",
-    "type": "news",
-    "topicId": "news-ctpa-revision",
-    "label": "김태규 의원, 중소기업 취업 청년 소득세 100% 감면 추진",
-    "topic": "조세특례제한법 개정 뉴스",
-    "detectedAt": "2026-10-01T10:22:23+09:00",
-    "plainSummary": "김태규 의원, 중소기업 취업 청년 소득세 100% 감면 추진",
-    "source": "iusm.co.kr",
-    "publishedAt": "2026-07-19T16:00:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE10eGFGQm5YeXJQVFZkSGpWOUN1dVVCeUxZLUVJbWRtU1o3d19LTnpZR2VTX2p3NGwzekc3ZGhhbVlDeDAtVHVhZmNXMXhjRWNkSkVyR193TXNiY2hkcS1ZNlkweXppak1kR3fSAW5BVV95cUxObHc4WFhXTWQxdUNSMTJ4b0FDeVowSlc1bHZ6aHpuOUlyakI0SVVoRkpJcm5uZzJvdHRpN2VtR0J3Z0x0N19wWThfRXpYT0hqZXk4b0JqRldLQ2lnX2xIOXJpVGEweFAzaVN0akJiQQ?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-invest-credit-a7f29b0a341520e5",
-    "type": "news",
-    "topicId": "news-invest-credit",
-    "label": "세로형 화면에 어울리는지 보는 크롬 게임 포키 모바일 구성",
-    "topic": "통합투자세액공제 뉴스",
-    "detectedAt": "2026-10-01T10:22:23+09:00",
-    "plainSummary": "세로형 화면에 어울리는지 보는 크롬 게임 포키 모바일 구성",
-    "source": "calgaryroughnecks.com",
-    "publishedAt": "2026-10-01T05:25:47+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaEpid09HRmNWX3l4ZDd5TWw0Q0dMVmhlcXMyeWZITE1DMURtSUNKSkQtZnZwNHFMTW5WSFJMQmNVay1LYktXZHZsai1aQ015QmpPVlAycGRHQjUteURNRkZ3RlBGdmhTUUpPem9aWkhETktvOXVBemxTSk1wRFloOHlFMWh1SGFvRGtmTGpKZ1N1bDI0a1RnYjk0NlZMRDhhaENKTUwxdklNUDNaaGZ2TURCVGNXaFM3R2FUem1ZS1R5MGRQdGMwSGpmRW1qNzUxMzZxOUFHYmNENlJJ?oc=5",
-    "tags": [
-      "통합투자세액공제"
-    ]
-  },
-  {
-    "id": "news-rnd-credit-37fc8905e2ac8754",
-    "type": "news",
-    "topicId": "news-rnd-credit",
-    "label": "R&D 세액공제 우대기술 157개→284개…지원 대상 정비는 제자리",
-    "topic": "연구개발 세액공제 뉴스",
-    "detectedAt": "2026-10-01T10:22:23+09:00",
-    "plainSummary": "R&D 세액공제 우대기술 157개→284개…지원 대상 정비는 제자리",
-    "source": "헤럴드경제",
-    "publishedAt": "2026-09-24T06:00:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mOC04bzBDOUtGb0xTRVMtU3dGNEtTTF9jcFhtMjE1cjRaQXdUTXlzVEh4bnl5eU4zUHMxcGQ2aUJBcTF1ejk0YnNYQnJoRlpTSVA0eGpR?oc=5",
-    "tags": [
-      "연구인력개발비세액공제"
-    ]
-  },
-  {
-    "id": "news-rnd-credit-09566b008194c635",
-    "type": "news",
-    "topicId": "news-rnd-credit",
-    "label": "이노비즈기업, 국세청에 R&D 세액공제 기준 명확화·세무조사 부담 완화 건의",
-    "topic": "연구개발 세액공제 뉴스",
-    "detectedAt": "2026-10-01T10:22:23+09:00",
-    "plainSummary": "이노비즈기업, 국세청에 R&D 세액공제 기준 명확화·세무조사 부담 완화 건의",
-    "source": "v.daum.net",
-    "publishedAt": "2026-09-15T16:00:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE41VFJkYm1Cc3I2M3hpTW9rY3FveGtRbU9YZDE4cklwek4zcEwydjlvNkdCa20weDdaQk5fNWkzQkg0WTVEeWc?oc=5",
-    "tags": [
-      "연구인력개발비세액공제"
-    ]
-  },
-  {
-    "id": "news-honest-report-990a952c22d5795a",
-    "type": "news",
-    "topicId": "news-honest-report",
-    "label": "[전문가 칼럼] 관세 성실신고 확인제도, ‘반쪽 인센티브’로는 안착하기 어렵다",
-    "topic": "성실신고 확인비용 뉴스",
-    "detectedAt": "2026-10-01T10:22:23+09:00",
-    "plainSummary": "[전문가 칼럼] 관세 성실신고 확인제도, ‘반쪽 인센티브’로는 안착하기 어렵다",
-    "source": "조세금융신문",
-    "publishedAt": "2026-09-30T11:33:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1qMG90cjNBTXkwTXFSTlZQWjhrNzh1UnhSenJXUk8yNTRkSUZvSGVQblRfMEF5MlF0TVo1Skh4d1FQUmEyYWk2Zkx0dlhJck1aQzRxM3pxcG9kc2hJeW1zZ0dDRQ?oc=5",
-    "tags": [
-      "성실신고확인비용세액공제"
-    ]
-  },
-  {
-    "id": "news-construction-5f267e6d4c5b0f5b",
-    "type": "news",
-    "topicId": "news-construction",
-    "label": "“세제개편에도 건설주 영향 제한적…지방 부동산은 수혜 기대”-키움",
-    "topic": "건설업 세제 뉴스",
-    "detectedAt": "2026-10-01T10:22:23+09:00",
-    "plainSummary": "“세제개편에도 건설주 영향 제한적…지방 부동산은 수혜 기대”-키움",
-    "source": "마켓인",
-    "publishedAt": "2026-08-04T16:00:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52MVBsdGFLbWVLcm93NU9qS05LUzBuRDNSVFN5WklFTWhZR0NFN2ZhVUtqMXVRWnlTWkpJUi1YbXoxeUhqeFRLdlctWTF6ZTJncjFzTVR6bHVhQWpJQ3pPRGpvc2VHR1JrdHJPTVM1Nml6aG8?oc=5",
-    "tags": [
-      "construction"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-6abae05be6517670",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "수은, 5년간 장애인 고용부담금 10억3천만원…의무고용률 밑돌아",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-10-01T10:22:23+09:00",
-    "plainSummary": "수은, 5년간 장애인 고용부담금 10억3천만원…의무고용률 밑돌아",
-    "source": "yna.co.kr",
-    "publishedAt": "2026-10-01T05:54:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SMXd4V2pRQVl3cjdJQ093eHBsTGFxcVJzOFZFUDRlQXFvNnRMMmI1b3dyaEhDQ1FyTWttT25jODM3TFY2NjZWVnFMeVJXY1lrRkpDNUxveno4VFJIVUQyZNIBYEFVX3lxTE5SMXd4V2pRQVl3cjdJQ093eHBsTGFxcVJzOFZFUDRlQXFvNnRMMmI1b3dyaEhDQ1FyTWttT25jODM3TFY2NjZWVnFMeVJXY1lrRkpDNUxveno4VFJIVUQyZA?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-cc8c689231497f62",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "수은, 5년간 장애인 고용부담금 10억3천만원…의무고용률 밑돌아",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-10-01T10:22:23+09:00",
-    "plainSummary": "수은, 5년간 장애인 고용부담금 10억3천만원…의무고용률 밑돌아",
-    "source": "v.daum.net",
-    "publishedAt": "2026-10-01T05:56:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0yRkRwMlZUZG9QZDhpVnZBUGd6WnloeHZfQnlnOHRYQjhNa0JReU42bExReGphamhiNU1xYl9sZi1LbVZFSnc?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-315123dd767dc32e",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "삼성전자, 장애인고용부담금 3년간 634억…\"부담금으로 고용 대신\"",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-10-01T10:22:23+09:00",
-    "plainSummary": "삼성전자, 장애인고용부담금 3년간 634억…\"부담금으로 고용 대신\"",
-    "source": "뉴스1",
-    "publishedAt": "2026-09-30T16:12:58+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PLWNIeF80QWN5aXRjQkhTcmhUNFNyUjZVbVVJT0hmcDZOdWdPVGtUWmxqWlAwcDB5Z2wxS29qMWF5MTBaRG4zUGEtaEVCQl9GcDdxQUFsbS1OQdIBX0FVX3lxTE9RRGtZd0t2Nm91N016UTA2U1lST1ZtRWw2NjNUUl9SanJma3paa2NPdm44cWpBNjhCcFJFRTJ4Rzk2WnBOeUMzcHVaNVV4bUdhZy1IbkRwV2JKSHJSdUlr?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-a3a5fbd94feb9c5c",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "의무 고용률 못 채운 금융권...장애인 고용 대신 부담금 납부",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-10-01T10:22:23+09:00",
-    "plainSummary": "의무 고용률 못 채운 금융권...장애인 고용 대신 부담금 납부",
-    "source": "청년일보",
-    "publishedAt": "2026-10-01T08:44:26+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE91WlN5UlY4LU9xeUFla3h3U21saHBBTktYSzQzaGFES2dkSDFkQkRBamU3VGpXa0xjQWR1QVZ3ZXhtZTRBZEV5LXB0a3N0blJXRVVOVHVGelVOZk9CdGk0Mm5XZWFNT0tpbVE?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-7847f85aa9674487",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "[인식개선&ESG]부담금 낼 바엔 일자리 만든다…대기업 자회사형 표준사업장 확산:장애인인식개선신문",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-10-01T10:22:23+09:00",
-    "plainSummary": "[인식개선&ESG]부담금 낼 바엔 일자리 만든다…대기업 자회사형 표준사업장 확산:장애인인식개선신문",
-    "source": "장애인인식개선신문",
-    "publishedAt": "2026-09-30T20:41:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2clNUMlE2MEtKdmxMR1pWVlUtNzNYUk5RRlNjYnFEdzBuMHdoRmY4ZmhzN1JrZjUyTXBSSDZWel8tRHdGTVA2TWhtNWZaWW_SAV9BVV95cUxNQzhHX20xT3lQMktBSVc1V2JidkJOdXI3bjdWWjRIcXZ1RTkxNFl2ODlnT3YzaGNUS1BqMWtQZjRsalZNRjF2eWFJbzV1M1J3M253Y0x0LWUxeWREYmZHVQ?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-f1dd5d01b046373c",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "김기현 의원, ＂대기업 장애인 고용 외면＂… 삼성전자 3년간 부담금 634억",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-10-01T10:22:23+09:00",
-    "plainSummary": "김기현 의원, ＂대기업 장애인 고용 외면＂… 삼성전자 3년간 부담금 634억",
-    "source": "울산종합일보",
-    "publishedAt": "2026-09-30T17:55:11+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBQNEFhOGVDNmFWejZCOE51TldMY1NPenZ0bjZaX1Ezc1ExdHpvZjVnU0gzQlRITVljUHBlanRDYm5XZTBDTUdlWFRIeERJQUVQR0xBenBPREItUGdOZ1dNdDdSUG9xN055OUVUeVlB?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-88fff3a4b497e0c5",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "경북교육청 '장애인 고용률' 5%…법정 기준보다 1.2%p↑",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-10-01T10:22:23+09:00",
-    "plainSummary": "경북교육청 '장애인 고용률' 5%…법정 기준보다 1.2%p↑",
-    "source": "뉴시스",
-    "publishedAt": "2026-10-01T10:12:52+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DQy0tN3NXWG1FcmZrekxDN09IcUV4NHRLenJ6bWYtakVTQkRiZzZ1b3lGSS1WalZmWllobFotV1B5RlVKbElMZVB3b1BweTFiSGZtODFZcWlJVE91V0pOcdIBeEFVX3lxTFBGVmROa3BoMjdwX3hRZENwbW1qUDZudFNCbXdYbVFEWWx6a2d5TXZNVngwT0FSYkVFdFBtdUtiV3dJT3QwX3d6WmY2WWllbzBoY1ZZdmMtOTFrbWN5aHdpa2VZNmh2b3VubmxSYk9pdFNoXzc2NTRTaA?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-bae305f51913844f",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "\"사람 뽑는 대신 634억 냈다?\"…삼성전자에 무슨 일이",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-10-01T10:22:23+09:00",
-    "plainSummary": "\"사람 뽑는 대신 634억 냈다?\"…삼성전자에 무슨 일이",
-    "source": "한국경제",
-    "publishedAt": "2026-09-30T16:51:05+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE05aWx1V2xOS1R6Q0x3YU0wTHhwYVBpRElFQlN1eGtxUVBxeWdsYlpFOGdnNi1kdzB1cHB1azNKamMyd2VtaG5TbGQ0c2txa1F1Y2RnelRoSk9jUQ?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-864b50b0bee63d53",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "논산시, 장애인표준사업장 구매 연계 고용부담금 감면 확대 건의",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-10-01T10:22:23+09:00",
-    "plainSummary": "논산시, 장애인표준사업장 구매 연계 고용부담금 감면 확대 건의",
-    "source": "한국장애인신문",
-    "publishedAt": "2026-09-30T17:41:46+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1XendZT2Fxak9jQml3b0NPcktVQVVBLWdQZ0k0am9GcnkwcGhvdXJ5c2VvSV9qYUYzM1hGR0JkLWxsNnFaTS1QRjBFUHVwWV9SdzdSY3M0M0gxVWNvUGdqVkpFY3lsbEFBdjlXUHExeWxBVzRGUUHSAXhBVV95cUxPbGFEYW5ubzBNRkVlWnl4ZDkzRHgzcER1X0Q2VVFuYk92aG8yOEdmLXp5RG02bERfZWllTHlDVjVrMnN1czJsXzlTYWxIbjJPSTJJTktzZGY2VVFjQnJHTXFsWTdBenZ6VE9feENmUU9Qb0FNRWxCak8?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-dc2a72636df51c9b",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "금융권 장애인고용률 줄줄이 '의무 미달'…3년간 부담금 1천억원",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-10-01T10:22:23+09:00",
-    "plainSummary": "금융권 장애인고용률 줄줄이 '의무 미달'…3년간 부담금 1천억원",
-    "source": "yna.co.kr",
-    "publishedAt": "2026-10-01T05:54:01+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0VUpMX243VEh6QmdxQ0dPQVI1Y3lNTm5aR0xRZ2lmOEM4LVNJdTdFOHpGZkZlXzh3dG1DUTdDNkViTmFvS3dEejNsdnRsX0U2T09IcUlFVWlMYm8?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-24828420f7b23889",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "장애인 고용부담금 내던 경북교육청의 반전…고용률 5%, 법정기준 훌쩍 넘었다",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-10-01T10:22:23+09:00",
-    "plainSummary": "장애인 고용부담금 내던 경북교육청의 반전…고용률 5%, 법정기준 훌쩍 넘었다",
-    "source": "v.daum.net",
-    "publishedAt": "2026-10-01T10:12:31+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBRSFMycllPSC1zYzFDMnlsMV94S2lRakNPN1ZpTV9tMV9OUHlMRXBLemdacWlER1F6YUhfSTJuTGlkdzNISFN2N0VBOVRuS1U?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-interest-nondeductible-91846c2586d03833",
-    "type": "news",
-    "topicId": "news-interest-nondeductible",
-    "label": "[절세톡톡] 초과인출금 이자, 이자비용이 필요경비로 인정이 안된다구요?",
-    "topic": "지급이자 손금불산입 뉴스",
-    "detectedAt": "2026-10-01T10:22:23+09:00",
-    "plainSummary": "[절세톡톡] 초과인출금 이자, 이자비용이 필요경비로 인정이 안된다구요?",
-    "source": "세정일보",
-    "publishedAt": "2026-06-29T16:00:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFByZ1dmWnZhblBZa0hUWXR6MFVqaGRPbGZXTzJOWklsQXpoSUt3akFjMnB0ZnFpV083NUNpTFlHZDI1R2cweU53Z3ZsTkpwRnd6MkN1QmVYWTAtRXludC05YW1hZzdqMHRCWTRoLQ?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-asset-loss-f27e6c817aec42da",
-    "type": "news",
-    "topicId": "news-asset-loss",
-    "label": "유효기간 지난 의약품도 재고로…제약업계 재고자산 회계 관행 '경고등'",
-    "topic": "자산평가손실 뉴스",
-    "detectedAt": "2026-10-01T10:22:23+09:00",
-    "plainSummary": "유효기간 지난 의약품도 재고로…제약업계 재고자산 회계 관행 '경고등'",
-    "source": "녹색경제신문",
-    "publishedAt": "2026-10-01T09:56:15+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84MF9wQ1FxMlg2anUzbDlRUXNDemNqUElMTGhTcExONHFKNTctRC0yTVBRN0hlLXlKWU52R05zLXBucFItWElzRlZTQkpBcVJuZnludWFzdG1GZWhxWDlYQTMySFlaVEFz?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
     "id": "news-ctpa-revision-a2b1e1b97f1d0134",
     "type": "news",
     "topicId": "news-ctpa-revision",
@@ -16265,6 +15935,171 @@
     "source": "한국보험신문",
     "publishedAt": "2026-11-23T00:00:00+09:00",
     "articleUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6MjNQOW1mcHJORW1HMDY4d01CbEFPYUdWWDA3Q24zRHhSbjRZU2dnTjYtODA5VHpjaFJacEwtWWhLaUFQbU14ZGtiOUROSEg1MnVsdWVKM0twRUstdm1IWkpIVi1XV3k2cE5n0gFvQVVfeXFMTXRLekJNUVczYnVRa0RCdEhMOFEwRWQtOHFOVjczeGhPWDlTZGxBamtidWx4b2d6V0syYXVNdGQ3c3E5WWQzRXFtd1h2VDA5M3owUnhCRzJxT1Ezb2tEM3hpQlZFc0tZUGVZaWp0N2FV?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-07556c52fb8c0625",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "野의원모임 \"부동산 세법개정안 수정해야…총선 연계 안돼\"",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2026-11-30T12:27:27+09:00",
+    "plainSummary": "野의원모임 \"부동산 세법개정안 수정해야…총선 연계 안돼\"",
+    "source": "연합뉴스 한민족센터",
+    "publishedAt": "2026-11-23T10:54:25+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85czNZMmM5b1ZCa0k0cDgyYXJnbVdKenlraV9kMkVUa3dCbS1sZWFmX1NvRHloRjdtdlIxWDlvZTZzZHFxZ21zQ0hzYTlmTVA5MkFrejF1NUJNbjdoRFNyajlRYUxOc1FldVZBcV9QRHRxYWtM?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-ctpa-revision-dec8dcd031464ecb",
+    "type": "news",
+    "topicId": "news-ctpa-revision",
+    "label": "장애인 표준사업장 세액감면 한도 산정 시 상시근로자 기준 완화 추진",
+    "topic": "조세특례제한법 개정 뉴스",
+    "detectedAt": "2026-11-30T12:27:27+09:00",
+    "plainSummary": "장애인 표준사업장 세액감면 한도 산정 시 상시근로자 기준 완화 추진",
+    "source": "에이블뉴스",
+    "publishedAt": "2026-11-30T11:06:05+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE56aDBxcEFmZkVZVWlDZ3M3RkxuZTRNWWY2dGN6WTlCZ0owS3Z2ejN3bzFzUWNGaVU2QnZNU1VYeTRUSFJuaDRYLTEzRXVkaWhjc0t6Yjg0VGo1QW9GNXc0VkdMSWF1eGxWOWNsLTl30gFyQVVfeXFMTXpmT3NpTnVrLVlCdmVWZXBSdWpHcGNBTjlFaG00c0V3QzZhU29UT29Cc28yRWN0eWJiN21xYmxQTFVqejNHZ3NjSHFCcHl6VGFSUmRYQTNXeUI1N3dZU2o3dkpmM2dlcFZGQkZRa0Zpdm1R?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-ctpa-revision-680a3a336b58e2bc",
+    "type": "news",
+    "topicId": "news-ctpa-revision",
+    "label": "김예지 의원, 장애인 표준사업장 세제혜택 확대 추진…조세특례제한법 개정안 발의",
+    "topic": "조세특례제한법 개정 뉴스",
+    "detectedAt": "2026-11-30T12:27:27+09:00",
+    "plainSummary": "김예지 의원, 장애인 표준사업장 세제혜택 확대 추진…조세특례제한법 개정안 발의",
+    "source": "세계뉴스통신",
+    "publishedAt": "2026-11-30T10:50:49+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBldnRMbUM3bE9nQnRHZTdRbVdOSTFWTzgzNHdYZlpTeWhUVVBlUWo2WFFXYlA3bElnRTNUZzFoSUJtbVZ6Y3B3RUw0dHp2Y2o0NXJ2RkNQdFdtekxIdXRNcHBIWWNkQm5PNU9SZm5ILVJiQ050?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-ctpa-revision-96dc3cd26a0f0b39",
+    "type": "news",
+    "topicId": "news-ctpa-revision",
+    "label": "김예지 의원, 장애인 표준사업장 세제지원 확대 추진…“3개월 이상 근무한 장애인 고용 실적 반영”",
+    "topic": "조세특례제한법 개정 뉴스",
+    "detectedAt": "2026-11-30T12:27:27+09:00",
+    "plainSummary": "김예지 의원, 장애인 표준사업장 세제지원 확대 추진…“3개월 이상 근무한 장애인 고용 실적 반영”",
+    "source": "월드장애인사랑뉴스",
+    "publishedAt": "2026-11-30T11:33:49+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8zSGl3MC1nemsxY3JSdzVmM1Q0RXJhWWlTRFJZSWstMnBLSFhCbFRFZ3FWUXZvTjhKbGhSYkJvdFBZekRDc1FFbEtwRUFxZmg1ZG1NTzJpcklpQTJoSHdJOW5wLU9oMGQtUlY2M2Zkdw?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-rnd-credit-980f798805219334",
+    "type": "news",
+    "topicId": "news-rnd-credit",
+    "label": "[쟁점 예규] 연구개발비 공제는 실질적인 연구수행 책임·결과로 판단",
+    "topic": "연구개발 세액공제 뉴스",
+    "detectedAt": "2026-11-30T12:27:27+09:00",
+    "plainSummary": "[쟁점 예규] 연구개발비 공제는 실질적인 연구수행 책임·결과로 판단",
+    "source": "Daily NTN",
+    "publishedAt": "2021-03-09T17:00:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CWUFFUnR4MU5vQWQ5T0tMQlVINmFxNTc4cng0TzI3Umw1eDNNRDl5eVQ0d1lNYkVFRVVodlpyVVBHQ1VLV0ZyWjNhUVVFelE4b0Z3OW5PQWFCb1F3UnRGRlZocEE1YnVnc2c?oc=5",
+    "tags": [
+      "연구인력개발비세액공제"
+    ]
+  },
+  {
+    "id": "news-provisional-payment-b43ea317e6f794d2",
+    "type": "news",
+    "topicId": "news-provisional-payment",
+    "label": "[참고] 법인세 주요 신고내용 확인 추징 사례",
+    "topic": "가지급금 인정이자 뉴스",
+    "detectedAt": "2026-11-30T12:27:27+09:00",
+    "plainSummary": "[참고] 법인세 주요 신고내용 확인 추징 사례",
+    "source": "조세플러스",
+    "publishedAt": "2023-02-27T17:00:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44Vk9mV3dxWkRjNGttRHdra3l1cnRmMHlDMU9ZOEloZXFiRm85UnMwMENJTndfS0pLUjRtTmQzamRJNm1GbHktb3BRZ0lCT21uZWFYU1VObHDSAVNBVV95cUxOUG9OXzROX0R6WDBQbmJ1dFBhZGFSdDc0UWhZQlNmUm9zbi16cFdnOXRpNUptZTdROVM2aHY4b1FrX19GbTgwM0oyUlU0SEtMTFRzWQ?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-asset-loss-097f4bec05d41879",
+    "type": "news",
+    "topicId": "news-asset-loss",
+    "label": "재고자산 뜻과 평가·관리 기준, 회계·세무에서 꼭 알아야 할 내용",
+    "topic": "자산평가손실 뉴스",
+    "detectedAt": "2026-11-30T12:27:27+09:00",
+    "plainSummary": "재고자산 뜻과 평가·관리 기준, 회계·세무에서 꼭 알아야 할 내용",
+    "source": "스페셜타임스",
+    "publishedAt": "2026-11-30T07:02:54+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aeGZ4bEl5Ul9uMDF1ZHpQaUh1a3NBNklWeTlIOWRXTDd4bXA4Rm5yc1ZYN3JjOUg4MmFxd1RRaXpIaUVKb2RWT0cwdWt3ZWRKYWNlUTBOQVR6Y0RPbkQ1aEdqNFl2WWxUX1JsVXFDUWdnNms?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-asset-loss-bb4d904eb865fb3a",
+    "type": "news",
+    "topicId": "news-asset-loss",
+    "label": "현대해상, 대체투자 평가손실 1400억…대응카드는 '대출형 자산'",
+    "topic": "자산평가손실 뉴스",
+    "detectedAt": "2026-11-30T12:27:27+09:00",
+    "plainSummary": "현대해상, 대체투자 평가손실 1400억…대응카드는 '대출형 자산'",
+    "source": "블로터",
+    "publishedAt": "2026-11-24T16:03:31+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9feWhmTTc1bHVFY0lDTGstck1xVDM1RVJTVTFteTNCdjFRQUtWMTY1Q0FCZzJKT3ZjS05qekNwYjRxNDRBUHo5aHZSUDhockZvam5WSEhLdWNraThKTkEwMFJiX2pGVkNf0gFsQVVfeXFMT3VZUl9URngtLVBQZV9HNHJSd1M5czl0N0hieXBkQ0docDdKWnVweDFwUXJxbWlBejNxQ2dfZWFmcXNXNTI1MUdWbElnRHk2c1MtQ0VQcmFSS0g4MUYxOEpjVUZGcHpXTGM2Nm15?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-input-vat-denial-f61357b6de3c81a8",
+    "type": "news",
+    "topicId": "news-input-vat-denial",
+    "label": "조세심판원, 실물거래 있어도 공급자 다른 세금계산서면 선의·무과실 입증 없인 매입세액 불공제",
+    "topic": "매입세액불공제 뉴스",
+    "detectedAt": "2026-11-30T12:27:27+09:00",
+    "plainSummary": "조세심판원, 실물거래 있어도 공급자 다른 세금계산서면 선의·무과실 입증 없인 매입세액 불공제",
+    "source": "아주로앤피",
+    "publishedAt": "2026-09-23T16:00:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVeE1lNjlnMzVuQXFGM0dPX1pUNWRPS3JzNThiVWJFd0JmWTNSVENwd3YwN2tjRkRFcW9ncXdrdXBvR0dEc0syTE9DZHNfTktZTkJ4NmlLbTRpdw?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-wrongful-calc-b20e4fcfbdbb26be",
+    "type": "news",
+    "topicId": "news-wrongful-calc",
+    "label": "이상준의 세금이야기 (19) 부당행위계산의 부인",
+    "topic": "부당행위계산부인 뉴스",
+    "detectedAt": "2026-11-30T12:27:27+09:00",
+    "plainSummary": "이상준의 세금이야기 (19) 부당행위계산의 부인",
+    "source": "경남신문",
+    "publishedAt": "2019-11-13T17:00:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE91bW5DWHowLTc5QUFBRWJqOVFCeTNKNlEzdDY4Q2hGZ0UtVGdnWXF1cUQtSlZycElFMDl2NGp2ak1YSnUweTJNVmZjV0ttMzNDNHkxX3FSSWtia0ZWY2JIS1hVcE1JcmZBWjlr?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-wrongful-calc-aab2155d86dd6f64",
+    "type": "news",
+    "topicId": "news-wrongful-calc",
+    "label": "[김종관 세무사의 조세불복 인용과 기각차이]",
+    "topic": "부당행위계산부인 뉴스",
+    "detectedAt": "2026-11-30T12:27:27+09:00",
+    "plainSummary": "[김종관 세무사의 조세불복 인용과 기각차이]",
+    "source": "www.intn.co.kr",
+    "publishedAt": "2014-11-11T17:00:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14dFVWTlh0OEowbVZfU0NJeGRicnpaa1dKQjhONWNMZ2hwQklFMlhzZXVZTkxoYTNlczlKLVhEZEkxazdVSEFsdi0xMDFxLWozNzU3WmhDT1Z1VGpUbXJzVERjaDJoeWxH?oc=5",
     "tags": [
       "전체"
     ]
