@@ -1,395 +1,5 @@
 [
   {
-    "id": "news-ctpa-revision-a2b1e1b97f1d0134",
-    "type": "news",
-    "topicId": "news-ctpa-revision",
-    "label": "어기구 의원, 철강산업 '조세특례제한법' 개정안 대표발의",
-    "topic": "조세특례제한법 개정 뉴스",
-    "detectedAt": "2026-10-02T10:42:16+09:00",
-    "plainSummary": "어기구 의원, 철강산업 '조세특례제한법' 개정안 대표발의",
-    "source": "v.daum.net",
-    "publishedAt": "2026-10-02T10:28:12+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55T2s5eUNaaGtkUGdvbmtNNV9JVnEzVjN4Y25Lb09QRVhlOEZFcHBwWWFkMEhKSGxZOGtDMUdRWGNFTTFtdWVFb21YMHZqTEk?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-ctpa-revision-30b564e252136b77",
-    "type": "news",
-    "topicId": "news-ctpa-revision",
-    "label": "어기구 의원, 철강 국내생산 세액공제 추진..조특법 개정안 발의",
-    "topic": "조세특례제한법 개정 뉴스",
-    "detectedAt": "2026-10-02T10:42:16+09:00",
-    "plainSummary": "어기구 의원, 철강 국내생산 세액공제 추진..조특법 개정안 발의",
-    "source": "idjnews.kr",
-    "publishedAt": "2026-10-02T08:49:51+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE02elk4SWk0Q0RLYnlPV1pMNVFYeUJRdS1ONUFpOThlTDR3YmhWalEtOUFBWlJNMzdMb0tDSjNUWmJqM0FTNVRWQ1BSaVhwdVdBaWJQS3RCVmlJaFhsQVN6T01lVUhxMDR3?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-ctpa-revision-aa38e36dafe757c3",
-    "type": "news",
-    "topicId": "news-ctpa-revision",
-    "label": "철강協 “생산세액공제 ‘철강’ 포함 발의法, 전폭 환영\"…어기구 의원 개정안에 화답",
-    "topic": "조세특례제한법 개정 뉴스",
-    "detectedAt": "2026-10-02T10:42:16+09:00",
-    "plainSummary": "철강協 “생산세액공제 ‘철강’ 포함 발의法, 전폭 환영\"…어기구 의원 개정안에 화답",
-    "source": "철강금속신문",
-    "publishedAt": "2026-10-02T10:28:15+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hbFl3NVJ4S1h2Z1ZiMnVhQkhEd1JiTmRRVzdJVmxoN28zWWg4VlNTdlhxTVUzbDAtRVh0dUxFUVMzUzQxQkNjMV9tZnllZXlUVTM5WFVMQlVRQkI4Qk5XN0RqZTk3YjFsWEE?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-ctpa-revision-d0be6c74b532aa3f",
-    "type": "news",
-    "topicId": "news-ctpa-revision",
-    "label": "한국철강협회, ‘국내생산세액공제’ 철강 추가 법안 발의 환영",
-    "topic": "조세특례제한법 개정 뉴스",
-    "detectedAt": "2026-10-02T10:42:16+09:00",
-    "plainSummary": "한국철강협회, ‘국내생산세액공제’ 철강 추가 법안 발의 환영",
-    "source": "페로타임즈",
-    "publishedAt": "2026-10-02T09:58:49+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsVXF0UENWRC0zTWJvU0t6QlJ4V2JRb3JzdUotT0VKcnNJdS1NTEpLUjZRQW1mdkNkaF81bDRXQXJvV0RZNFpacm9FU3hCREZMRU45Z2liXzJSc2Z0TmlmWGl5RURENll0dlN3WQ?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-ctpa-revision-c0e7d58d77b066ad",
-    "type": "news",
-    "topicId": "news-ctpa-revision",
-    "label": "조승래 의원, 취약계층 고용·첨단인재 확보 위한 ‘조세특례제한법’ 개정안 2건 발의",
-    "topic": "조세특례제한법 개정 뉴스",
-    "detectedAt": "2026-10-02T10:42:16+09:00",
-    "plainSummary": "조승래 의원, 취약계층 고용·첨단인재 확보 위한 ‘조세특례제한법’ 개정안 2건 발의",
-    "source": "중부매일",
-    "publishedAt": "2026-10-01T15:56:37+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0zQnZWYnRZamY0R2NORUpCeVZTd1FqRTM3N2VrZ2FwTUlUcXd3V3p6dDlILS1VRFZRalFMWTl4WUQydkNsaXUyOWFJZ1lqT0tVRXlCbE84T1JmRWZxdkJUTHJMWlJ3ekFsd2ZJZDlR0gFuQVVfeXFMTTNCdlZidFlqZjRHY05FSkJ5VlN3UWpFMzc3ZWtnYXBNSVRxd3dXenp0OUgtLVVEVlFqUUxZOXhZRDJ2Q2xpdTI5YUlnWWpPS1VFeUJsTzhPUmZFZnF2QlRMckxaUnd6QWx3ZklkOVE?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-ctpa-revision-9d82b87980b83879",
-    "type": "news",
-    "topicId": "news-ctpa-revision",
-    "label": "조승래 의원, 첨단산업 인재 확보·취약계층 고용 확대 위한 「조세특례제한법」 개정안 2건 대표발의",
-    "topic": "조세특례제한법 개정 뉴스",
-    "detectedAt": "2026-10-02T10:42:16+09:00",
-    "plainSummary": "조승래 의원, 첨단산업 인재 확보·취약계층 고용 확대 위한 「조세특례제한법」 개정안 2건 대표발의",
-    "source": "모빅경제",
-    "publishedAt": "2026-10-02T09:48:01+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1UODN2empUb1lVcU5rNWNUakdaRU5SdFU4R3I0U0dKazhvcWEteUxaREdqdHlhUWpvZGwzMXJRcHE5QWlwUlVFS05lakZkT2dYVG1xS3pva1RNczA1QmZDYjgzX2xoSzlqQ29YMXBjaUI?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-ctpa-revision-7d80968401b14c94",
-    "type": "news",
-    "topicId": "news-ctpa-revision",
-    "label": "어기구 의원, ‘철강 국내생산 세액공제’ 추진",
-    "topic": "조세특례제한법 개정 뉴스",
-    "detectedAt": "2026-10-02T10:42:16+09:00",
-    "plainSummary": "어기구 의원, ‘철강 국내생산 세액공제’ 추진",
-    "source": "megaccnews.com",
-    "publishedAt": "2026-10-02T07:26:53+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5FZmVNelBOUm9iS2dGVmVpazlDSmlMTkJwVE9SellkbXdyWXk1QXRxUVc3MXRuajQxTFBVWXRJc2ptX0lZMzRqcVFkNXVYc1hIdFhWUkUzRzFVQzRHdUhqLTdxblZkbVpyRWNv?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-ctpa-revision-d62329da89fcdb1e",
-    "type": "news",
-    "topicId": "news-ctpa-revision",
-    "label": "배터리 양극재도 세제 혜택 추진...조세특례제한법 시행령 개정",
-    "topic": "조세특례제한법 개정 뉴스",
-    "detectedAt": "2026-10-02T10:42:16+09:00",
-    "plainSummary": "배터리 양극재도 세제 혜택 추진...조세특례제한법 시행령 개정",
-    "source": "데일리뉴스",
-    "publishedAt": "2026-10-01T05:16:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMimANBVV95cUxPVmJkd3dBTHE1OXdwU25tX01iVzFfRHBrNThGMURjWmFuMHEyZExYRERwZ01rQURMN3JkWF9ST3Mtc3FETUxHMXBrQkxRRWZHRHh6SjV6Qnh1RkRhTE9Ocmg3TDd0c254M3J2WThKOXM1SFZnVEhHLWd6NUlNQV8tdWVfb0pPd3B6b0daV1VkdUdfTkgxczBaUXVCb2FpbDBNUll6OFN1clRLaGhzbHRYdGtKLU1BeFFXNjRFYkJjWXZsQ1RTZkNUNGRpaDI3ZE9UM3dYc1V2Ti04RmpiMzJBN2kxeWpEaVMxZWh3eDFvREt6MndKdnVVbzNIc2QyNFVEWVc1R0RGMkFHRl96N1dneGlobGFSaThqT004OEJyTTRUNFlGRjJReHN1aGFDTC1KWlNtRGotX2dra1dsVFdySDhJeWMwY0p1QTB3amViZ2xlS1FibzZnSGJILXgyUjFFVVZuZXZBNUNLa29KTXN6QTZlX0FNc3piRmJoWUVVVlJ5V2N3cWs3YjVSbFJzOVA0U09kNkI0bEM?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-ctpa-revision-465625132950d8a6",
-    "type": "news",
-    "topicId": "news-ctpa-revision",
-    "label": "김성범 의원, 농어업인 세제 지원 2030년까지 연장 추진",
-    "topic": "조세특례제한법 개정 뉴스",
-    "detectedAt": "2026-10-02T10:42:16+09:00",
-    "plainSummary": "김성범 의원, 농어업인 세제 지원 2030년까지 연장 추진",
-    "source": "jejunews.com",
-    "publishedAt": "2026-09-27T16:37:16+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBEaGVDZlViQ1VIQ1EwZ1I1QXZVOXBDc21RcWdhdmltTXVKUmtaOGxNeEhZaElvNDgtaEtVOU9OMDQxTXA3OC04WVVhcWhKcVlranNkYThwOVZkODJkX19ZVkhXVHM0SjhERWlERA?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-corp-tax-revision-9c1f4dea3824c633",
-    "type": "news",
-    "topicId": "news-corp-tax-revision",
-    "label": "추미애 지사 발품 판 ‘법인세 5% 지방 배분’… 국회 입법 첫발",
-    "topic": "법인세법 개정 뉴스",
-    "detectedAt": "2026-10-02T10:42:16+09:00",
-    "plainSummary": "추미애 지사 발품 판 ‘법인세 5% 지방 배분’… 국회 입법 첫발",
-    "source": "kihoilbo.co.kr",
-    "publishedAt": "2026-10-02T01:16:36+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uVmhxVXhnRlg5Z2hKazVnZmZtUWxkRFdOXzJCOS1YMlNKZ3cyZ09ScHlZZVVuVHlvZ1l3V0M3a2lSb3Ntd0tqZWNrWW9TN0M4U0dET0JvZlJlb2FvYWFib1prTFp3cDNXY0Q2TVk0MA?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-corp-tax-revision-58f424de51938a71",
-    "type": "news",
-    "topicId": "news-corp-tax-revision",
-    "label": "추미애 제안 '지방세 3대 과제', 국회 입법 착수",
-    "topic": "법인세법 개정 뉴스",
-    "detectedAt": "2026-10-02T10:42:16+09:00",
-    "plainSummary": "추미애 제안 '지방세 3대 과제', 국회 입법 착수",
-    "source": "yna.co.kr",
-    "publishedAt": "2026-10-01T16:38:04+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RbENMMG1vdm8wdDdZbDE5Q1ZfbWtDNzd5UTRTU2pMc2IzYVpoOE9fejJzamlfcUw5eHdjd1VCRmJlS0Fmc3M4bHJ0bGpvNF9GZHY0VTJwU0VjME3SAWBBVV95cUxOWTdJRzBnckZva3pINjQwNXdCZ3RNTVFjNGdSOFFXekw5X3Q0YVl1eENBbUwxaUNkT29sbERHQXpRYThhVGk4aWFpNTNMZUZSV0xZUjNnVGYzOGw3UzU2a3A?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-invest-credit-4908584f37085dc6",
-    "type": "news",
-    "topicId": "news-invest-credit",
-    "label": "재미를 위한 무료 슬롯 머신 게임 분류와 테마 분류",
-    "topic": "통합투자세액공제 뉴스",
-    "detectedAt": "2026-10-02T10:42:16+09:00",
-    "plainSummary": "재미를 위한 무료 슬롯 머신 게임 분류와 테마 분류",
-    "source": "Calgary Roughnecks",
-    "publishedAt": "2026-10-01T04:42:40+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTGtEMTdYc0xaSFRuRnNjMWJQaE84eEpoclo2aXRZUnVxX2tnMFVsR29FZnZHOE5LUE5qU21pY1VZU1lEVTVhSzk0QUdJRV9HYm1HSzQ2NmdmRWhFUXljcTYtZ0NOZnlHYW51UDg1TW0wZ05HalN2d3ZuRHhRdHZnWjBxRXB6T2djNkotVnAxUU5jQUxOVnNhQ2prRHNzSDM3enRlRVM5NkQtVzY2Q2RTaDM5eUYyQlc2cF81ajVKek9PaUxYYmFDMjJ2UEZLUQ?oc=5",
-    "tags": [
-      "통합투자세액공제"
-    ]
-  },
-  {
-    "id": "news-rnd-credit-5d29b55f7ff29ecb",
-    "type": "news",
-    "topicId": "news-rnd-credit",
-    "label": "메타, AI 데이터센터 '실험 시설' 지정...수십억달러 세액공제 논란",
-    "topic": "연구개발 세액공제 뉴스",
-    "detectedAt": "2026-10-02T10:42:16+09:00",
-    "plainSummary": "메타, AI 데이터센터 '실험 시설' 지정...수십억달러 세액공제 논란",
-    "source": "AI타임스",
-    "publishedAt": "2026-10-01T15:53:35+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OUzhFOGpDVGJrWHFoQnQyeDlSR2FJWTI3aGZiMC1seXN0Y2FjZHVNTVhZWlI0ZVZ2bmFDWC0zRFJIUWIwNEVfZkY3Q01Kc1JyQWM1TklwbURDSW1pbmhnX0xkYjVlLTRTd3c?oc=5",
-    "tags": [
-      "연구인력개발비세액공제"
-    ]
-  },
-  {
-    "id": "news-honest-report-0b7c19f631d24fb5",
-    "type": "news",
-    "topicId": "news-honest-report",
-    "label": "etaxkorea",
-    "topic": "성실신고 확인비용 뉴스",
-    "detectedAt": "2026-10-02T10:42:16+09:00",
-    "plainSummary": "etaxkorea",
-    "source": "조세금융신문",
-    "publishedAt": "2026-09-30T11:33:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8tQkNmZEdDcGpkcElzWVFYVThKN0Z2UnlIb2xhbFcwaS1CLUR2SVpBZ3hTc0s0Q19ZcjhzQW83STNBdDZIeVA3elF6MjY3dVZrWkllMUNZdXBnZ0kydXhKbA?oc=5",
-    "tags": [
-      "성실신고확인비용세액공제"
-    ]
-  },
-  {
-    "id": "news-construction-61d3bc9f00cb2258",
-    "type": "news",
-    "topicId": "news-construction",
-    "label": "전북자치도도, 지역건설업 활성화 위해 국토부에 ‘지역건설업 수주 확대’ 8개 과제 건의",
-    "topic": "건설업 세제 뉴스",
-    "detectedAt": "2026-10-02T10:42:16+09:00",
-    "plainSummary": "전북자치도도, 지역건설업 활성화 위해 국토부에 ‘지역건설업 수주 확대’ 8개 과제 건의",
-    "source": "전라일보",
-    "publishedAt": "2026-10-01T16:22:13+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aeHVfZ3pVc3FLd2xVUUNRVDBFQzdELUxuSGtzNG5ueTN6bDJJOTZWdTQ3d1VjSFkxNTN2bExOZVFTOEk5c2dsdmxKYXBQQUs5TzkwWlNuZE92ODlpdWt3NUdrMF9QNHFKUElFSzF3bXDSAXBBVV95cUxOWnh1X2d6VXNxS3dsVVFDUVQwRUM3RC1MbkhrczRubnkzemwySTk2VnU0N3dVY0hZMTUzdmxMTmVRUzhJOXNnbHZsSmFwUEFLOU85MFpTbmRPdjg5aXVrdzVHazBfUDRxSlBJRUsxd21w?oc=5",
-    "tags": [
-      "construction"
-    ]
-  },
-  {
-    "id": "news-construction-80dfa674f50fef9a",
-    "type": "news",
-    "topicId": "news-construction",
-    "label": "“서울 잣대로 지방 부동산 보지 말라”…추경호, 정부에 차등 정책 요구",
-    "topic": "건설업 세제 뉴스",
-    "detectedAt": "2026-10-02T10:42:16+09:00",
-    "plainSummary": "“서울 잣대로 지방 부동산 보지 말라”…추경호, 정부에 차등 정책 요구",
-    "source": "kbmaeil.com",
-    "publishedAt": "2026-10-01T16:09:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfbktoem9wQndhWF9sM1RjR2haejhKcFBIQ2M4NEFqcmxPNXFIekVzOEpuZGdPWnB5b3V2c2EzOWhpN0xlWXMxYWVURzVjRlJTZ25XTm1oVkNGUQ?oc=5",
-    "tags": [
-      "construction"
-    ]
-  },
-  {
-    "id": "news-construction-64ed558dfd92b6c6",
-    "type": "news",
-    "topicId": "news-construction",
-    "label": "연세대, 첫 ‘기업승계 최고위 과정’…건설업 승계·매각 해법은",
-    "topic": "건설업 세제 뉴스",
-    "detectedAt": "2026-10-02T10:42:16+09:00",
-    "plainSummary": "연세대, 첫 ‘기업승계 최고위 과정’…건설업 승계·매각 해법은",
-    "source": "대한경제",
-    "publishedAt": "2026-09-14T16:00:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54a05MZVhUaXR1WFN3cVZqd0d3YWhscEh5b1RsYXU1SVJkVGZmelpRc0tRUUNQNGoyU3BIM0NZYnBvMld6Uko2d3E5QnRnNFJEU0FuOVRlWU5kOTFVcEdjaXhQd0pBai1CLXRvYXlrRnN5bk0?oc=5",
-    "tags": [
-      "construction"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-0885da7376458835",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "삼성전자, 장애인 채용 대신 돈으로 때우기?…장애인고용부담금 3년간 ‘634억’ 불명예 1위",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-10-02T10:42:16+09:00",
-    "plainSummary": "삼성전자, 장애인 채용 대신 돈으로 때우기?…장애인고용부담금 3년간 ‘634억’ 불명예 1위",
-    "source": "더퍼블릭",
-    "publishedAt": "2026-10-01T14:07:16+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CT0ViSWJHc09xc0R4b2hISTlvSC00OXFHZEhVUWxsbWo5YU1saWFYUkgxWHJNcFc3WG41RlNDZjdoNkFOM2l5T1g3SzhRQmhZeW5GVFlFQzRvQ3pHdVJmQjVWS1VDRi14Vm55NjBmTdIBb0FVX3lxTE1CT0ViSWJHc09xc0R4b2hISTlvSC00OXFHZEhVUWxsbWo5YU1saWFYUkgxWHJNcFc3WG41RlNDZjdoNkFOM2l5T1g3SzhRQmhZeW5GVFlFQzRvQ3pHdVJmQjVWS1VDRi14Vm55NjBmTQ?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-1d73e3f643204bc4",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "'포용금융' 외친 금융권 … 장애인 고용은 기준 미달",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-10-02T10:42:16+09:00",
-    "plainSummary": "'포용금융' 외친 금융권 … 장애인 고용은 기준 미달",
-    "source": "세이프타임즈",
-    "publishedAt": "2026-10-01T14:31:38+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKWWxmU2ZJa3o0NlRHdEkwWlkwckNpWXYtWmI2UVQ5WXJIUWlTeVNzYlFUUy1LR3hTM19KSHRycWl6OEFFWHZNXzlVMFpxN2ZiWnRJNFpNekdrT3IzM1lXbUtyeFNIT1EtWks3Q3dKLUhVc3fSAXNBVV95cUxQSllsZlNmSWt6NDZUR3RJMFpZMHJDaVl2LVpiNlFUOVlySFFpU3lTc2JRVFMtS0d4UzNfSkh0cnFpejhBRVh2TV85VTBacTdmYlp0STRaTXpHa09yMzNZV21LcnhTSE9RLVpLN0N3Si1IVXN3?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-74f8f4fe2ab7cfc2",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "‘포용금융’ 외쳤지만 장애인 고용은 미달...금융권, 3년간 부담금 946억원",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-10-02T10:42:16+09:00",
-    "plainSummary": "‘포용금융’ 외쳤지만 장애인 고용은 미달...금융권, 3년간 부담금 946억원",
-    "source": "더퍼블릭",
-    "publishedAt": "2026-10-01T13:28:12+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Ma3BPNXpGR0RSOHBzdFhqQWsyYndkdXRFRHB2M01BQUN6aTVfLVZKWDhSXzZVNWdDXzRhVDZhQUtyYkVwekFpZmh3WjRZclQxeEU1WFNfQ1gzWGxxMUpUN0lvNUhhN21ZdkV2SlZzRdIBb0FVX3lxTE9Ma3BPNXpGR0RSOHBzdFhqQWsyYndkdXRFRHB2M01BQUN6aTVfLVZKWDhSXzZVNWdDXzRhVDZhQUtyYkVwekFpZmh3WjRZclQxeEU1WFNfQ1gzWGxxMUpUN0lvNUhhN21ZdkV2SlZzRQ?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-c3a73987883be329",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "장애인 고용부담금 내던 경북교육청의 반전…고용률 5%, 법정기준 훌쩍 넘었다",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-10-02T10:42:16+09:00",
-    "plainSummary": "장애인 고용부담금 내던 경북교육청의 반전…고용률 5%, 법정기준 훌쩍 넘었다",
-    "source": "v.daum.net",
-    "publishedAt": "2026-10-01T10:12:31+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tWkVIRHM2cTI1Nm9qQkJuLXZ5aVpVWEx5Z3VkNkxzXzFLcDVwVmhlSTM0UzRuUkNyTG1VamxmRzFVd2d6SXhtTTQ0Zw?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-4ba5913b7752aade",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "금융권 장애인 고용률 미달…부담금 3년 1003억",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-10-02T10:42:16+09:00",
-    "plainSummary": "금융권 장애인 고용률 미달…부담금 3년 1003억",
-    "source": "자본시장뉴스",
-    "publishedAt": "2026-10-01T13:40:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4wM3ZTRTZ6UzlBeWpScE9FaG40WUpzTTJQY1VsbEthclRNVHVDNnNoM0VSXy03VnNLZFJZbVBlMEFIN1dSMV9BbkNDWWJTZVJ4TGFWSEpTZV9pSTJLcHdmdkgyNVRBbGM?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-2157587082600aaf",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "수은, 장애인 고용률 2%수준…5년간 부담금 10억3000만원",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-10-02T10:42:16+09:00",
-    "plainSummary": "수은, 장애인 고용률 2%수준…5년간 부담금 10억3000만원",
-    "source": "브릿지경제",
-    "publishedAt": "2026-10-01T10:28:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ORVdhbnpjM3lDLVFycFJVZVphUEF0bVhvZXFicktnWVZmUG01Y1VVVkp0S284QVhydXZfNWRxbXpGaUZ0NEdOc25QUjN1SW93SUxLSjBXbC1Ddw?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-4d99868b06a45080",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "경북교육청 장애인 고용률 매년 상승…올 상반기 5.0%",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-10-02T10:42:16+09:00",
-    "plainSummary": "경북교육청 장애인 고용률 매년 상승…올 상반기 5.0%",
-    "source": "매일신문",
-    "publishedAt": "2026-10-01T14:55:03+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VaXE4Sjh6Zi1QZFhJOXFqV3F0eS1LTm0wY3lLQ3c4eml0emk0MVQzRFdmWEdua3BNTWFMUUp0akpwcHZYX2hJN19MakdJVldJSmJNaGEzbWMwekw4S3prMEdR?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-asset-loss-d59541cc87bad751",
-    "type": "news",
-    "topicId": "news-asset-loss",
-    "label": "[한화에어로 해부①] 과거 재고 손실 4044억, 올해 이익으로",
-    "topic": "자산평가손실 뉴스",
-    "detectedAt": "2026-10-02T10:42:16+09:00",
-    "plainSummary": "[한화에어로 해부①] 과거 재고 손실 4044억, 올해 이익으로",
-    "source": "뉴스로드",
-    "publishedAt": "2026-10-01T11:32:05+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tV2QwSUpGd2ZpYl9PeWpiNXM4VUhVNkNHUExjaHBHVFNzb19NV0tGc3gxTTJoN1dGWHpvV1JBU1JfVjF5WXpBM2h5YnBoTkVHeFpSa0cyRVIxV1o0UkFxWGhFQXJ5VGhnU0hlWFNwY9IBb0FVX3lxTE4tV2QwSUpGd2ZpYl9PeWpiNXM4VUhVNkNHUExjaHBHVFNzb19NV0tGc3gxTTJoN1dGWHpvV1JBU1JfVjF5WXpBM2h5YnBoTkVHeFpSa0cyRVIxV1o0UkFxWGhFQXJ5VGhnU0hlWFNwYw?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-depreciation-bb9b686c799b7641",
-    "type": "news",
-    "topicId": "news-depreciation",
-    "label": "자산가들은 왜 여전히 세차장으로 향하는가",
-    "topic": "감가상각비 뉴스",
-    "detectedAt": "2026-10-02T10:42:16+09:00",
-    "plainSummary": "자산가들은 왜 여전히 세차장으로 향하는가",
-    "source": "koreatimes.com",
-    "publishedAt": "2026-10-01T12:00:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1GQ1JYN2t2U0d4S2prb2JqWXkwQm5CdkU4WEtaVG1vNWNtWmMzVmU2SDRETXFUdzl6T19sQlk1d1pFRlBPR3U4blduQlhWRG8xTnFSN0JYMlEyZFUtVkM4?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
     "id": "news-ctpa-revision-dcce09207fa0a280",
     "type": "news",
     "topicId": "news-ctpa-revision",
@@ -16100,6 +15710,531 @@
     "source": "www.intn.co.kr",
     "publishedAt": "2014-11-11T17:00:00+09:00",
     "articleUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14dFVWTlh0OEowbVZfU0NJeGRicnpaa1dKQjhONWNMZ2hwQklFMlhzZXVZTkxoYTNlczlKLVhEZEkxazdVSEFsdi0xMDFxLWozNzU3WmhDT1Z1VGpUbXJzVERjaDJoeWxH?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-a8287fc8b4db4feb",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "실거주 1주택 종부세 공제 14억…세법개정안 재경위 통과",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "실거주 1주택 종부세 공제 14억…세법개정안 재경위 통과",
+    "source": "뉴스1",
+    "publishedAt": "2026-11-30T18:57:15+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5nXzY4YTc2NDNWWDd1N21wbXF3eHpVbEt3TzUwaXdlNUJNUHB2Z1Nac0tjTTQ3WHUtazJRTUs5NUpkWjBmc0dTbkQ1akhWZlF2NVA5dA?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-21e964b07af2585a",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "[속보] '전기차 국내생산세액공제' 등 세법개정안, 野퇴장 속 재경위 통과",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "[속보] '전기차 국내생산세액공제' 등 세법개정안, 野퇴장 속 재경위 통과",
+    "source": "한국경제",
+    "publishedAt": "2026-11-30T17:57:52+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE92ZFlMeHRnZ3RvNFVRZFdsbkN3Snp4bjVWanRmczRlZGt4d1pUUGtUUmV3S3JyX29razAzcktESDY3aV84OHdvRU5NMEdXZXZPdzFOTF9EREx4Zw?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-9b3bb1029fb434b5",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "주가 누르기 상장주식 평가제도 2028년 시행…2026 세법개정안 재경위 통과",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "주가 누르기 상장주식 평가제도 2028년 시행…2026 세법개정안 재경위 통과",
+    "source": "Daily NTN",
+    "publishedAt": "2026-11-30T21:01:08+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxOWh0bm5qMmNaZVlzTnlDNkRNRk50NkEyNk8xQl93bW43Q2tpWVVuYlJzMTVZQ1MyNHlwcE04eUlIUURCTmNBYVRxNjNCTmdpQnBJYUdCYUhLV0d3cnhFcUU3aUJvVHRldXc?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-ded7c8ad603fe948",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "재경위, 안덕수 국세청장 후보자 청문보고서 與 주도 채택...세법개정안도 처리",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "재경위, 안덕수 국세청장 후보자 청문보고서 與 주도 채택...세법개정안도 처리",
+    "source": "아주경제",
+    "publishedAt": "2026-11-30T18:52:14+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBhNmNqYUdiMllfWGVfSG9tMEtPSV9aN0FDMXpGMFZMUDJZX2taSnU3LVB2dXNMaDFUa2tGaFpGenIxdHNNYllrSEFnMnNma2JDZUtUMXVjckx1QdIBWEFVX3lxTE5GdlFzX1B0NkNBRXItVmtKcWtZc24tUVhqVFFIRXlINDhMdlZ4dFNfQVZPVTM5bWxGQndpX0hQb3lCcjVhN1RVckcyOThDaVBsZXZkUVJ3bTM?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-010449506536425e",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "\"피켓 때문에...\"조세소위 통과 세법 개정안, 재경위 전체회의 파행",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "\"피켓 때문에...\"조세소위 통과 세법 개정안, 재경위 전체회의 파행",
+    "source": "조세금융신문",
+    "publishedAt": "2026-11-30T15:30:28+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1oYVdLWW16c1NRWWkzdlpCS2VaVnpYcjdjYmNySmdtN0hMVmk2R1J0WFlxdU41ekNuSWpBUHh5c0JnbGJPeENoUWRxOGdyQzY5bjFaYl92eEgyR1hUVVk4Mms4VQ?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-e4f9e693608603f0",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "재경위, 종부세 실거주 차등·전기차 세액공제 등 세법 개정안 의결",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "재경위, 종부세 실거주 차등·전기차 세액공제 등 세법 개정안 의결",
+    "source": "서울경제TV",
+    "publishedAt": "2026-12-01T00:01:19+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uWlVad2JuWDhIS21LSmtTMGxoaVpVRVpIemtjRjFDSFlURVl2dllFX3NPMHhWSGIyVVA0ZWcwWTFiTkpZRHY4bFVxNnJQdnR1UjJ0QjRWNjRTdlRKNlY3VXZnYVI?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-bbf334101a6f0ea3",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "'주가 누르기' 과세 2028년으로…재경위, 세법개정안 의결",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "'주가 누르기' 과세 2028년으로…재경위, 세법개정안 의결",
+    "source": "조세일보",
+    "publishedAt": "2026-11-30T18:21:20+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9QUXRhWEFacmcxeG9aa1hhRHhqeVpSeDJMUE90SjVqQ3VrTURoanppbDBGdkZrNFhpdG9NMWs1R1c5aWpSQnEycC1vc3ltTTJEdTlxOEFsLWpXUHpLWUpr?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-b7d386af20150514",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "실거주 1주택 종부세 공제 14억원으로…오세훈 “1주택자 노후 사다리 걷어차”",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "실거주 1주택 종부세 공제 14억원으로…오세훈 “1주택자 노후 사다리 걷어차”",
+    "source": "기후에너지데이터뱅크",
+    "publishedAt": "2026-12-01T15:10:03+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xUndqSndoajhCaHhQS0YtNXFndFBfZmtqTjg4WElmdFNlTGFwR3BCMmlTcmdnUjVDdFFfYU00VkJOTUpwNXk4anIzMnptcGdhVHlQMGR4YWotWkRQbWc?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-88d82f8cff79dce9",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "2026 세제개편안 국회 재경위 전체회의 통과 주요내용",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "2026 세제개편안 국회 재경위 전체회의 통과 주요내용",
+    "source": "세정일보",
+    "publishedAt": "2026-12-01T07:37:33+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRYU03dUFhcGFieVZSaUI0ZEFRaW15dW1VaUd4UU9ibGZLUUY1Y3VVcWgyUnhSRkg1ZWFBSngtTkVzdXZzVTkwanJuS3I0ZUczQTM4cm1BUzVmdzhPSTFCc3VjTXpNQ1dEbWlSQw?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-3ce4232913292df1",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "\"'용인특례시 JTX 사업' 영세율 적용 확대\"…세법개정안 상임위 통과",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "\"'용인특례시 JTX 사업' 영세율 적용 확대\"…세법개정안 상임위 통과",
+    "source": "뉴스핌",
+    "publishedAt": "2026-12-01T17:27:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kM00wTHZPRVlZVEhJX3c5Q1dGdUtSNDZBR3pNMURNNFNoT1ZuSlpFNTFMQjdoUm1hVlFKRkRrSVl4Tnk4b1pUOGJxOVFFMlpGTG9lSThqd0h5RWZj?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-cf8a985a3b76e388",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "용인특례시, 중부권광역급행철도(JTX) 사업 ‘청신호’…부가세 영세율 적용 받도록 세법개정",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "용인특례시, 중부권광역급행철도(JTX) 사업 ‘청신호’…부가세 영세율 적용 받도록 세법개정",
+    "source": "세계환경신문",
+    "publishedAt": "2026-12-01T17:17:40+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tdGR0Zld6akRvRHlyVmZlLWlXMndRQjZwTVYyVUU1QXItQ1RSVFBscElfVG1hOTRlTGV5TXZBYTlFdVo2QTRuOGNhcGJqS01iMmM1dzN3Tnh5TjMxc3F3?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-e5a088d42a9f7ef0",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "'실거주 1주택 종부세 공제 14억' 세법개정안 재경위 통과",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "'실거주 1주택 종부세 공제 14억' 세법개정안 재경위 통과",
+    "source": "연합뉴스",
+    "publishedAt": "2026-12-01T01:02:08+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5ob1ZxSkFUdkEyNUlCWk5tNTBlRFVDT1YtMnphVWZLaUFVbU5kOTNUeG1iRGdSbVFNbGRxX1hGVWhhNlZKSlVTTG82Zk5GY0RGeEwtR25PcjJ0X2_SAWBBVV95cUxPcVZMMUljT09jSTFrUEhLcXNsMTBRM0pKTE9KZlZWUWxmQ3hfZWJjVnpFVkFaMjJKUmZRNVpFbkhaSnZTaGFuTTcxLXFMeUd3a2ItczJFT0hKa2w0VFBxYmE?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-305b0735fefc6979",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "가상자산 과세 2029년으로 2년 유예… 세법개정안 국회 재경위 통과",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "가상자산 과세 2029년으로 2년 유예… 세법개정안 국회 재경위 통과",
+    "source": "블록체인투데이",
+    "publishedAt": "2026-12-01T08:15:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE52YTBTUUM1dDFleGtCWnl4UEZlME5kYnhBNFJXTWNzS0NPdFJ0VTRycHVjU3ltMXpVYzc0dVZqUTYzMl9rR1hvZmMwbHU0RG5WbUl2bXBaQU5RLVVObFlXdjA4d1p4Qkk2TFAzVnduenU?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-d9c9a98bde1f0ce2",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "용인 JTX 사업비 9000억원 증가 막을 길 열렸다…이상일 시장의 세법 개정 건의 결실",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "용인 JTX 사업비 9000억원 증가 막을 길 열렸다…이상일 시장의 세법 개정 건의 결실",
+    "source": "주간한국",
+    "publishedAt": "2026-12-01T17:14:37+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84QzM1YUtWSGNNaVcwYnE2QlZTOUVwekFXMkFvd0IyYVFoajhKN094b1U2OXpMcU8xaWFLMWVFaFRJaXNVc0pmZkZ5T21XUmd4UFZsSXVTSGxOYVFCeWdHNTZSb25wZHRPc2RPZjlQQ3TSAXRBVV95cUxQalhTSU1sY3hHY2hVSVRrMzZqUzAtMjh2V3pBTHVzQVNQaHAwY1F6aHZPNnE0NkcwdzVmSEk4clk3U3dTUTR2N3hHRUhXQmowUFh2SVdwVzVYNjFYblZ3VEYtYlBwTTk4M0ZoSnp2cnZIMkRUaw?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-bc8cb125ccf5ad3d",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "실거주 1주택자 종부세 공제 14억원으로…세법 개정안 재경위 통과",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "실거주 1주택자 종부세 공제 14억원으로…세법 개정안 재경위 통과",
+    "source": "JTBC",
+    "publishedAt": "2026-11-30T18:27:55+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1GekRQcVJEU2ZoUW1rcmFnOE54S1FJb2pZZ2lzU1U5QTB4T20zWW1xc01XU09ycnYwRE42MlFDM2ZpSTZqdjdiSzhxT3g0aGdhVkZzdQ?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-ctpa-revision-f45490b7f1ca4616",
+    "type": "news",
+    "topicId": "news-ctpa-revision",
+    "label": "내년부터 국내 생산 전기차에 세액공제…‘미래형 에너지’ 분야 신설",
+    "topic": "조세특례제한법 개정 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "내년부터 국내 생산 전기차에 세액공제…‘미래형 에너지’ 분야 신설",
+    "source": "전기신문",
+    "publishedAt": "2026-12-01T14:35:35+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KMjEtSUxKaUt6SHdrbHlHbG5yMFYyN3RtQ1gxRXhCbXV2LXpDYVYxSzFtRlE1N2FaQzF4RFNuM2JuOFJYX3RxNGtrN2dNQ0pxU1Q5ZlAzRWhSYmFGeXBfZFd3SW8zS1lTQ3FWeE1iNUfSAXBBVV95cUxOSjIxLUlMSmlLekh3a2x5R2xucjBWMjd0bUNYMUV4Qm11di16Q2FWMUsxbUZRNTdhWkMxeERTbjNibjhSWF90cTRrazdnTUNKcVNUOWZQM0VoUmJhRnlwX2RXd0lvM0tZU0NxVnhNYjVH?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-ctpa-revision-c867759abb443f3a",
+    "type": "news",
+    "topicId": "news-ctpa-revision",
+    "label": "게임 세액공제 상임위 통과...게임 제작비 10% 공제",
+    "topic": "조세특례제한법 개정 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "게임 세액공제 상임위 통과...게임 제작비 10% 공제",
+    "source": "게임와이",
+    "publishedAt": "2026-12-01T14:44:15+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJQU56U1Byb2IybGxPS0hSZ2VGeUw3M200cC1fRUdlZUdIeERtV3ZtemJuTm1hcXJnb1EyQ2hlRHgyV1JobVhGZjFjUW1KY1c2Q3lvRU15ekZROExib09DNHVKd2xaRWM1Z0HSAWpBVV95cUxQSUFOelNQcm9iMmxsT0tIUmdlRnlMNzNtNHAtX0VHZWVHSHhEbVd2bXpibk5tYXFyZ29RMkNoZUR4MldSaG1YRmYxY1FtSmNXNkN5b0VNeXpGUThMYm9PQzR1SndsWkVjNWdB?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-ctpa-revision-0636562ae879a100",
+    "type": "news",
+    "topicId": "news-ctpa-revision",
+    "label": "김예지 의원,장애인 고용 확대 위해 걸맞은 세제혜택 마련 ... ‘조세특례제한법 일부개정법률안’을 대표 발의",
+    "topic": "조세특례제한법 개정 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "김예지 의원,장애인 고용 확대 위해 걸맞은 세제혜택 마련 ... ‘조세특례제한법 일부개정법률안’을 대표 발의",
+    "source": "복지뉴스",
+    "publishedAt": "2026-12-01T09:22:21+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kSXdoRGZSX1VRWGFyTll6aHVXc1BjOWpKNkE2Z05DZW14dExHUldVc0FzSGUtZGNDcGhtRDlWNERwV3VWd2I3TEVPMmVNX3JsaHF0a0V2cmxlMUpkZzRURjJ1YTkxakFhLTlZ?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-ctpa-revision-4b4bd934cdc01abd",
+    "type": "news",
+    "topicId": "news-ctpa-revision",
+    "label": "김예지 의원, 장애인 고용기업 세제지원 확대 추진",
+    "topic": "조세특례제한법 개정 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "김예지 의원, 장애인 고용기업 세제지원 확대 추진",
+    "source": "미디어생활",
+    "publishedAt": "2026-12-01T06:31:29+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ibWIza3FVMURudTFUTl9NV0VJUzA0a0JRMDAxaXY0d3VqMUMtamxMcVQyUHBxWlZ2WmsxQXVBY0FxTnhBdXdBN3lfUGxJekxpMDBRNlpaN3pJU3JtTlBzdS12WDVEZ0hTLTlmTFhTYw?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-ctpa-revision-8d4964f3e07a4ff4",
+    "type": "news",
+    "topicId": "news-ctpa-revision",
+    "label": "김예지 의원 “장애인 고용에 합당한 혜택 필요”…세제지원 확대 추진",
+    "topic": "조세특례제한법 개정 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "김예지 의원 “장애인 고용에 합당한 혜택 필요”…세제지원 확대 추진",
+    "source": "투데이신문",
+    "publishedAt": "2026-11-30T23:53:34+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sMXhYRW5pSS1hUFBCMzVHb3FxTFNYUU9EazdybTBPQVFqMUZVdTJkUXRKZ00wdTB2aGUwU21BNXNtZHpYTGV0Si1pZ21TaVN0QVdRSm9CX2xpWXljNGp5ZG4zUU5pTFJTS2lF0gFvQVVfeXFMT3pjcUJVNWE4X3RlQXpNN0hsWm1Kc25YWlNkM2NXSl96MTByMFdzVW8wMllnOFlaSDVSLTA2S3llZ19GbUFOV1JLVkFMekFTNWwzMXJVcnRKaGluVGVzTVByOV9YVDV0M0FWUm1ldnVr?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-ctpa-revision-504b1fd30d32d3bd",
+    "type": "news",
+    "topicId": "news-ctpa-revision",
+    "label": "게임 제작비 세액공제 첫발…중소 게임사 10% 공제 추진",
+    "topic": "조세특례제한법 개정 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "게임 제작비 세액공제 첫발…중소 게임사 10% 공제 추진",
+    "source": "디지털투데이",
+    "publishedAt": "2026-12-01T15:16:50+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3OU9HazdjeUdIa3Z2OXVsQnFibHN4ZmMwaEE3alVMS0hZMzlFV3NXenNWOERFWmxFX3l5ZmItck43WUNfWi1oMmFoSXZIUGpmdjUtVDItclFINEZvS3o3OUgtby0wM0FES2VHNzQtZGR6RmM?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-ctpa-revision-cfc785b1dc58d7a9",
+    "type": "news",
+    "topicId": "news-ctpa-revision",
+    "label": "김예지 의원, 장애인 표준사업장 세액감면 한도 산정 기준 개선하는 '조세특례제한법 개정안' 대표발의",
+    "topic": "조세특례제한법 개정 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "김예지 의원, 장애인 표준사업장 세액감면 한도 산정 기준 개선하는 '조세특례제한법 개정안' 대표발의",
+    "source": "디스커버리뉴스(DISCOVERYNEWS)",
+    "publishedAt": "2026-11-30T13:16:22+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pQXBnTUVLSzJadmJ4ejV3MWlxN2lHUl85UW5rYk1lbXNhN0Q4bmZrTFJmbVdmaW5rLXRGWmpRN2NXeHhVaVZaTXBVb3JlbGZKY01raFUwNU1OQzB0YlJ1VU50aW1yNXY3SkZSRnJfY3VHZw?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-ctpa-revision-26e8789688d9d897",
+    "type": "news",
+    "topicId": "news-ctpa-revision",
+    "label": "장애인 표준사업장 세액감면 한도 산정 시 상시근로자 기준 완화 추진",
+    "topic": "조세특례제한법 개정 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "장애인 표준사업장 세액감면 한도 산정 시 상시근로자 기준 완화 추진",
+    "source": "에이블뉴스",
+    "publishedAt": "2026-11-30T11:18:06+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE16Zk9zaU51ay1ZQnZlVmVwUnVqR3BjQU45RWhtNHNFd0M2YVNvVE9vQnNvMkVjdHliYjdtcWJsUExVanozR2dzY0hxQnB5elRhUlJkWEEzV3lCNTd3WVNqN3ZKZjNnZXBWRkJGUWtGaXZtUdIBckFVX3lxTE16Zk9zaU51ay1ZQnZlVmVwUnVqR3BjQU45RWhtNHNFd0M2YVNvVE9vQnNvMkVjdHliYjdtcWJsUExVanozR2dzY0hxQnB5elRhUlJkWEEzV3lCNTd3WVNqN3ZKZjNnZXBWRkJGUWtGaXZtUQ?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-ctpa-revision-02d94d728489a9fc",
+    "type": "news",
+    "topicId": "news-ctpa-revision",
+    "label": "[D-BIZ 정책 동향] 김예지 의원, 장애인 고용 실적 맞춰 세제지원 확대 추진",
+    "topic": "조세특례제한법 개정 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "[D-BIZ 정책 동향] 김예지 의원, 장애인 고용 실적 맞춰 세제지원 확대 추진",
+    "source": "데일리비즈온",
+    "publishedAt": "2026-11-30T14:06:10+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tTndzTnZTV3dkQTF6cmtWTlJTdkxlakVPb3dQSVdfM05SZkZmNDlJNVBTS1k2NjB4a1FkdTVlaGM1alNuTkZKVk5YQmg4SUxiS0xHZmVOMmRRT0xhS0tjQUFTQ0U5WlRveXVZSg?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-ctpa-revision-c54877ad134408d6",
+    "type": "news",
+    "topicId": "news-ctpa-revision",
+    "label": "‘전기차 국내생산세액공제법’ 국회 조세소위 통과…이언주 의원 “본회의 통과까지 끝까지 챙길 것”",
+    "topic": "조세특례제한법 개정 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "‘전기차 국내생산세액공제법’ 국회 조세소위 통과…이언주 의원 “본회의 통과까지 끝까지 챙길 것”",
+    "source": "월드장애인사랑뉴스",
+    "publishedAt": "2026-11-30T18:07:21+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jajJXd3NZaFhlZmR2Q0FHQ1UzaWdwN0s3YkptRW1PTzlOX0t0X1BBNEtxcXk0Tmk3ZXJJeW9nN3VzeWd4T1FzTTN1ZkpjVXAxbEs1b1Blam9iYXcyRDIxYzRUUnJfWVJPa2t5N1NyNA?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-corp-tax-revision-9a4a3649c9f4df92",
+    "type": "news",
+    "topicId": "news-corp-tax-revision",
+    "label": "가상자산 과세 ‘2년 유예’, 장특공제 ‘장기거주소득공제’로 전환…재경위, 세법개정안 의결",
+    "topic": "법인세법 개정 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "가상자산 과세 ‘2년 유예’, 장특공제 ‘장기거주소득공제’로 전환…재경위, 세법개정안 의결",
+    "source": "세정일보",
+    "publishedAt": "2026-11-30T18:04:29+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzMVh0YTFwbkJaODd2WUd3dy1OeGdyU3dvcUVPQkllU1RmU1JTaGV6dDlDYUltY0I3X0ZkakR0clI0a2JwcHZsR21kdFRZNFNyWElzMDRNLVhtNGoySmFPQlM5RFl0bjZhaHBldQ?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-rnd-credit-38c6bb9ef02d43c6",
+    "type": "news",
+    "topicId": "news-rnd-credit",
+    "label": "게임 제작비도 세액공제 받는다…중소 게임사 개발 부담 완화",
+    "topic": "연구개발 세액공제 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "게임 제작비도 세액공제 받는다…중소 게임사 개발 부담 완화",
+    "source": "뷰어스",
+    "publishedAt": "2026-12-01T15:14:51+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE15SWE1Z3owWUF6Uk1VWl91Vkx0X1RjLU5mU19FMEJ4UWJXQWFsb1h5THlVSWFHSUNNV3ZIemJZUG5aQnBzMHRBUVI0Tm9BUjh5Ni11cGN3aTg?oc=5",
+    "tags": [
+      "연구인력개발비세액공제"
+    ]
+  },
+  {
+    "id": "news-rnd-credit-6d3ad6aa29e481fa",
+    "type": "news",
+    "topicId": "news-rnd-credit",
+    "label": "˝웹툰은 되고 게임은 안 되나˝…게임 제작비도 세액공제 청원:동아경제신문 & daenews.co.kr",
+    "topic": "연구개발 세액공제 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "˝웹툰은 되고 게임은 안 되나˝…게임 제작비도 세액공제 청원:동아경제신문 & daenews.co.kr",
+    "source": "동아경제",
+    "publishedAt": "2026-11-27T15:40:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1rWUhlR2pWY3N1eW04bnhZUXczX3JEUWE0eDRWR1pIb2JjQXVIYWgwSENnZHozamQzNDB6QXhyWk5oaE1SSHfSAWJBVV95cUxNRTA5T3AtNG5hbDh4OGJlQ1hBZFA4WnpZakctRVdMOXpLWjBwN0hiM3J0YTBEV2JLQUFhT0pEYlZDaHVVRllxNXJveW9xbmw4OWFhWFR6MzNiM3QzaTRUSHAzZw?oc=5",
+    "tags": [
+      "연구인력개발비세액공제"
+    ]
+  },
+  {
+    "id": "news-rnd-credit-ffd86e4cb3e11cb4",
+    "type": "news",
+    "topicId": "news-rnd-credit",
+    "label": "[기획] '중기 제작비 10% 공제' 첫발 뗀 K-게임…'게임 홀대론' 해소엔 부족해",
+    "topic": "연구개발 세액공제 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "[기획] '중기 제작비 10% 공제' 첫발 뗀 K-게임…'게임 홀대론' 해소엔 부족해",
+    "source": "데일리게임",
+    "publishedAt": "2026-12-01T11:08:28+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTFByd2dJR1cxS3NOLTBLXzFraFRhTENYMTlKTzV5LXhrZUtHTDAxbkJqaDhqY0I4RE9WZ1FueGNzLTNmdDAwTXlGWlFKZnVlb0JHZTZ3ZU9BZVJOb1QzU0E2RU1aVHZiUjVmbGZULUgxZ1pobVRmUDZ6YnhLYw?oc=5",
+    "tags": [
+      "연구인력개발비세액공제"
+    ]
+  },
+  {
+    "id": "news-rnd-credit-9e9b677bcfa6c125",
+    "type": "news",
+    "topicId": "news-rnd-credit",
+    "label": "‘대만판 칩스법’ 본격 효과…작년 연구개발 세액공제 역대 최고 2조 4,000억원 달해",
+    "topic": "연구개발 세액공제 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "‘대만판 칩스법’ 본격 효과…작년 연구개발 세액공제 역대 최고 2조 4,000억원 달해",
+    "source": "KIPOST",
+    "publishedAt": "2026-06-29T16:00:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1S1ZLQVFqNkwzeC1QeFpsekE4aVE0ZW1HQ1hRbWlnVjlyTTN0NElPeDhKNDVjZ3ByYmF3Y0ppZHFxOWRrTkV6bDF1STZxZ1c1UUNZTkxWd1RZOXZfT1otRVFLQ3hPUUJU0gFsQVVfeXFMUFdWZVB2ZjliZmdVVUxVNVdtMTNaY0dpXzJlckpaS2dWMTJLeEZ4QmlsamNQdXViNlBjcWtoQm1UbXR5Ym9FQ1JlTV9WMXIwRjRrWXVrS2lZN2paQm8zbjVRZEJxcFp0ak9QNXpa?oc=5",
+    "tags": [
+      "연구인력개발비세액공제"
+    ]
+  },
+  {
+    "id": "news-foreign-credit-74a9b532d7de9df8",
+    "type": "news",
+    "topicId": "news-foreign-credit",
+    "label": "[이봉구의 세무맛집] 중국에 세금 냈는데 한국에서 또 내라니…",
+    "topic": "외국납부세액공제 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "[이봉구의 세무맛집] 중국에 세금 냈는데 한국에서 또 내라니…",
+    "source": "조세금융신문",
+    "publishedAt": "2026-12-01T08:30:40+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9fb0JDOGpuSGctcUstZERZYjBCa3JPRlZ5dWVYNHN4Yzl6b2xzWUlBaE0zWkVwdU1GMUlDU01sNTkza0xPdlZYanFVMzc3Y3UwR0VOam5hMEVtVHltTm1ERV9FQQ?oc=5",
+    "tags": [
+      "외국납부세액공제"
+    ]
+  },
+  {
+    "id": "news-construction-2317d5d0b32d210f",
+    "type": "news",
+    "topicId": "news-construction",
+    "label": "[철도사업 영세율 폐지 후폭풍] ①부가세 10% 폭탄에…철도 신규사업 ‘올스톱’ 위기",
+    "topic": "건설업 세제 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "[철도사업 영세율 폐지 후폭풍] ①부가세 10% 폭탄에…철도 신규사업 ‘올스톱’ 위기",
+    "source": "대한경제",
+    "publishedAt": "2026-08-11T16:00:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43TEFTX0FzcHZZY0w1RVpwVVlFX2EyWXF5bE9PTDBuakxfUUVIQUtsTkJPQXVPZzVWZENkcUhiUlRacVNQbmJ0N3d5eFg3V005d0pMdThzTUJYenRFWklveUNZMHFIa1ZJa0t6UTdjTGRyYUU?oc=5",
+    "tags": [
+      "construction"
+    ]
+  },
+  {
+    "id": "news-construction-4bb717fb7ac47e95",
+    "type": "news",
+    "topicId": "news-construction",
+    "label": "건설협회들, 정부에 SOS “후속 보완 대책 절실”",
+    "topic": "건설업 세제 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "건설협회들, 정부에 SOS “후속 보완 대책 절실”",
+    "source": "부산일보",
+    "publishedAt": "2025-03-06T17:00:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtZ0NqWVplV3BJMlp2WjFrUlhFRlVDUW44Q3VDS1RveVF0aDM5Ulhfa1dvcDZkX2RIaG5pZ2Q5OFVkWjBLZGFuWWlEVnN5S2V1RUczVEFtOW5QY0pfdTBVSE9IZzBJVUp4RVFVREhYMG05V1JJ?oc=5",
+    "tags": [
+      "construction"
+    ]
+  },
+  {
+    "id": "news-interest-nondeductible-a2f5f3718e016782",
+    "type": "news",
+    "topicId": "news-interest-nondeductible",
+    "label": "대여금 회수가 연장된 경우 인정이자 계산 여부",
+    "topic": "지급이자 손금불산입 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "대여금 회수가 연장된 경우 인정이자 계산 여부",
+    "source": "intn.co.kr",
+    "publishedAt": "2007-07-13T16:00:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZVEUyYXJBbDdnTnF1a2V4R0ZtU25SQVp2eHZlOU9ZcWdrenhDYVJzNTVfUjVXWFhPQU1xOXBpUHhGWm5JcTN3VUVvMjh3M2dlSWg4M3RTU0VIdnpiUzZ6bXZXMU9VaGM?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-asset-loss-435e468015f2291b",
+    "type": "news",
+    "topicId": "news-asset-loss",
+    "label": "네오위즈, 예금 빼 펀드·ETF에 넣었더니…평가손실에 적자전환",
+    "topic": "자산평가손실 뉴스",
+    "detectedAt": "2026-12-01T19:43:58+09:00",
+    "plainSummary": "네오위즈, 예금 빼 펀드·ETF에 넣었더니…평가손실에 적자전환",
+    "source": "IB토마토",
+    "publishedAt": "2026-12-01T08:30:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PYWVVRkJtU0lSZGt5eU9DTzdjTkFkWFRqb0ZjbVRIR3dUY19zN29wY3hsSTNuYmtGd3YtajRtSjF3S29Kam5WUjJqMzdKNVNEQVlRWjhWcGJVNUJoRGtxTnczZFB4dHZWaFE?oc=5",
     "tags": [
       "전체"
     ]
