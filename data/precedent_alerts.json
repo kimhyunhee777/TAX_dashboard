@@ -986,5 +986,39 @@
     "tags": [
       "전체"
     ]
+  },
+  {
+    "id": "prec-wrongful-calc-626003",
+    "type": "precedent",
+    "topicId": "prec-wrongful-calc",
+    "label": "부당행위계산부인 판례",
+    "detectedAt": "2026-12-06T12:16:44+09:00",
+    "plainSummary": "(심리불속행) 부당행위계산부인을 적용하여 인정이자 익금산입한 처분은 적법함.",
+    "caseNumber": "대법원-2026-두-31817",
+    "judgmentDate": "2026.11.12",
+    "courtName": "",
+    "caseType": "일반행정",
+    "sourceName": "국세법령정보시스템",
+    "detailUrl": "https://www.law.go.kr/DRF/lawService.do?target=prec&ID=626003&type=HTML",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "prec-wrongful-calc-626195",
+    "type": "precedent",
+    "topicId": "prec-wrongful-calc",
+    "label": "부당행위계산부인 판례",
+    "detectedAt": "2026-12-06T12:16:44+09:00",
+    "plainSummary": "특수관계인간 비상장주식 저가양도에 따른 부당행위계산 부인",
+    "caseNumber": "대전지방법원-2025-구합-200722",
+    "judgmentDate": "2026.10.15",
+    "courtName": "",
+    "caseType": "일반행정",
+    "sourceName": "국세법령정보시스템",
+    "detailUrl": "https://www.law.go.kr/DRF/lawService.do?target=prec&ID=626195&type=HTML",
+    "tags": [
+      "전체"
+    ]
   }
 ]
