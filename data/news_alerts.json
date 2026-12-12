@@ -1,275 +1,5 @@
 [
   {
-    "id": "news-tax-law-revision-0881769bf338f01d",
-    "type": "news",
-    "topicId": "news-tax-law-revision",
-    "label": "[절세가인] 자사주 소각 의무화, 2027년 세법 개정에 대비해야",
-    "topic": "세법개정안 뉴스",
-    "detectedAt": "2026-10-13T12:08:34+09:00",
-    "plainSummary": "[절세가인] 자사주 소각 의무화, 2027년 세법 개정에 대비해야",
-    "source": "세정일보",
-    "publishedAt": "2026-10-13T08:00:14+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHVHlrTHZnWlRLS045VkpRMzI5eWNuQkVmV0xYcl82LVIxaF9IWGNuWEVyN0FsdDgzTGVNWGl1QXlzZVR4SkZUU3lNbldidW1OUTZibWhrOWtHSzU1RFZ2VGp3NzF1ckxoOFJKbg?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-tax-law-revision-d6fbb016a5e86321",
-    "type": "news",
-    "topicId": "news-tax-law-revision",
-    "label": "근로장려금 소득 기준·최대 지급액 상향, 세법개정안에 반영하나",
-    "topic": "세법개정안 뉴스",
-    "detectedAt": "2026-10-13T12:08:34+09:00",
-    "plainSummary": "근로장려금 소득 기준·최대 지급액 상향, 세법개정안에 반영하나",
-    "source": "CBC뉴스",
-    "publishedAt": "2026-10-13T10:44:05+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmNHJfVzRBdzJyblp3cVk5T2pjMXpPNHNZTUl2ZmFWZzdKaGJnbi1rS3YtUUw0NUdyRzhLd25xSGlRQ2xDUkxSLW5iei0ySng1TmQ4a2JhOU50SWlVWjFzcnVWQ1lpSmU3?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-corp-tax-revision-d6cb50e1300ff27c",
-    "type": "news",
-    "topicId": "news-corp-tax-revision",
-    "label": "해운협회, 2026년 개정세법 및 외환거래 설명회 개최",
-    "topic": "법인세법 개정 뉴스",
-    "detectedAt": "2026-10-13T12:08:34+09:00",
-    "plainSummary": "해운협회, 2026년 개정세법 및 외환거래 설명회 개최",
-    "source": "해양한국",
-    "publishedAt": "2026-10-13T11:23:17+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBsSnFUSFgxX3h0MlpfSUJmUjRJX3Y4MlU3VEw5ZWEtaEhEbHlpdmVKZ0RWb3hXQ25YM19keUZTLWtVb21CQ1UyaDFFMlFvX19tVlpUMnI3ODZGLV9IdHhNbV9Pbm50U2QtcWU0YkFJMC1WSVFBMFJsc29B?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-invest-credit-dc9494ee4f4b272c",
-    "type": "news",
-    "topicId": "news-invest-credit",
-    "label": "램오버 슬롯 와일드와 스캐터 역할 비교",
-    "topic": "통합투자세액공제 뉴스",
-    "detectedAt": "2026-10-13T12:08:34+09:00",
-    "plainSummary": "램오버 슬롯 와일드와 스캐터 역할 비교",
-    "source": "Calgary Roughnecks",
-    "publishedAt": "2026-10-12T09:52:13+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOc2hpeHlSRzNTenFRUWVzQkxnWGhmcVVDaDNXbU5yNlpVQ2RONldiTmxxbHF4UWRvRy1heEFFQTltTWQ4Um85T3VSaFpfd3R0RlhKTUNIMUl4OEtMVjFmWnIxTzdjNG11X2x5c1djTHdBMWJ6N2tqd204QW1nV3FlUTZJZlJ3YmJoZ1o3d0UtOTZfSjdtQnluenIwUkxZWWlEcDVEVlpXdXJ0d0dNNXg5Nm1MamJzeWV0YmNkd1YyZDlsXzRzUVcwc0xid1lZTW5ENHdsWVp2VTJzVldFeFg4TFZjMURFX0Mzcld4Rm0xazl1eWtZblNGZC16LTIxY2RYU3ZiT1VoMm1JM3I0?oc=5",
-    "tags": [
-      "통합투자세액공제"
-    ]
-  },
-  {
-    "id": "news-rnd-credit-9b68b7eb735f5d3d",
-    "type": "news",
-    "topicId": "news-rnd-credit",
-    "label": "문성훈 \"대기업 R&D, 세액공제율 인상 효과 의문\" [R&D 세제 토론회]",
-    "topic": "연구개발 세액공제 뉴스",
-    "detectedAt": "2026-10-13T12:08:34+09:00",
-    "plainSummary": "문성훈 \"대기업 R&D, 세액공제율 인상 효과 의문\" [R&D 세제 토론회]",
-    "source": "조세일보",
-    "publishedAt": "2026-10-12T17:53:49+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DVmNSYlJDWHRxYkZrRmstTUd1Tm9LT0tTWkhzSjFGWE1Rckt3S1M4NzBFQUhhcmF4UkVTb3lLaHR2eXhsWUR3RXB0a0ZRWWZhdm5pNDRUVjhaalJwd0Zz?oc=5",
-    "tags": [
-      "연구인력개발비세액공제"
-    ]
-  },
-  {
-    "id": "news-startup-41a36a4f2adf0512",
-    "type": "news",
-    "topicId": "news-startup",
-    "label": "면세 인적용역사업자, 업종이 맞아도 창업세액감면 제외",
-    "topic": "창업중소기업 세액감면 뉴스",
-    "detectedAt": "2026-10-13T12:08:34+09:00",
-    "plainSummary": "면세 인적용역사업자, 업종이 맞아도 창업세액감면 제외",
-    "source": "quasa.io",
-    "publishedAt": "2026-10-11T23:00:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcjJITGhIaG9jWGs2S3huQ3pobXpsTE5KSTJJVC1uMUxvSTlaOWMyNUxCTVVWQmZvNGxqVTVkSktFTTBPSEswOUpSaF9kMGFhc1B4aDdaMUJKTW8tejdOUkN5MEotTF9ZamlmNFRkTVJKU1NTMmNSRnFjSVJqd3pKMGozVDkyT1NrX0hjM2RuUDFuVlJFRG1MQk0xYXdQMWpLenc?oc=5",
-    "tags": [
-      "창업중소기업세액감면"
-    ]
-  },
-  {
-    "id": "news-honest-report-09e151b7275d7377",
-    "type": "news",
-    "topicId": "news-honest-report",
-    "label": "etaxkorea",
-    "topic": "성실신고 확인비용 뉴스",
-    "detectedAt": "2026-10-13T12:08:34+09:00",
-    "plainSummary": "etaxkorea",
-    "source": "조세금융신문",
-    "publishedAt": "2026-09-11T16:00:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE44TVFYQUhFX3Y0Nzd4aGd2QXI1SF9aMjd3R2VaSmRjSDdlbS1oOTE4T1Y3aGM0YlBNN1M3c2o1N1NxVHNnY01uYXhDcTVqX3RYck5mUkhSMThtZmFxMDdRcw?oc=5",
-    "tags": [
-      "성실신고확인비용세액공제"
-    ]
-  },
-  {
-    "id": "news-construction-454fda229f0f8803",
-    "type": "news",
-    "topicId": "news-construction",
-    "label": "얼어 붙은 대구 건설경기… 대구시 정부에 정책 건의",
-    "topic": "건설업 세제 뉴스",
-    "detectedAt": "2026-10-13T12:08:34+09:00",
-    "plainSummary": "얼어 붙은 대구 건설경기… 대구시 정부에 정책 건의",
-    "source": "국민일보",
-    "publishedAt": "2026-10-11T10:36:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSTnkwNnlQSEp4NlJsTnJQTWljS29qRGE1V080ODlEVVdoRGFRenlBYV9NU29NV2hPSGV1eTNOVFEtRmUwZmhUTlFuNlg3RS1YWG1GaHJBbERBbmYyaG80Q2FxU0owdlN3TWpwd9IBbEFVX3lxTFBSTnkwNnlQSEp4NlJsTnJQTWljS29qRGE1V080ODlEVVdoRGFRenlBYV9NU29NV2hPSGV1eTNOVFEtRmUwZmhUTlFuNlg3RS1YWG1GaHJBbERBbmYyaG80Q2FxU0owdlN3TWpwdw?oc=5",
-    "tags": [
-      "construction"
-    ]
-  },
-  {
-    "id": "news-construction-7c465731862215a6",
-    "type": "news",
-    "topicId": "news-construction",
-    "label": "시장 뒤흔드는 장특공…1주택자들의 선택은 증여·아파트 맞교환?",
-    "topic": "건설업 세제 뉴스",
-    "detectedAt": "2026-10-13T12:08:34+09:00",
-    "plainSummary": "시장 뒤흔드는 장특공…1주택자들의 선택은 증여·아파트 맞교환?",
-    "source": "MTN 머니투데이방송",
-    "publishedAt": "2026-04-26T16:00:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3WEdiUnlJS2Y0djd0cjhzQk1uZ2xKbUxRckRHVGhaT3RGT3JEenJ5dXRTQUt2Y3YwQ2JoUVhsN2ZCazZTWTFqLXM5d3JaNldwd1hjOV9TeDByTW1kZFJVOGtpblE?oc=5",
-    "tags": [
-      "construction"
-    ]
-  },
-  {
-    "id": "news-exporter-010afa1d0d5dc1dd",
-    "type": "news",
-    "topicId": "news-exporter",
-    "label": "방산수출 투자 세제지원 확대…연구개발비 '최대 30％' 공제",
-    "topic": "수출기업 세제지원 뉴스",
-    "detectedAt": "2026-10-13T12:08:34+09:00",
-    "plainSummary": "방산수출 투자 세제지원 확대…연구개발비 '최대 30％' 공제",
-    "source": "Daum",
-    "publishedAt": "2025-08-01T16:00:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QT0ktRmswQ1pCQlRQR3IzbTVFdWkyaWdyeHJieW16eUNEektzbUFJVHoyUUppUFEtRHBTM3hTSXl3VnhYVDZ2VnVJSklHSnc?oc=5",
-    "tags": [
-      "exporter"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-43eb3f00d0849b47",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "한병도 \"교육위 기관 장애인 고용 '외면' 천태만상…우대 내걸고 합격 0명, 미달분은 부담금으로\"",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-10-13T12:08:34+09:00",
-    "plainSummary": "한병도 \"교육위 기관 장애인 고용 '외면' 천태만상…우대 내걸고 합격 0명, 미달분은 부담금으로\"",
-    "source": "익산시민뉴스",
-    "publishedAt": "2026-10-12T17:52:03+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wQVQ4ZGl6c3Frd0ZVZHBNczdRVXBUb0x5SkdOcGhPeWFzY3kxanoxWkQwM3RoeXM2Mm9rRlZpcXVFMzVOc3dSQ0JSb3BrR241YUttX0pRYmR3d2F0NnNVOUVmcUd4UjFWMVVF?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-829b5a2cd52dd737",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "가상자산 거래소 장애인고용 '미달'…5년여간 부담금 13억",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-10-13T12:08:34+09:00",
-    "plainSummary": "가상자산 거래소 장애인고용 '미달'…5년여간 부담금 13억",
-    "source": "연합뉴스",
-    "publishedAt": "2026-10-02T16:00:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE14XzU4TmEybkZqV0E3eGxfQldNSWJXSU9rNi1GWWo3V003UUJOUjhBcTRuZWN3M19va0VwRllrSGktMWx5MFp3NWVJZkNBZWJCNUNzcmdRNy1rWUXSAWBBVV95cUxQSWJLeDJoSTlaRjgwTGVkbWJaN1VyN2NuYkxrSnBOMUNZSjVFaS1kaHJnMGFSaEZhaksxdDdIOEI4d1NlamtIQVVRR3N5VXg2MTFXN1pSazNhQzdRSFBUN2w?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-2784079c557e1412",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "수은, 5년간 장애인 고용부담금 10억3천만원…의무고용률 밑돌아",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-10-13T12:08:34+09:00",
-    "plainSummary": "수은, 5년간 장애인 고용부담금 10억3천만원…의무고용률 밑돌아",
-    "source": "Daum",
-    "publishedAt": "2026-10-01T05:56:01+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xMWc5c1ROSkxSeldpUk1LS3VwQTE2Umx4SmthdW1tbDhvQTF4UExvQzFxMUVOYjVkNUdQUTBXTXMtaTZUYXN3TXBNamt3X3c?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-06f9514dd648563a",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "의무 넘어 가치로··· 현대엘리베이터가 바꾼 장애인 고용",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-10-13T12:08:34+09:00",
-    "plainSummary": "의무 넘어 가치로··· 현대엘리베이터가 바꾼 장애인 고용",
-    "source": "그린포스트코리아",
-    "publishedAt": "2026-10-08T17:56:52+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE53Rml2UzlBS2tUc19ITkxzOXEzd1Rza1E3RmtEdm5OMmxRcTdwNndZVjJnOVkySDFhUUF0WXVpeGptUFVpMmp0NFJmS2dtZVo4U0N4ZFAwOGZqb3ZDYmRqczhITDRvOUJEU09ZWFlVcjFVN3ZPNkHSAXpBVV95cUxQOWdJYndnYlJfWWw5bU1wa1p3Tmd4bUN1TDJ6V2UxdnpldjRIakNROU05VVBZQWo2c2pjVnVDb2hJQ1pPTDlkRG14bjhKMlR1Y2RCUk8xV3JNU3loUkp3XzJxRTlzRTNCaWkyQnExbjVYX3g5eGwzUEozdw?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-provisional-payment-5629593acd21a3d7",
-    "type": "news",
-    "topicId": "news-provisional-payment",
-    "label": "[기업성장 컨설팅] 가지급금이 횡령 문제까지 번지는 이유",
-    "topic": "가지급금 인정이자 뉴스",
-    "detectedAt": "2026-10-13T12:08:34+09:00",
-    "plainSummary": "[기업성장 컨설팅] 가지급금이 횡령 문제까지 번지는 이유",
-    "source": "전자신문",
-    "publishedAt": "2024-02-06T17:00:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYNVh6a0JEV3ktRWZ5Z0ZTWUFWaVhkREJfSzJDblpCUk1ZNm5naVVraVRxYWllYld4SHg4VkYzanhOUGt3YkIyczRzOFlEUQ?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-asset-loss-5a162fd5ffa49886",
-    "type": "news",
-    "topicId": "news-asset-loss",
-    "label": "삼성화재, 자산 평가손실·지분가치 하락…목표가↓-NH - 머니투데이",
-    "topic": "자산평가손실 뉴스",
-    "detectedAt": "2026-10-13T12:08:34+09:00",
-    "plainSummary": "삼성화재, 자산 평가손실·지분가치 하락…목표가↓-NH - 머니투데이",
-    "source": "머니투데이",
-    "publishedAt": "2026-10-13T08:47:18+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5HUzhCNjJWRFFxQnhfMzB2OVd6a3BwcGxCdXJrV1BKQUcyenpIMWVDRHRvTkhtYWJ5S1lFamxuWUpwOUhXVDE1c3JvOThXbVZ2TXViU05PNkdkRnhPelFaWmRXNzBRbTBD0gFuQVVfeXFMT2g3NHBfSkNQU19majhNYlZjWHRCWldGckJTRTQ4VGxYb0gwdjJMNWtONDk3cUExSzVvXzJMc1cyd3dwSVJoeHVSTC1jR1p4dV9VQTZnNmVpQUlwandHWUc5NXVSd25XVzMyeExBcVE?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-asset-loss-e6ec9e438cad8cc5",
-    "type": "news",
-    "topicId": "news-asset-loss",
-    "label": "증권업계 3분기 실적 '먹구름'...거래 위축·평가손실 직격탄",
-    "topic": "자산평가손실 뉴스",
-    "detectedAt": "2026-10-13T12:08:34+09:00",
-    "plainSummary": "증권업계 3분기 실적 '먹구름'...거래 위축·평가손실 직격탄",
-    "source": "녹색경제신문",
-    "publishedAt": "2026-10-12T15:06:39+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TWVlUbEU1Y29zWDEyb3JMRDdHWmN0MEdZbGtDNDJyR3lBNmJrMzRSb0pNTU9ERDhUaU5mREFXRTloZnYyOUdhRWU0S2xURUdaSlZIdzRtREo1MjY3YktSU1I5Y29KOWFS?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-asset-loss-9a7c370fbe7a88aa",
-    "type": "news",
-    "topicId": "news-asset-loss",
-    "label": "하나금융지주, 하나캐피탈 순익 7배…하반기도 비은행이 관건",
-    "topic": "자산평가손실 뉴스",
-    "detectedAt": "2026-10-13T12:08:34+09:00",
-    "plainSummary": "하나금융지주, 하나캐피탈 순익 7배…하반기도 비은행이 관건",
-    "source": "PRESS9",
-    "publishedAt": "2026-10-12T12:21:10+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yUVdkcWtvODN2X2lYcGhRZTV0UU5uVGwtRmxhUk1iSHlDVXVTcDViLVBkSWVpdlNNc0Q4eUIxU2QxbzFJMUdENGtCRHBMRDBVTTRHendwVjM2LXRUMWZCT3l4UFBnUQ?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
     "id": "news-tax-law-revision-c16422624e0ea6a8",
     "type": "news",
     "topicId": "news-tax-law-revision",
@@ -16579,6 +16309,51 @@
     "source": "경향신문",
     "publishedAt": "2021-09-05T16:00:00+09:00",
     "articleUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14S0s3VzZKQ0YzVjNfd0ZIWEViaXFydFFPcFZGdDF2N0lfbTQ5QVJfX0dKZG1GZXd0c2xQZUxrS1VwTUI0enByZDBpY0R0SW5GUVdzdmxZQXc0UQ?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-invest-credit-0601e6093b694dd1",
+    "type": "news",
+    "topicId": "news-invest-credit",
+    "label": "통합투자세액공제 대상에 중소·중견기업이 취득하는 지식재산 추가 > 법인세",
+    "topic": "통합투자세액공제 뉴스",
+    "detectedAt": "2026-12-12T20:59:39+09:00",
+    "plainSummary": "통합투자세액공제 대상에 중소·중견기업이 취득하는 지식재산 추가 > 법인세",
+    "source": "조세일보",
+    "publishedAt": "2026-12-04T14:39:33+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVldyWkdfd0JOZTdDX2hmeEJ5VW1rVlhCdlI2dy1lVVl5UERMcG54djB0SEliMURHSmhsaHpIMFk5LWRKNmdwQ3RmaEFsVjZGOW1SeTgzRWlSQmwzb3RhMjdmZ0NZT2czbzNwc3BsZEFlc1hoeEJpWm1lT0Mxd2tFcm1JNjdBUjdvUy1WR0kxeDlETWNlOWNRSTV3V3Vxd0E?oc=5",
+    "tags": [
+      "통합투자세액공제"
+    ]
+  },
+  {
+    "id": "news-exporter-ef2e61e3e196b8e4",
+    "type": "news",
+    "topicId": "news-exporter",
+    "label": "방산수출 투자 세제지원 확대…연구개발 최대 30% 세액공제",
+    "topic": "수출기업 세제지원 뉴스",
+    "detectedAt": "2026-12-12T20:59:39+09:00",
+    "plainSummary": "방산수출 투자 세제지원 확대…연구개발 최대 30% 세액공제",
+    "source": "대한일보",
+    "publishedAt": "2025-08-01T16:00:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hbk9NZ2JsODZyaFVEbTQ3akR1OE5hWTFSOF9WTVhJSlp1b3lmZUJ5aUFHOEgwNEg3d0VHbk9MSVN6ZjNfSS1WWVlISUtYSjlFSUI3S1JTVWxVRXNUdVRJTEY1aU1GU0dNUmVOcmJIMA?oc=5",
+    "tags": [
+      "exporter"
+    ]
+  },
+  {
+    "id": "news-depreciation-ccf5fd01cae34ffb",
+    "type": "news",
+    "topicId": "news-depreciation",
+    "label": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+    "topic": "감가상각비 뉴스",
+    "detectedAt": "2026-12-12T20:59:39+09:00",
+    "plainSummary": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+    "source": "다나와 자동차",
+    "publishedAt": "2026-12-10T17:00:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4yYU9MRUpCa19CTTdBVlFKQTdhYzd5TU9RaHcyLWd1UGlmWG5qQVlPMG9UZndyM2R1dVJIQlgxdDlLOWY4elgzbDd6Mk4wNk50SGYxX1hGOGJ6Zk5KbHJFRjEyd2ktQQ?oc=5",
     "tags": [
       "전체"
     ]
