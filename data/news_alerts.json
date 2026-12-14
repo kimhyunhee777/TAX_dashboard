@@ -1,185 +1,5 @@
 [
   {
-    "id": "news-tax-law-revision-90dc33cfacb15985",
-    "type": "news",
-    "topicId": "news-tax-law-revision",
-    "label": "2024년 세법개정 후속 시행령 개정안",
-    "topic": "세법개정안 뉴스",
-    "detectedAt": "2026-10-15T09:35:29+09:00",
-    "plainSummary": "2024년 세법개정 후속 시행령 개정안",
-    "source": "서울Pn",
-    "publishedAt": "2026-10-14T04:15:55+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9qdjQ5RkFuVTFsdWI4RHRvQ1Y3VWV3WFFONEJfWXFvZFRTa054dmdYdGYyd1U0OU4yN2twLWZvN3ZYREY5S1J5VWtNZ0FOY2NpVEF5SktCTzQ0Q0dPMjdzNGJTODdJczNGaXNaMUpfOElNSC1JX08teUtqTQ?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-invest-credit-1b60c15b3c12542a",
-    "type": "news",
-    "topicId": "news-invest-credit",
-    "label": "HD현대엔솔, '한국판 IRA' 수혜 부상…세액공제 선택이 변수",
-    "topic": "통합투자세액공제 뉴스",
-    "detectedAt": "2026-10-15T09:35:29+09:00",
-    "plainSummary": "HD현대엔솔, '한국판 IRA' 수혜 부상…세액공제 선택이 변수",
-    "source": "IB토마토",
-    "publishedAt": "2026-08-05T16:00:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5iX0JlcktTZlJlcDUzdEN1MndkWVN0SHBmYXFhSThmLWt4RGhHWk03OF9vYjFIZVlIck5Pa1dXSlpxQ1FiQ3g2YnBveFdUR2VjS1hLeXVYMmpGVG02MFB6ODV5T1NJdGRTYXc?oc=5",
-    "tags": [
-      "통합투자세액공제"
-    ]
-  },
-  {
-    "id": "news-rnd-credit-eac66eca9d8dba6a",
-    "type": "news",
-    "topicId": "news-rnd-credit",
-    "label": "파이터치연구원 \"노사관계 악화 땐 R&D 세액공제 늘려도 투자 감소\"",
-    "topic": "연구개발 세액공제 뉴스",
-    "detectedAt": "2026-10-15T09:35:29+09:00",
-    "plainSummary": "파이터치연구원 \"노사관계 악화 땐 R&D 세액공제 늘려도 투자 감소\"",
-    "source": "더팩트",
-    "publishedAt": "2026-10-14T14:11:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1zM05rQlRnV0N1TzFicHAyMlRTUGt3TGJ4dmpqdEVXU1k0dTlfZTlmZ0wxWWtCN1lXMDFLbkp2M3Q0ekx5SExSOF9wQmVKbHBfaXZrWdIBVEFVX3lxTE1zM05rQlRnV0N1TzFicHAyMlRTUGt3TGJ4dmpqdEVXU1k0dTlfZTlmZ0wxWWtCN1lXMDFLbkp2M3Q0ekx5SExSOF9wQmVKbHBfaXZrWQ?oc=5",
-    "tags": [
-      "연구인력개발비세액공제"
-    ]
-  },
-  {
-    "id": "news-foreign-credit-286656f9d352eefe",
-    "type": "news",
-    "topicId": "news-foreign-credit",
-    "label": "외국납부세액 공제한도 계산시 국외원천소득에서 차감되는직⋅간접비용의 개념 등 명확화 > 법인세",
-    "topic": "외국납부세액공제 뉴스",
-    "detectedAt": "2026-10-15T09:35:29+09:00",
-    "plainSummary": "외국납부세액 공제한도 계산시 국외원천소득에서 차감되는직⋅간접비용의 개념 등 명확화 > 법인세",
-    "source": "조세일보",
-    "publishedAt": "2026-07-09T17:16:10+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTVJ6Z1V5RFA3b1NzTnI5Y1cxOHRtaGQ2Y2piRzhxUzZOOE5pQUJOQk5xVWx5Y2xOd1M1YWRMTHBnaFY1TUl6WXFGb3FXY200VHc5V3ZIOF8tVEE1Nm55M1ZxcWFvdzBuLXVicGs2YmJmd0J3UU4zUi1mUXZ3WWJ1YUdmaDNOTTFhemxCY1dXNHBLS2hmMHdzMUd2bTNfd3M?oc=5",
-    "tags": [
-      "외국납부세액공제"
-    ]
-  },
-  {
-    "id": "news-exporter-a06f1a7e50ecd2bf",
-    "type": "news",
-    "topicId": "news-exporter",
-    "label": "中 전기차 수출 세금 혜택 줄인다…현대차·기아 '반사이익' 볼까",
-    "topic": "수출기업 세제지원 뉴스",
-    "detectedAt": "2026-10-15T09:35:29+09:00",
-    "plainSummary": "中 전기차 수출 세금 혜택 줄인다…현대차·기아 '반사이익' 볼까",
-    "source": "뉴스1",
-    "publishedAt": "2026-10-15T06:30:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZN2pHVTV6aXVGdWoteDVyd0pEajc1aEpuM3Z3WFZaUGZRUzhfRTFDMlhBOW5VejdKZnl2Q3A0Q0JXUUc4Nld6cHY3SFNzSnVOUjd4QkRqSGlIcnNVRmh1bw?oc=5",
-    "tags": [
-      "exporter"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-1a3c4b2acb394609",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "[국감, 지역을 묻다] 이건태 국회의원 \"공공부문 장애인 고용부담금 5년간 7천억여 원…공무원 고용률은 하락\"",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-10-15T09:35:29+09:00",
-    "plainSummary": "[국감, 지역을 묻다] 이건태 국회의원 \"공공부문 장애인 고용부담금 5년간 7천억여 원…공무원 고용률은 하락\"",
-    "source": "LG헬로비전",
-    "publishedAt": "2026-10-14T14:27:59+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UeWR2eE40WmUxS2JRU1RzYTJpYUVHVl9vMXlDNmdtQmxKWlhrc0RlZmtHMnRFOVBCQXFEVGY0R0pRa2hVcmFkOGJXTFJFRlltSm1uUl9lOE8zaGVCQmJERjV6dlA2NnZMNF9MMHY2b0NSZw?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-ab4bcb46554cbf1d",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "공공부문 장애인 고용부담금 5년간 7845억…경기교육청 1345억원 최다",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-10-15T09:35:29+09:00",
-    "plainSummary": "공공부문 장애인 고용부담금 5년간 7845억…경기교육청 1345억원 최다",
-    "source": "프레시안",
-    "publishedAt": "2026-10-14T13:00:20+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80MDZpakpWMjVHSFpqSVhHdHZ0SGlOSzFqejBqdW90aC1SbkJ3dHpZdzFqdUMzWTFlbDFmbThyaFh3U3JobVJsckhEa281bXpjVlZ0WmdYY3JFanc2WjVPdW1wLTRwRnhhQzlZ?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-b073cfe2d0a3b994",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "이건태 의원, 공공부문 장애인 고용부담금 5년간 7,845억원… 공무원 고용률은 오히려 하락 !!",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-10-15T09:35:29+09:00",
-    "plainSummary": "이건태 의원, 공공부문 장애인 고용부담금 5년간 7,845억원… 공무원 고용률은 오히려 하락 !!",
-    "source": "NGTV",
-    "publishedAt": "2026-10-15T02:32:52+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RbG1NYUZWMTMtQ28wWlpzWEtsZURIWlVyMW0tMllQRVN3aHJ0SDJPX095eC1iYWl2VExGZWxYcllRc1R6a3JKSjJCWnR6S0lYMC1XMy1heE5FZ2pnUjlqQzA5OA?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-c516c71f9b622525",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "[의무를 넘어 고용책임 실천으로]공공부문 장애인 고용부담금 5년간 7,845억원…이건태 의원 “의무고용 넘어 실질적 채용 확대해야”",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-10-15T09:35:29+09:00",
-    "plainSummary": "[의무를 넘어 고용책임 실천으로]공공부문 장애인 고용부담금 5년간 7,845억원…이건태 의원 “의무고용 넘어 실질적 채용 확대해야”",
-    "source": "전국뉴스",
-    "publishedAt": "2026-10-14T14:33:26+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpMENLMzNkdkcwcnlrUWEyd2pWdjdkVlV0TUNhanp4bUZQOTYtdEFtMmk3Z2Z2NWIxcnNCY1NZaFlNWWZJM1VJT190QVFETkVvMDV3U0I0OGZlamdIV3B6SDRrZ2QzbkpSa2hMcmQtYm0?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-462079a00e207b74",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "[사업주가 반드시 알아야 할 인사노무상식⑩]장애인과 관련된 사업주 의무사항 안내",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-10-15T09:35:29+09:00",
-    "plainSummary": "[사업주가 반드시 알아야 할 인사노무상식⑩]장애인과 관련된 사업주 의무사항 안내",
-    "source": "아웃소싱타임스",
-    "publishedAt": "2026-10-13T10:59:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE44QkQ3bWp0ZXZPWG9wanhEWWZSQUQ0RnlDdmMtcVhIV0d0VGktS1NQV1pPbEV4RnhfMHRaamZWaURzbTFoNGVsbTFmeG0zY0lVOGQ1eVh0cmtJaXlfaTlETEJNNmJ1NThPMUZ4UnhneW5UZw?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-depreciation-c17bfab91846c0ae",
-    "type": "news",
-    "topicId": "news-depreciation",
-    "label": "두산테스나 3.68% 하락…테스트 가동률과 감가상각 점검",
-    "topic": "감가상각비 뉴스",
-    "detectedAt": "2026-10-15T09:35:29+09:00",
-    "plainSummary": "두산테스나 3.68% 하락…테스트 가동률과 감가상각 점검",
-    "source": "잡포스트",
-    "publishedAt": "2026-10-14T14:34:59+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jODJlY0ROaWl1MGFEYmY4WnRfSl9YMjJXM1J2UjFsZ3ZKWk10OGtMdEgxLUFTcmhBTE9fTVRRNm1WSHA0eTNTMUZOMTNSZUZrdFNhYXZGbXcwV2pac01OcFl2b0JiaEhhUVMwbVlBWGJXZ9IBckFVX3lxTE9jODJlY0ROaWl1MGFEYmY4WnRfSl9YMjJXM1J2UjFsZ3ZKWk10OGtMdEgxLUFTcmhBTE9fTVRRNm1WSHA0eTNTMUZOMTNSZUZrdFNhYXZGbXcwV2pac01OcFl2b0JiaEhhUVMwbVlBWGJXZw?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-depreciation-8dec7df847fa8272",
-    "type": "news",
-    "topicId": "news-depreciation",
-    "label": "전기차 감가상각 과다 산정 논란… T&E 분석서 내연기관과의 잔존가치 격차 80% 감소",
-    "topic": "감가상각비 뉴스",
-    "detectedAt": "2026-10-15T09:35:29+09:00",
-    "plainSummary": "전기차 감가상각 과다 산정 논란… T&E 분석서 내연기관과의 잔존가치 격차 80% 감소",
-    "source": "다나와 자동차",
-    "publishedAt": "2026-10-02T16:00:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xTGFmeFRPY0w2N3VpTkZ4c2s1T2ZXMzFsNFVkZjVaOFg1eUpHMUFqYWU4VS12OTkyWjZtOVRJOVdDR1oxVy0xYjM3Y1phem15UFRNdVU0d0xwTEpoaVFvWG9DQXBDVlNsaFJHUkh1WUQxVkhoaFRYa3hvQQ?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
     "id": "news-tax-law-revision-8236da60fb65e6ff",
     "type": "news",
     "topicId": "news-tax-law-revision",
@@ -16159,6 +15979,201 @@
     "source": "동아일보",
     "publishedAt": "2026-12-13T18:04:00+09:00",
     "articleUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wZlBVNDJIY1F5ZnJqc1NSelJfQzJ0aGxvYmdfZ1UyS3BuX0VDbjZqbndyakJYMWVNNGhnNHFfRVd6bWxuMno0V185YzhGYTZxTVAtYXJ4RUdfb2hKT0hZXzZfVXFZMzNOZXVoM3E3MjZtOXR5eXfSAWZBVV95cUxPcGZ3SWczRDM5aGJQZVVVRTItclJoVjZxM3JmaFdTY0pxbER0aUx3Qk05b3YtRlZZUlZEMUxIOUJlMGVHVGFhYjRJVEhzNlZGNThhelE5eGtNWUUxV2t1ZG9POEJ1bVE?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-f2ff5c5458434317",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "2027년 달라지는 세금, 꼭 알아야 할 7가지",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2026-12-14T19:10:16+09:00",
+    "plainSummary": "2027년 달라지는 세금, 꼭 알아야 할 7가지",
+    "source": "네이버페이 머니스토리",
+    "publishedAt": "2026-12-12T09:59:47+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4N1BpOHp6RnBLeHN1d2g4VG1leFR1Wk0zWjhOUWF6M0NqajhZUFItTVl5TFN0Q3BEMElWTW9kejJKQVhDbk5kTVJMNnBTUkJuVmc?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-a65565b62aa2c156",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "국회 앞 집회 예고한 렌터카 업계…'지방세법 개정 시 중소업체 궤멸'",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2026-12-14T19:10:16+09:00",
+    "plainSummary": "국회 앞 집회 예고한 렌터카 업계…'지방세법 개정 시 중소업체 궤멸'",
+    "source": "데일리한국",
+    "publishedAt": "2026-12-13T13:00:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5feTJBdjlnRDI3RFFWVmxjaWVwMEx5Smd3VWRCejVnNTdkNXM1SE1pLXB3LVRKTHhxdU1naloydDd3SVU5LThqU25JSFFNa0tVM1A1cV9IQjNaclhGQ0szOXdST3RxbktZcWJETlhfd9IBc0FVX3lxTE1FWVZzRDNUeFVrQV9Lc2NkaHFXQ3RxWVBlcmVrRldsblloQzRWU0o1ZC1YTmJSVFloSFZVQ2RLajh0VjFqVEdaWGNsYUZ1eklnZWdjU3M4RXY0a0xWMmloeFFzZm44dlZuTVVfNVlfRUJVcGM?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-ctpa-revision-0d74658e712edc64",
+    "type": "news",
+    "topicId": "news-ctpa-revision",
+    "label": "최은석 의원 \"기업 지방대 산학협력비용 최대 15% 세액공제\"",
+    "topic": "조세특례제한법 개정 뉴스",
+    "detectedAt": "2026-12-14T19:10:16+09:00",
+    "plainSummary": "최은석 의원 \"기업 지방대 산학협력비용 최대 15% 세액공제\"",
+    "source": "한국세정신문",
+    "publishedAt": "2026-12-14T10:44:28+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ETTU2a0laZFNPU24yUlZ2OVlmenFFRFN3WDRyZ21qVnkxRWhHMGkyZmotclNfRHJQTkdSd1JFa2UxYWRjVG1ySDZJVUt1ajBTczEzR0tmTU1SUllUeFFUUmxPUmw?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-ctpa-revision-d22bda1cd7d0a040",
+    "type": "news",
+    "topicId": "news-ctpa-revision",
+    "label": "최은석 의원, 기업 투자로 지방대 살린다…최대 15% 세액공제 추진",
+    "topic": "조세특례제한법 개정 뉴스",
+    "detectedAt": "2026-12-14T19:10:16+09:00",
+    "plainSummary": "최은석 의원, 기업 투자로 지방대 살린다…최대 15% 세액공제 추진",
+    "source": "매일신문",
+    "publishedAt": "2026-12-14T14:53:58+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE40a2lGOW1CcnhXYlNMTzNtR1Voa2RHd1B6emlkMmJySi00YnBrN2hYN2NRLWNkNDlGV2hwZHhQZUZHaVNseW1vek1PaHFmbFVLSjJ0dWZKZzFOLURaN0xzMUF3?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-ctpa-revision-21bf4724d48e34b2",
+    "type": "news",
+    "topicId": "news-ctpa-revision",
+    "label": "최은석, 지방대학 산학협력 비용 최대 15% 세액공제 추진...'조세특례제한법' 개정안 대표발의",
+    "topic": "조세특례제한법 개정 뉴스",
+    "detectedAt": "2026-12-14T19:10:16+09:00",
+    "plainSummary": "최은석, 지방대학 산학협력 비용 최대 15% 세액공제 추진...'조세특례제한법' 개정안 대표발의",
+    "source": "아시아뉴스통신",
+    "publishedAt": "2026-12-14T10:26:26+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1uV2NYYUJGQjF2UkFlV0dQNnU2TnFqbzYxcktFdFVrUmVzZU1ZeHZmTkEydjJwM3J5dGpNdFNVTXg0UEs2Ull0Y2ZoT1c1Tlg4OE5GZ1lXV1JLQS1fSFNwcGlXRnpPYVNuU2RVTzVQRUVHR2NS?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-rnd-credit-4b822486008618d6",
+    "type": "news",
+    "topicId": "news-rnd-credit",
+    "label": "설비인력양성업체에 세액공제 등 인센티브 확대해야",
+    "topic": "연구개발 세액공제 뉴스",
+    "detectedAt": "2026-12-14T19:10:16+09:00",
+    "plainSummary": "설비인력양성업체에 세액공제 등 인센티브 확대해야",
+    "source": "기계설비신문",
+    "publishedAt": "2026-12-14T06:05:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kYUtnRFZNdmZUREtRQlNwZTM4NU02RW9IcW56VnRSd2J1LWc0bGNOMk96dUZwN24tMzB0bXFQZXMwT1dzZVJETkx2NWE3VHRQUkNJWGZWckotOVNxUDFfUmUxQms0XzFHWlZ1eA?oc=5",
+    "tags": [
+      "연구인력개발비세액공제"
+    ]
+  },
+  {
+    "id": "news-rnd-credit-8f68d3a709ed7d51",
+    "type": "news",
+    "topicId": "news-rnd-credit",
+    "label": "전기차 생산세액공제 계기로 생태계 경쟁력 강화",
+    "topic": "연구개발 세액공제 뉴스",
+    "detectedAt": "2026-12-14T19:10:16+09:00",
+    "plainSummary": "전기차 생산세액공제 계기로 생태계 경쟁력 강화",
+    "source": "더팩트",
+    "publishedAt": "2026-12-14T11:00:01+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5fQklwQkFCUzlvYnppQkFCQjIyVW0wUTVNNTZGVV9sM1Q3UDlIQzktX3gyZnhIMFhwVms1dkZrclBDcXJ4Z1RzbUpzbHZUZThNYUIzY2M3TnFFZ9IBVEFVX3lxTFBnaFVXbWF3WndVRTFvZGRsVHp3ZmhHbmhLYTdqV09haHdKRG1sNUpRZGtfTUttcVVmVUFjd09WUFE2TGJkZ2prZjdIQUc3YWVNeHc0LQ?oc=5",
+    "tags": [
+      "연구인력개발비세액공제"
+    ]
+  },
+  {
+    "id": "news-startup-db50a4f88d8db916",
+    "type": "news",
+    "topicId": "news-startup",
+    "label": "지방 창업 세금 최대 100% 감면…벤처투자 업력 기준 10년으로 확대",
+    "topic": "창업중소기업 세액감면 뉴스",
+    "detectedAt": "2026-12-14T19:10:16+09:00",
+    "plainSummary": "지방 창업 세금 최대 100% 감면…벤처투자 업력 기준 10년으로 확대",
+    "source": "뉴시안",
+    "publishedAt": "2026-08-07T16:00:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8zaHBEZEswSnVOS00yOTJGLVpZZFh5MzBxLUZVUXZ6ODNDbklabVllSXVScDBuc2RFMnBkYnVwWlctQXd0eXFtU1ZvZ1FJREgzYnVtMG1zTTRkek9Dc3dvQ2xQWFl0bTNIcGY0?oc=5",
+    "tags": [
+      "창업중소기업세액감면"
+    ]
+  },
+  {
+    "id": "news-foreign-credit-ce57852a8daeb2d3",
+    "type": "news",
+    "topicId": "news-foreign-credit",
+    "label": "대법 \"외국납부세액공제 계산시 괌은 미국과 별개 국가로 봐야\"",
+    "topic": "외국납부세액공제 뉴스",
+    "detectedAt": "2026-12-14T19:10:16+09:00",
+    "plainSummary": "대법 \"외국납부세액공제 계산시 괌은 미국과 별개 국가로 봐야\"",
+    "source": "연합뉴스 한민족센터",
+    "publishedAt": "2026-11-25T06:00:01+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtdHJzQkh2cVlLTllBaEpUNmR2VU1wbUZ4UGFScWF6NXBVSzZSR2U3QlB4X0VrWjVSUFJyRjZjdE9fc2Z6T040NUtmNjQyN1VVU2dnaTNYdDVMeUpuajdObXJYVG9paWxic05sd3ZsUkVRLUp2?oc=5",
+    "tags": [
+      "외국납부세액공제"
+    ]
+  },
+  {
+    "id": "news-construction-772ddd63ffd3e3cd",
+    "type": "news",
+    "topicId": "news-construction",
+    "label": "\"일하다 쓰러진다\" 온열질환 산재, 지난 6년 간 4배 급증…누적 사망 21명",
+    "topic": "건설업 세제 뉴스",
+    "detectedAt": "2026-12-14T19:10:16+09:00",
+    "plainSummary": "\"일하다 쓰러진다\" 온열질환 산재, 지난 6년 간 4배 급증…누적 사망 21명",
+    "source": "프레시안",
+    "publishedAt": "2026-08-07T16:00:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBoUF9fXzZlUnRXZVI2NHdiYXAxWUMxVTVMYkhHOXVXYUdBN2NudTVtam03S2xreXNBcm12Y3huV25FN0NVZ2s5MURaRlZQUWlTb0xsNUVReWdiOHExVmFQaFFoRVNHaUkxcmhR?oc=5",
+    "tags": [
+      "construction"
+    ]
+  },
+  {
+    "id": "news-disabled-levy-8167387a29584adc",
+    "type": "news",
+    "topicId": "news-disabled-levy",
+    "label": "방진복 세탁부터 사내 레스토랑까지…대기업 '장애인 표준…-증권플러스",
+    "topic": "장애인고용부담금 뉴스",
+    "detectedAt": "2026-12-14T19:10:16+09:00",
+    "plainSummary": "방진복 세탁부터 사내 레스토랑까지…대기업 '장애인 표준…-증권플러스",
+    "source": "증권플러스",
+    "publishedAt": "2026-12-13T13:30:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE85U21uZVVBcjJURGxWZV9SQjMxRVZlb3V5OFRNZjYxN2F3STZKWmVibm9xejRoX2RYOEM0N0pSVHFKYUw3SXh6TlZNQ3ZveXgyRXNtQVhrQQ?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-interest-nondeductible-14d7692491df47f8",
+    "type": "news",
+    "topicId": "news-interest-nondeductible",
+    "label": "[기업성장 컨설팅] 가지급금 규모가 확대될수록 세무리스크도 커진다",
+    "topic": "지급이자 손금불산입 뉴스",
+    "detectedAt": "2026-12-14T19:10:16+09:00",
+    "plainSummary": "[기업성장 컨설팅] 가지급금 규모가 확대될수록 세무리스크도 커진다",
+    "source": "전자신문",
+    "publishedAt": "2024-10-17T16:00:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9VeE1DZkNqclJFcG51bEdlVzdlcFJjejJyd0hIaE1XUy1aMVpuWEN0SkMtRm5fTGpTck9UU2pVZVM0cGdrWF96UmRqNnJUQQ?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-depreciation-0d94dbb2b9cccbd2",
+    "type": "news",
+    "topicId": "news-depreciation",
+    "label": "감가상각 쉽게 설명…자산 종류별 내용연수와 계산 방식은",
+    "topic": "감가상각비 뉴스",
+    "detectedAt": "2026-12-14T19:10:16+09:00",
+    "plainSummary": "감가상각 쉽게 설명…자산 종류별 내용연수와 계산 방식은",
+    "source": "스페셜타임스",
+    "publishedAt": "2026-12-14T12:07:59+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNTXpNXy1wYlUzLXJqNzkzemdKMFNPUlAzZWF1OGhRejVYMFRIZm92UFNRci1HcmxucTJhcVVJcVpwU18tRWM0S2ZBQ1JvVllWVGRtUXdTSWhHRVVXbG5hLTVIYkFjUXoxZ3hEWlJlN21tRTQ?oc=5",
     "tags": [
       "전체"
     ]
