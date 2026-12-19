@@ -1,290 +1,5 @@
 [
   {
-    "id": "news-tax-law-revision-0776c60ac21660c0",
-    "type": "news",
-    "topicId": "news-tax-law-revision",
-    "label": "2026 정부 세제개편안 국제조세 분야 분석과 대응",
-    "topic": "세법개정안 뉴스",
-    "detectedAt": "2026-10-20T10:10:35+09:00",
-    "plainSummary": "2026 정부 세제개편안 국제조세 분야 분석과 대응",
-    "source": "법률신문",
-    "publishedAt": "2026-10-19T10:18:16+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5NZWhCR0szVDMxa01RczQ1V3B3ZkdNcTZFUjZMMlVKSzlXcHV5MHZqc2xiUnV1M0tuamJ6LThtQ0JtU1VsV0FwZjZyMk9JNWd3VVV2eHpFYzUwaTVTeXRCSzVCV3FTU1NOUm1QV3Zn0gFyQVVfeXFMUFNYaGx0cVV1OGxhR1BXeVZFOS1YU0hqZmpNaGdiZ0lLVzltT2c3N0JMSXBnbHRYQURUTjVtdEVRLS1OSUIxV2ZRRUl5NWhTQTZHaDFXdFFiWHlzcVRMMEJDRzVsRDl1MXFHY3FGLW9GUTJn?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-tax-law-revision-f8b6f421a1165b3b",
-    "type": "news",
-    "topicId": "news-tax-law-revision",
-    "label": "세법 개정안의 주요 변경 사항 : 한인동포신문(몽골)",
-    "topic": "세법개정안 뉴스",
-    "detectedAt": "2026-10-20T10:10:35+09:00",
-    "plainSummary": "세법 개정안의 주요 변경 사항 : 한인동포신문(몽골)",
-    "source": "뉴스케이",
-    "publishedAt": "2026-10-19T13:41:24+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEOTYtUXBxb1VlYy1vVFhyNXI1TU93SlZhRXM5VUlKeDVucGIxaW5aWUplUktqdHV1S2l3SzZfTnVDcGRrVFpzREZKZElNcnRpQlRmSm02S1dEZw?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-tax-law-revision-ca40e88dddf05651",
-    "type": "news",
-    "topicId": "news-tax-law-revision",
-    "label": "더존비즈온 ‘TAX Leaders Summit’ 첫 강연서 절세 해법 제시",
-    "topic": "세법개정안 뉴스",
-    "detectedAt": "2026-10-20T10:10:35+09:00",
-    "plainSummary": "더존비즈온 ‘TAX Leaders Summit’ 첫 강연서 절세 해법 제시",
-    "source": "조세플러스",
-    "publishedAt": "2026-10-15T18:52:44+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tUWRiVG0xa19rVTUwazlQY0swNHY5aU5VOGVpNXB1cjVuZ0NCWDJnS3hEY3pTQUNTTVR0empkSEFXeWZNbW9vZ1JaVTYwRlBYQ21IalhOSmvSAVNBVV95cUxQTmdvSmtMUmlSTGthRS1DVTY5bzJ4N0NkVm14b1hHRF9qZGNCQXFqY2JRTEtuZHlqWUcyaUIzYnV0Z3dCRjZHbmNwTkoxV01BQTJnSQ?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-tax-law-revision-b059707c11c301ea",
-    "type": "news",
-    "topicId": "news-tax-law-revision",
-    "label": "국세청 세법 개정건의 81% 미반영… 반복 건의 실효성 논란",
-    "topic": "세법개정안 뉴스",
-    "detectedAt": "2026-10-20T10:10:35+09:00",
-    "plainSummary": "국세청 세법 개정건의 81% 미반영… 반복 건의 실효성 논란",
-    "source": "대구광역일보",
-    "publishedAt": "2026-10-14T05:33:34+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5uS0lFamhYTXFUZzE2cjd4OTBQN251akxvcktpVk56YlZJZU1OREwtR252N0N3cUpRSWpWWU5hVFgtODdpZTZwdFJ2RExyYWZwN3htaWxYM1o?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-ctpa-revision-939f345f03eb85c8",
-    "type": "news",
-    "topicId": "news-ctpa-revision",
-    "label": "문진석 의원 , 필수의료병원 가업상속공제 포함 「 상속세법 일부개정법률안 」 ,코로케이션 방식 데이터센터 투자세액공제 적용하는 「 조세특례제한법 일부개정법률안 」 대표발의",
-    "topic": "조세특례제한법 개정 뉴스",
-    "detectedAt": "2026-10-20T10:10:35+09:00",
-    "plainSummary": "문진석 의원 , 필수의료병원 가업상속공제 포함 「 상속세법 일부개정법률안 」 ,코로케이션 방식 데이터센터 투자세액공제 적용하는 「 조세특례제한법 일부개정법률안 」 대표발의",
-    "source": "일간대한뉴스",
-    "publishedAt": "2026-10-20T09:36:01+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fZlVhNC14RjhCRXEtcXVBMGNWOXVtUU40SmxzdnJ0WHZDMU91bHZsc2U5MzhaQkR6d0xEX0NlYldEdU45YUdPWmtRYmpvS1kzUjZpalFqUG1oVGlreTM0TU13dVY3SG8?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-ctpa-revision-c2de0293a3675a7d",
-    "type": "news",
-    "topicId": "news-ctpa-revision",
-    "label": "문진석, 병원 가업상속공제 유지·AI 데이터센터 투자세액공제 추진",
-    "topic": "조세특례제한법 개정 뉴스",
-    "detectedAt": "2026-10-20T10:10:35+09:00",
-    "plainSummary": "문진석, 병원 가업상속공제 유지·AI 데이터센터 투자세액공제 추진",
-    "source": "세정일보",
-    "publishedAt": "2026-10-20T09:05:29+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Ea0VJRTljTEFPY2xnNWptU2oyWGR3RUdDVEdxaHZ6dWxnSUxVSTVscEdSRmtjakdKbXlWYUxta2oyb2M2dmNKZV8xZEw0S3VUcTdYNURMYzM0elJNZThBZlBPQUJld0JYcHE1VQ?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-corp-tax-revision-20fd6b148e1007e9",
-    "type": "news",
-    "topicId": "news-corp-tax-revision",
-    "label": "2026 정부 세제개편안 국제조세 분야 분석과 대응",
-    "topic": "법인세법 개정 뉴스",
-    "detectedAt": "2026-10-20T10:10:35+09:00",
-    "plainSummary": "2026 정부 세제개편안 국제조세 분야 분석과 대응",
-    "source": "법률신문",
-    "publishedAt": "2026-10-19T10:18:16+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTWGhsdHFVdThsYUdQV3lWRTktWFNIamZqTWhnYmdJS1c5bU9nNzdCTElwZ2x0WEFEVE41bXRFUS0tTklCMVdmUUVJeTVoU0E2R2gxV3RRYlh5c3FUTDBCQ0c1bEQ5dTFxR2NxRi1vRlEyZ9IBckFVX3lxTFBTWGhsdHFVdThsYUdQV3lWRTktWFNIamZqTWhnYmdJS1c5bU9nNzdCTElwZ2x0WEFEVE41bXRFUS0tTklCMVdmUUVJeTVoU0E2R2gxV3RRYlh5c3FUTDBCQ0c1bEQ5dTFxR2NxRi1vRlEyZw?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-rnd-credit-b099acc251593671",
-    "type": "news",
-    "topicId": "news-rnd-credit",
-    "label": "[라정주의 딴지경제] \"노란봉투법, R&D 세액공제 효과까지 부정적으로\"",
-    "topic": "연구개발 세액공제 뉴스",
-    "detectedAt": "2026-10-20T10:10:35+09:00",
-    "plainSummary": "[라정주의 딴지경제] \"노란봉투법, R&D 세액공제 효과까지 부정적으로\"",
-    "source": "신아일보",
-    "publishedAt": "2026-10-19T05:20:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9rSmg3MExCRDR0aklEelpRQlAzYUF3dnNwRkhnbk1BMWJLanZEYmZyUjRmUE1kOUprdE5yY1RwVFBIeUpuUmYxWEw2SWdYbnNUOUVxcEFablptb3d3d3VxUFNRaWs4X3JxdkRVR3BFakU?oc=5",
-    "tags": [
-      "연구인력개발비세액공제"
-    ]
-  },
-  {
-    "id": "news-sme-credit-9912e7c5ae834248",
-    "type": "news",
-    "topicId": "news-sme-credit",
-    "label": "한국세무사회, `중소기업 특별세액감면 대상에 세무사업 포함 추진'",
-    "topic": "중소기업 특별세액감면 뉴스",
-    "detectedAt": "2026-10-20T10:10:35+09:00",
-    "plainSummary": "한국세무사회, `중소기업 특별세액감면 대상에 세무사업 포함 추진'",
-    "source": "세무사신문",
-    "publishedAt": "2021-04-26T16:00:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wVjVsWl9hRHlwemFfNTVDUHJYT1Qtb1BHY29LUHZJeHdXbkpkak1ob2VSSHZmUGpZbFI1WHRONTc0aXMzbUNZejNJZ2kyZk1kaFlSa1NjZ0xpZlpYd0RIYnFxSURZSE0yM210Yw?oc=5",
-    "tags": [
-      "중소기업특별세액감면"
-    ]
-  },
-  {
-    "id": "news-sme-credit-68cf2aefd3dc8f3b",
-    "type": "news",
-    "topicId": "news-sme-credit",
-    "label": "치과의원도 중소기업 특별세액감면 혜택",
-    "topic": "중소기업 특별세액감면 뉴스",
-    "detectedAt": "2026-10-20T10:10:35+09:00",
-    "plainSummary": "치과의원도 중소기업 특별세액감면 혜택",
-    "source": "치의신보",
-    "publishedAt": "2016-12-05T17:00:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGRkFzdzNMWXg1MWNZRkZISWhteHpuUE95RWUzNEMwSnVFRnZJNWVSQmEwNWFlUXpJTWFwenFZSjdGV04tOWp2dVd6Nk1xdWpVM3hVTm9aREk3bmlFcC1maEJ0VFE3ckk?oc=5",
-    "tags": [
-      "중소기업특별세액감면"
-    ]
-  },
-  {
-    "id": "news-foreign-credit-075f163b2f229bb7",
-    "type": "news",
-    "topicId": "news-foreign-credit",
-    "label": "중국서 못 받은 세액공제, 일본 소득엔 못 쓴다…대법 “국가별 계산”",
-    "topic": "외국납부세액공제 뉴스",
-    "detectedAt": "2026-10-20T10:10:35+09:00",
-    "plainSummary": "중국서 못 받은 세액공제, 일본 소득엔 못 쓴다…대법 “국가별 계산”",
-    "source": "이택스뉴스",
-    "publishedAt": "2026-10-19T09:20:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9DMGhjVEV4cXY5aVdpYkRYdmp6T3A1bk5BSTVjaUZmMm5NNnhkSzlnd3FiaGF5NDJ0bEJyOVUtclM5SnJZbHp2eEhZN0FGNUhzU0xMRTREV0RhU2hRVTlXSFdaQTR5VzBWY3c?oc=5",
-    "tags": [
-      "외국납부세액공제"
-    ]
-  },
-  {
-    "id": "news-construction-1a1cda4ea5544c1a",
-    "type": "news",
-    "topicId": "news-construction",
-    "label": "연세대, 첫 ‘기업승계 최고위 과정’…건설업 승계·매각 해법은",
-    "topic": "건설업 세제 뉴스",
-    "detectedAt": "2026-10-20T10:10:35+09:00",
-    "plainSummary": "연세대, 첫 ‘기업승계 최고위 과정’…건설업 승계·매각 해법은",
-    "source": "대한경제",
-    "publishedAt": "2026-09-14T16:00:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qeWw3aXhjWF9aN056RWl4MENUQV9qQVZ6a0NXUG5Rb2NGSTRncURtVkdURU5weEhuZURFUVYyQU9uUkVfLXZNT3JndmYwNENvTWRqVW11eExNXzNoZ0FJWDRfTHEwV1k1bGl6ZWZjNExUMk5I?oc=5",
-    "tags": [
-      "construction"
-    ]
-  },
-  {
-    "id": "news-construction-5d87278a89686dee",
-    "type": "news",
-    "topicId": "news-construction",
-    "label": "국토부와 건설업 활로 모색하는 전북도",
-    "topic": "건설업 세제 뉴스",
-    "detectedAt": "2026-10-20T10:10:35+09:00",
-    "plainSummary": "국토부와 건설업 활로 모색하는 전북도",
-    "source": "부산파이낸셜뉴스",
-    "publishedAt": "2026-10-04T16:00:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqNG1uWWpTbXMzeVFvbFFYQlV1SU01YWs1TTRneE1VYU1EM29hSGdONWhMdGQtMl9kUlEyZEcyOE93a1V2Qk01T2ZOOGU2Z0tUV2tTYTVFUi04VHRC?oc=5",
-    "tags": [
-      "construction"
-    ]
-  },
-  {
-    "id": "news-construction-b90a124af1f23ad6",
-    "type": "news",
-    "topicId": "news-construction",
-    "label": "강남 아파트 등 247채 굴리며 탈세…임대업자 세무조사 착수",
-    "topic": "건설업 세제 뉴스",
-    "detectedAt": "2026-10-20T10:10:35+09:00",
-    "plainSummary": "강남 아파트 등 247채 굴리며 탈세…임대업자 세무조사 착수",
-    "source": "연합뉴스",
-    "publishedAt": "2026-03-30T16:00:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zWTZOUktfM2gtZjFIZ2J4NDZUR1BtZm5KZ0d4WlRnQXdXVTNyOXowbUMzRW52UEdmQW5xelhTSHVTYVRrQWNwWlNiWjdJN0tscHZFVlNWcDRXWjDSAWBBVV95cUxNVWs4azFQMllmWm9LWWxuZkp0Z3lhcmxvVXR0aWhqT2wtMTdhTHpxVFJvYWZzWEFaNWluQXlkZFFTNHg1OTdhczFVVkJocWhFaFI5c0ozRXJZYkx2YmlOamw?oc=5",
-    "tags": [
-      "construction"
-    ]
-  },
-  {
-    "id": "news-exporter-402e985a318fe6c1",
-    "type": "news",
-    "topicId": "news-exporter",
-    "label": "공급망 개발을 위한 세제 혜택",
-    "topic": "수출기업 세제지원 뉴스",
-    "detectedAt": "2026-10-20T10:10:35+09:00",
-    "plainSummary": "공급망 개발을 위한 세제 혜택",
-    "source": "Vietnam.vn",
-    "publishedAt": "2026-10-10T10:39:43+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBfLTJ2MGlTT0NVTUZnOFFZN0FjYXJ1WjJpaHEyb2R0R2ZvcjhfcHM1dXR0LWRCdzlMcUcwM1VTNmVOOTB4VDJGRHo4aXgzTkhyRHdEVGZHcWc5NTBHSVNWTDBycV9telRyYzk3YjFSX3FyNE9z?oc=5",
-    "tags": [
-      "exporter"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-7d6585d1284b3169",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "[단독] \"돈 내면 그만?\"…사립 상급종병 중 장애인 고용 의무 충족 단 2곳",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-10-20T10:10:35+09:00",
-    "plainSummary": "[단독] \"돈 내면 그만?\"…사립 상급종병 중 장애인 고용 의무 충족 단 2곳",
-    "source": "청년의사",
-    "publishedAt": "2026-10-20T06:59:07+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jV3lUcGlhWlVzZHJVNGRqUjctejZKUjM0UU40ekpnSkdFNkxKRkktOVA0aElqemRjR3Y3bG1mNVkwRlM2c3NJOGpKQzVzdkRiTWdiNGwzRTFpWEVQVjdMYTl5M3RTN25WSzJwd3ctWWtXVkXSAXNBVV95cUxNY1d5VHBpYVpVc2RyVTRkalI3LXo2SlIzNFFONHpKZ0pHRTZMSkZJLTlQNGhJanpkY0d2N2xtZjVZMEZTNnNzSThqSkM1c3ZEYk1nYjRsM0UxaVhFUFY3TGE5eTN0UzduVksycHd3LVlrV1ZF?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-1be595910babe26f",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "이양수 의원, 수협 장애인 의무고용 미달로 5년간 30억원 부담",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-10-20T10:10:35+09:00",
-    "plainSummary": "이양수 의원, 수협 장애인 의무고용 미달로 5년간 30억원 부담",
-    "source": "전국매일신문",
-    "publishedAt": "2026-10-19T13:51:03+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13bmhYWHI5b2llSTJPZ0R5eDQwRVF2R2w0ZVh5YlZLNHJEb2tTT0VldGg5WE9nbHg2QU11MzJFdTlBXzNMdXJaN0FkM1dMd0tZVUNDa1JyTzVzUkRiYzJfWFkwcUN5X3RqZENieUxR?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-depreciation-683efd1ef705ec76",
-    "type": "news",
-    "topicId": "news-depreciation",
-    "label": "GPU 값어치 얼마나 남을까…빨라진 감가 주기에 ‘AI 투자’ 수익성 우려",
-    "topic": "감가상각비 뉴스",
-    "detectedAt": "2026-10-20T10:10:35+09:00",
-    "plainSummary": "GPU 값어치 얼마나 남을까…빨라진 감가 주기에 ‘AI 투자’ 수익성 우려",
-    "source": "한겨레",
-    "publishedAt": "2026-10-19T19:05:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0cmtJU3NuYWtxUlVGMWFDV2piMzNoeG9qTXZBYlhTVk1lQmJrckhKRDVYLW1LSG02TzNaVGpYVUxFckJxM3ZsdXlPc2l1ZEY5V0hJeExyWW10WjVkNmdjLU1SdDNHOUE?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-depreciation-e1a14b17a01af5c1",
-    "type": "news",
-    "topicId": "news-depreciation",
-    "label": "설비 비용은 취득·수선·감가상각으로 나눠 기록",
-    "topic": "감가상각비 뉴스",
-    "detectedAt": "2026-10-20T10:10:35+09:00",
-    "plainSummary": "설비 비용은 취득·수선·감가상각으로 나눠 기록",
-    "source": "비건뉴스",
-    "publishedAt": "2026-10-19T11:47:11+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmTEZTRFNGQU55cnZFZTJPbnNlV0I3SV9PQTNjTFh5NmlBQllRYmhKNXZOWTQxV1NCUDNYOVVpSUgzbnM5Ny1ScnhxSGdtcFEtLTZIeFcwZVJwZWNnYm1sLWlsMjFpQQ?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
     "id": "news-tax-law-revision-02dcb8044246daf9",
     "type": "news",
     "topicId": "news-tax-law-revision",
@@ -16084,6 +15799,261 @@
     "source": "마켓인",
     "publishedAt": "2026-12-15T13:32:07+09:00",
     "articleUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBKcm1sdk93d3JZQW9KMDdrSnhfU2JSSjg2alVVUy05VEpCNTNOTW9tQ0VKSTJuczM4c3JxWnJMZlZIcy1ocEZ1bWpxbW9QSmhzcUZHbHFWeGJGNWM3ZXFOZ2lzbVQ3Q0oyZ1cxZDhrUTgyX3c?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-55d928c56d96e1a5",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "충북 렌터카업계 “장기렌터카 증세 반대…지방세법 개정안 철회하라”",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2026-12-19T10:21:39+09:00",
+    "plainSummary": "충북 렌터카업계 “장기렌터카 증세 반대…지방세법 개정안 철회하라”",
+    "source": "충청타임즈",
+    "publishedAt": "2026-12-18T15:00:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0xQmxZUDZraURnUzZubXZEaGQ3WnZ3NzNVYVFCallCMUsyNWxCczd4cEpoM1JveDZ4REdlbVlfcXhPWkpwLTdFQkhpTVVmNzZBYUFBd2E1VHlVbTBEMVlyNC1WTE9JdEFy?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-d8bd4c1256f43283",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "충북렌터카조합 \"취득세·자동차세 인상 반대…세법 개정안 철회\"",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2026-12-19T10:21:39+09:00",
+    "plainSummary": "충북렌터카조합 \"취득세·자동차세 인상 반대…세법 개정안 철회\"",
+    "source": "뉴스1",
+    "publishedAt": "2026-12-18T16:28:22+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PU19TekVlbzVVX21DTW1ubUF2dTFDWXZLR3RsNWFCUGJ5U2NodTVDQVFaRm5RQ3pXT1NPaXdxRzczSHV4aWUybjRGTWN5eFhHZjhiNWpFLWhwMEk0TkMw?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-8f1f7b5553e0fd7c",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "2025년 세법개정안 정부안 확정",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2026-12-19T10:21:39+09:00",
+    "plainSummary": "2025년 세법개정안 정부안 확정",
+    "source": "서울Pn",
+    "publishedAt": "2026-12-18T13:35:12+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBqWTlSSmRSRE45VUl0Znc3Q1k0V0tlVEtHdEFLMVI3RlNPQVRsc2h2SmxrV0JSTlJDZVRQc2pNTGk1MTN4b2N2MV8xMG5Na3ZuMTBMS1RMTHd6dElYMmo2R2Fsc0dPd2E4bmloR2tDZDVocVdORTNWWXJ3cw?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-e3484cea65bcaa0e",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "세법 개정안 5건 국회 통과",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2026-12-19T10:21:39+09:00",
+    "plainSummary": "세법 개정안 5건 국회 통과",
+    "source": "유스연합",
+    "publishedAt": "2026-12-16T08:55:53+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9NNEk5NVZoZEcxZFhfSjVGc2VUdVVYWmVNTDVSOTZyS0k3bTYxZTFYZE5McmxJLTdkRFFWYW4xQlMxUDBhY2JoR1ltQXF6WkdxYU1N?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-ctpa-revision-c279463f9d19607d",
+    "type": "news",
+    "topicId": "news-ctpa-revision",
+    "label": "김예지 의원, 장애인 고용기업 세제지원 확대 추진",
+    "topic": "조세특례제한법 개정 뉴스",
+    "detectedAt": "2026-12-19T10:21:39+09:00",
+    "plainSummary": "김예지 의원, 장애인 고용기업 세제지원 확대 추진",
+    "source": "미디어생활",
+    "publishedAt": "2026-12-18T00:52:41+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBvQXVBeDhjYkdWWFhMOWh5eXd4bUFHUERGRXFHaEdXTkFERHdkVjV5SldoWURabzRZRHQxajJ0aU1xT2xhX0Y0UHRHY0NLTVF5eXpzOG5ENzFDMGI5UnVxdXVLM1RDMW5PX1E?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-corp-tax-revision-701847a12fb3c2db",
+    "type": "news",
+    "topicId": "news-corp-tax-revision",
+    "label": "2026년 세제개편안, 기업의 대응 전략은…삼일PwC, 설명회 개최",
+    "topic": "법인세법 개정 뉴스",
+    "detectedAt": "2026-12-19T10:21:39+09:00",
+    "plainSummary": "2026년 세제개편안, 기업의 대응 전략은…삼일PwC, 설명회 개최",
+    "source": "PwC",
+    "publishedAt": "2026-08-27T16:00:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43d2tRX1M2WWFyR2djSWhsLWVhRzJvUHZCeFItTHBxLU5CdjBTRDFjVy04dlRQRUVIR0kwcDZjRF9UUGdieTRDNXI4VXFnem55U0pUd3NIZlN4eXU5UWdNNWlfT1V2dw?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-corp-tax-revision-834e578ce92da1ea",
+    "type": "news",
+    "topicId": "news-corp-tax-revision",
+    "label": "해외 자회사 사업구조 개편 지원…수입배당금 익금불산입 95%→100% > 법인세",
+    "topic": "법인세법 개정 뉴스",
+    "detectedAt": "2026-12-19T10:21:39+09:00",
+    "plainSummary": "해외 자회사 사업구조 개편 지원…수입배당금 익금불산입 95%→100% > 법인세",
+    "source": "조세일보",
+    "publishedAt": "2026-11-30T17:00:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOOGp3dENFVkFFN3o0eC1kR1RXRi1XNW1VeUp1aXVYaUx3QkRValdJNW9VVHJxaUhoZkVwdVRQVDdNMFpMVFF3QXRGNmhzZXc4Nks4QmgxYnV5SG9LMng3Mi1pQlJFcTgwdUV6X2tlZVBZNWFwWnpfVzBwOVA0dnhLa0dndFoyeHM4NDhkUTk1M3VvcUhyUDVWMVdJX2czRUhIVEJ4WU5YNHFMTGhTbTRIY3R3aFphQm9hQW1MNGozQ3RmYnJCc2FCcDdvMEtSMm9PNEtycXFZUXRQMnJoYmc?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-rnd-credit-01bd77521348164f",
+    "type": "news",
+    "topicId": "news-rnd-credit",
+    "label": "AI 구독료·토큰 사용료도 연구개발비로…산업계, 세액공제 기준 마련 촉구",
+    "topic": "연구개발 세액공제 뉴스",
+    "detectedAt": "2026-12-19T10:21:39+09:00",
+    "plainSummary": "AI 구독료·토큰 사용료도 연구개발비로…산업계, 세액공제 기준 마련 촉구",
+    "source": "산업일보",
+    "publishedAt": "2026-12-18T16:55:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiREFVX3lxTE41Mk5URWhuSlkzRzlBdUpNYUY2cEpyOWtLUTE0T19PY2NyY0ZRT2QxcFdFM0ZzZDVCWmJyWjNvemFTY1Q3?oc=5",
+    "tags": [
+      "연구인력개발비세액공제"
+    ]
+  },
+  {
+    "id": "news-rnd-credit-999cce8001ef8d0e",
+    "type": "news",
+    "topicId": "news-rnd-credit",
+    "label": "제바협, 국세청에 \"R&D 세액공제 이월기간 늘려달라\"",
+    "topic": "연구개발 세액공제 뉴스",
+    "detectedAt": "2026-12-19T10:21:39+09:00",
+    "plainSummary": "제바협, 국세청에 \"R&D 세액공제 이월기간 늘려달라\"",
+    "source": "메디칼타임즈",
+    "publishedAt": "2026-12-18T09:26:13+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBCMldBWmpVODVzUXlvR1ZZUHkyQXhFbXpZLVVUU245WGk2bFM2MGZUS3FTcXh4WDNlQXZPYXltMW5IQlo4YkhhOVJnOUV1aDZ6UHBzSTVZQWFKT1FoZXNsV09XS3dBeXp1MHljT3FLcWNqUQ?oc=5",
+    "tags": [
+      "연구인력개발비세액공제"
+    ]
+  },
+  {
+    "id": "news-honest-report-26fd7a0028dd10c5",
+    "type": "news",
+    "topicId": "news-honest-report",
+    "label": "“취득세 성실신고확인제 도입” 세무사의 첫 지방세 업역 열었다",
+    "topic": "성실신고 확인비용 뉴스",
+    "detectedAt": "2026-12-19T10:21:39+09:00",
+    "plainSummary": "“취득세 성실신고확인제 도입” 세무사의 첫 지방세 업역 열었다",
+    "source": "세무사신문",
+    "publishedAt": "2026-12-18T16:17:30+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE90NXUwclFvNTV2dWxMSEdaeWV0eXJMemNJZTltbHpFQWwzUEktcTJwNFJPQ1JZLVVIMDlIUWtoSVJjNzluUno2TnlaYS1xVDNmZVZkWmZ5dTlOc0lDMkRtb0RCbG9ycHF3bE8yLXBn?oc=5",
+    "tags": [
+      "성실신고확인비용세액공제"
+    ]
+  },
+  {
+    "id": "news-honest-report-0d2f5de3b021d647",
+    "type": "news",
+    "topicId": "news-honest-report",
+    "label": "취득세 성실신고확인제 도입 ‘초읽기’…세무사 지방세 검증 업역 열린다",
+    "topic": "성실신고 확인비용 뉴스",
+    "detectedAt": "2026-12-19T10:21:39+09:00",
+    "plainSummary": "취득세 성실신고확인제 도입 ‘초읽기’…세무사 지방세 검증 업역 열린다",
+    "source": "세정일보",
+    "publishedAt": "2026-12-18T16:19:20+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE11QWktTmFFNXVtQVNBTEM1OHhxU3YzcEVlY3JMazhYM0NqOW41bzRFT1hkcnItMGdRTDVueFc5VE1NemNSc25qZFRSMjNJMVJTRjZwM3ZqSmRDdDJnNWVNS0FLcGI5bnBRSnVteg?oc=5",
+    "tags": [
+      "성실신고확인비용세액공제"
+    ]
+  },
+  {
+    "id": "news-honest-report-04b5d817b65d0d20",
+    "type": "news",
+    "topicId": "news-honest-report",
+    "label": "2013 성실신고확인…핵심사항 '15가지'",
+    "topic": "성실신고 확인비용 뉴스",
+    "detectedAt": "2026-12-19T10:21:39+09:00",
+    "plainSummary": "2013 성실신고확인…핵심사항 '15가지'",
+    "source": "intn.co.kr",
+    "publishedAt": "2013-06-14T16:00:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBSbW11ZEtPMFBaUTVyMTdzR1RVWVVjNXYweUJISjg1ZG52STVCTUJzcFBYQXZndFVKN0lXTFJYVWlFUU5hd1ZGbE51RUk1eWJSWGlfN0YxZnhfS1k2Nnd0YUpwa3pweC1M?oc=5",
+    "tags": [
+      "성실신고확인비용세액공제"
+    ]
+  },
+  {
+    "id": "news-disabled-levy-13ec56e819f9f16a",
+    "type": "news",
+    "topicId": "news-disabled-levy",
+    "label": "장애인의무고용, 여전히 돈으로 면죄부…작년 부담금 9천억 신고",
+    "topic": "장애인고용부담금 뉴스",
+    "detectedAt": "2026-12-19T10:21:39+09:00",
+    "plainSummary": "장애인의무고용, 여전히 돈으로 면죄부…작년 부담금 9천억 신고",
+    "source": "韓聯社",
+    "publishedAt": "2026-12-18T20:23:59+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sNnNIRGxLWUJzdVlhLWtjMXRidkRBb2FFQjRMeVVqclRMYmMwOVNFZTh4RTZyT3lsQk1fcXRmSW4yNzVmMEJQczdNZGMxMzhTVC1RUTFObHRjdFQxYlgyZ0RqYTFZWEN5Rms1eTlseExWS3RUSGYycA?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-disabled-levy-2bd5ef07252b4372",
+    "type": "news",
+    "topicId": "news-disabled-levy",
+    "label": "장애인 고용 상습 외면 기업…부담금 '핀셋 인상' 추진",
+    "topic": "장애인고용부담금 뉴스",
+    "detectedAt": "2026-12-19T10:21:39+09:00",
+    "plainSummary": "장애인 고용 상습 외면 기업…부담금 '핀셋 인상' 추진",
+    "source": "대한경제",
+    "publishedAt": "2026-12-18T16:00:45+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xQVI5S3dhaHROdkRBMWEtZXVtMGhMRGJzRXdVQk5CY0RMMmVPMG41OVhpcVZfTjA3dVFwbm9BbVJOSGE1X3dnNG1YYnQzZmFrbWxEUW1JYVJhV2liYV9GR0pzTzc5VnZYMXB4TDNKWEZ6RUpR?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-disabled-levy-a26f9ff8f1a60c80",
+    "type": "news",
+    "topicId": "news-disabled-levy",
+    "label": "목포시의회 홍건숙 의원, “장애인 공무원 고용, 예산으로 책임을 대신하지 말아야”",
+    "topic": "장애인고용부담금 뉴스",
+    "detectedAt": "2026-12-19T10:21:39+09:00",
+    "plainSummary": "목포시의회 홍건숙 의원, “장애인 공무원 고용, 예산으로 책임을 대신하지 말아야”",
+    "source": "시사일보",
+    "publishedAt": "2026-12-18T15:53:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9fY2VYMTNZNnBpWnlWX282ZzBDS2pTM2ltYWpEZ1J5UDEtYnBCbXV6RE8tbDJ5NEpXdEhPNmd4TW5aYWZISlcyQnZiQVo?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-disabled-levy-7830fe5f8b06002c",
+    "type": "news",
+    "topicId": "news-disabled-levy",
+    "label": "[심층] 장애인 의무고용 267곳 명단 공표…일본은 '맨 끝 5곳', 독·프는 이름 대신 부담금",
+    "topic": "장애인고용부담금 뉴스",
+    "detectedAt": "2026-12-19T10:21:39+09:00",
+    "plainSummary": "[심층] 장애인 의무고용 267곳 명단 공표…일본은 '맨 끝 5곳', 독·프는 이름 대신 부담금",
+    "source": "피디언뉴스",
+    "publishedAt": "2026-12-18T10:55:14+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ENUU4QnJEaEl2QnJETU9wM2h3LTdKb3B4eElDQ0NneFp1Rm5YNU1oVkxMRTZ4dWg4dWtqYlhUQUl0Y1dSd3I1alRWYnJtS0NORkxLbG5vaUlNRmRC?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-depreciation-1966e0c1bee41b01",
+    "type": "news",
+    "topicId": "news-depreciation",
+    "label": "월스트리트 'AI 칩 담보 금융' 열풍…2320억 달러 몰렸지만 '감가상각'이 뇌관",
+    "topic": "감가상각비 뉴스",
+    "detectedAt": "2026-12-19T10:21:39+09:00",
+    "plainSummary": "월스트리트 'AI 칩 담보 금융' 열풍…2320억 달러 몰렸지만 '감가상각'이 뇌관",
+    "source": "www.cn-insight.kr",
+    "publishedAt": "2026-12-18T11:38:20+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xUG1pZElZQVNIRWZkcnVhVzFqblNIUHRUcjh2bWtKd1RYOWlELUdVOVBJVGdsUWo0VC10bi16TlZEaEZtZXo5R3NNQXdCWUdfMWxWenYtNmFwTzZGWVJMc3dRdHkxcXdZRmc?oc=5",
     "tags": [
       "전체"
     ]
