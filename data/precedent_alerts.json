@@ -1020,5 +1020,22 @@
     "tags": [
       "전체"
     ]
+  },
+  {
+    "id": "prec-wrongful-calc-630471",
+    "type": "precedent",
+    "topicId": "prec-wrongful-calc",
+    "label": "부당행위계산부인 판례",
+    "detectedAt": "2026-12-21T10:14:56+09:00",
+    "plainSummary": "사실과 다른 세금계산서 여부 및 주식양도에 부당행위계산부인 적용 여부와 시가 평가 등",
+    "caseNumber": "서울행정법원-2026-구합-51335",
+    "judgmentDate": "2026.11.19",
+    "courtName": "서울행정법원",
+    "caseType": "일반행정",
+    "sourceName": "국세법령정보시스템",
+    "detailUrl": "https://www.law.go.kr/DRF/lawService.do?target=prec&ID=630471&type=HTML",
+    "tags": [
+      "전체"
+    ]
   }
 ]
