@@ -1037,5 +1037,73 @@
     "tags": [
       "전체"
     ]
+  },
+  {
+    "id": "prec-startup-630503",
+    "type": "precedent",
+    "topicId": "prec-startup",
+    "label": "창업중소기업 세액감면 판례",
+    "detectedAt": "2026-12-27T10:31:50+09:00",
+    "plainSummary": "1인미디어콘텐츠창작자의 조특법 제6조 창업중소기업 세액감면대상 해당 여부",
+    "caseNumber": "서울행정법원2026구합51313",
+    "judgmentDate": "2026.11.19",
+    "courtName": "서울행정법원",
+    "caseType": "일반행정",
+    "sourceName": "국세법령정보시스템",
+    "detailUrl": "https://www.law.go.kr/DRF/lawService.do?target=prec&ID=630503&type=HTML",
+    "tags": [
+      "창업중소기업세액감면"
+    ]
+  },
+  {
+    "id": "prec-startup-630501",
+    "type": "precedent",
+    "topicId": "prec-startup",
+    "label": "창업중소기업 세액감면 판례",
+    "detectedAt": "2026-12-27T10:31:50+09:00",
+    "plainSummary": "1인미디어콘텐츠창작자의 조특법 제6조 창업중소기업 세액감면대상 해당 여부",
+    "caseNumber": "서울행정법원2026구합51313",
+    "judgmentDate": "2026.11.19",
+    "courtName": "서울행정법원",
+    "caseType": "일반행정",
+    "sourceName": "국세법령정보시스템",
+    "detailUrl": "https://www.law.go.kr/DRF/lawService.do?target=prec&ID=630501&type=HTML",
+    "tags": [
+      "창업중소기업세액감면"
+    ]
+  },
+  {
+    "id": "prec-wrongful-calc-630555",
+    "type": "precedent",
+    "topicId": "prec-wrongful-calc",
+    "label": "부당행위계산부인 판례",
+    "detectedAt": "2026-12-27T10:31:50+09:00",
+    "plainSummary": "개인이 한국거래소에서 특수관계에 있는 법인세 상장주식을 양도한 경우 해당 거래일의 종가로 양도한 때에 한하여 부당행위계산부인 규정이 적용되지 아니함",
+    "caseNumber": "부산고등법원(창원)-2025-누-10167",
+    "judgmentDate": "2026.10.28",
+    "courtName": "부산고등법원(창원)",
+    "caseType": "일반행정",
+    "sourceName": "국세법령정보시스템",
+    "detailUrl": "https://www.law.go.kr/DRF/lawService.do?target=prec&ID=630555&type=HTML",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "prec-wrongful-calc-630557",
+    "type": "precedent",
+    "topicId": "prec-wrongful-calc",
+    "label": "부당행위계산부인 판례",
+    "detectedAt": "2026-12-27T10:31:50+09:00",
+    "plainSummary": "개인이 한국거래소에서 특수관계에 있는 법인세 상장주식을 양도한 경우 해당 거래일의 종가로 양도한 때에 한하여 부당행위계산부인 규정이 적용되지 아니함",
+    "caseNumber": "부산고등법원(창원)-2025-누-10167",
+    "judgmentDate": "2026.10.28",
+    "courtName": "부산고등법원(창원)",
+    "caseType": "일반행정",
+    "sourceName": "국세법령정보시스템",
+    "detailUrl": "https://www.law.go.kr/DRF/lawService.do?target=prec&ID=630557&type=HTML",
+    "tags": [
+      "전체"
+    ]
   }
 ]
