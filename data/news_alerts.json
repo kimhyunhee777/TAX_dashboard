@@ -1,335 +1,5 @@
 [
   {
-    "id": "news-tax-law-revision-31a39c9893beb113",
-    "type": "news",
-    "topicId": "news-tax-law-revision",
-    "label": "부승찬 의원 , 소방재원 국가책임 강화 위한 지방세법 개정안 대표발의",
-    "topic": "세법개정안 뉴스",
-    "detectedAt": "2026-11-02T10:40:06+09:00",
-    "plainSummary": "부승찬 의원 , 소방재원 국가책임 강화 위한 지방세법 개정안 대표발의",
-    "source": "중앙신문",
-    "publishedAt": "2026-11-01T18:11:55+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMipwNBVV95cUxPOG5laVhTNXUyRXFQeHNtUVc5QkdKQnl4RmxvSTFIT2laVkRsc3NCamRHeGFxbHVhMkJOUUMtNGRtXzU0T3owbWNabm5IUXJPTEJEeExmeUVEVkdEa1Ztc0VuNkNkS3NYOVh2VVFiUU9IR0ppeEJvbUpqbnZpSVlxQm41MGRzZHNOWjAzSUlmeUZ1clRxbGRTLVFpdGVWWVRNMkRjMTFXZFJhR2dHcnpxLTY5andSUWYwbzhORm9ZRG9lQXh6RjRxOGYwY3ZkbS1lb29oUFE2MmNwQzV3VjBuRGxwTWJyT3BJNFdXYTVaaFNJZFpXejZ5TDdlU3VQTDlrRm8ycnlfRXR6NjkyUUUzT1NuNXliVkl2WG5HOVJvWmMycGVfNjJXOWpBUGFsbDZMY3JUd3VqVGc2OVdwTU5rS1FDTmdJa3RrN0FVb3lISW9IRmpLeTlZS05HWkRxZnpoR2hwakM2NXhfc25IM0MtU0VhQ0tCUXVqTl9lNWtEMG1pT2ltTU16YXgyU2JfckFnWDJoUmxOZkFaUFFvazBReHY1QWl0VmM?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-tax-law-revision-433159e87882efc3",
-    "type": "news",
-    "topicId": "news-tax-law-revision",
-    "label": "세법 개정된 조합출자금과 조합예탁금 제도",
-    "topic": "세법개정안 뉴스",
-    "detectedAt": "2026-11-02T10:40:06+09:00",
-    "plainSummary": "세법 개정된 조합출자금과 조합예탁금 제도",
-    "source": "에이블뉴스",
-    "publishedAt": "2026-10-30T17:38:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1jZ3I0dGZHLU1HbG5SOE5zZllyZlVpOEloTDFmWWZ1Y19UMHpjUEZWdGxmUDczdTZIaFN0NXhsY1U0MXliZnk1dTFYeU9UYlBUb2daVFlXWkgxMGZwbEpUWGNDRmF0ZlRlM0FQamRR0gFyQVVfeXFMT1k5WldRbjNVaFJ0UnpFcm9rMGpaT2dvRndpTjliaU5LcGpjaWc1Yk55dy1OWkFOTTl4RG5vTTJ3Q0JNZlBEeDNWYWxMMnlFYXNVVTVoNy1neHhqUHFSeFhNck9WeXpXNTd3cDQtMkNMNVd3?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-tax-law-revision-2b28282d5e24832f",
-    "type": "news",
-    "topicId": "news-tax-law-revision",
-    "label": "한국조세법학회·국회입법조사처, 30일 세법개정 쟁점 논의",
-    "topic": "세법개정안 뉴스",
-    "detectedAt": "2026-11-02T10:40:06+09:00",
-    "plainSummary": "한국조세법학회·국회입법조사처, 30일 세법개정 쟁점 논의",
-    "source": "조세일보",
-    "publishedAt": "2026-10-29T12:42:55+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13Y3ZFd2lUV0UwSXJKdlhNQTBBMXd6Z1BzUDdtamg0cVpfY1NVTnZtbEtGR19QOFRJdnRqRHA2Q0IySjlKdG1TR19RZk1jUzl2Ujl2R1oxd3Mtb3JRcVdF?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-ctpa-revision-a124d80ef1304989",
-    "type": "news",
-    "topicId": "news-ctpa-revision",
-    "label": "조승래 의원, 미래 전략기술 육성 위한 조세특례제한법 개정안 대표발의",
-    "topic": "조세특례제한법 개정 뉴스",
-    "detectedAt": "2026-11-02T10:40:06+09:00",
-    "plainSummary": "조승래 의원, 미래 전략기술 육성 위한 조세특례제한법 개정안 대표발의",
-    "source": "조세플러스",
-    "publishedAt": "2026-10-29T09:55:05+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HT0dKZWY2SlZNbXBzSFBFLUZzNTRxTkZfR2c0a2JHTEtHcGZ6MVY5aDR2QzkyQ09IdGRQdGFoWXpMNTNpTVVHMzVvdnctanVpY2tSMXVvYWvSAVNBVV95cUxOYTFkRWsxN0E0RWpFNENOSU80aTJLNW1ZYTV3VlJHNWJQTjAzV3B6akRCTnJyd1ByZ2cyQjB1VjVVOEljbDV1d2stNm50a3o3Wjdkbw?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-ctpa-revision-004904f685e6dcc0",
-    "type": "news",
-    "topicId": "news-ctpa-revision",
-    "label": "김상훈, 인구감소지역 주택 추가 취득 과세특례 `31년까지 연장 추진",
-    "topic": "조세특례제한법 개정 뉴스",
-    "detectedAt": "2026-11-02T10:40:06+09:00",
-    "plainSummary": "김상훈, 인구감소지역 주택 추가 취득 과세특례 `31년까지 연장 추진",
-    "source": "세정일보",
-    "publishedAt": "2026-11-02T08:04:26+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXSi1TYV9hYWdCNXhTSzlpT0NwMmd1MXNjSjdWdW1tb0VrNkVTSXlrVkRKb3VLRzBRTVdWSm9sWEwwMWgzM3dQMk1EdFZ2enM4QnVLZEZJNXhtMGszQ0U3WTRrMUpKcG1YX09EUA?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-ctpa-revision-a6d24352b794e01a",
-    "type": "news",
-    "topicId": "news-ctpa-revision",
-    "label": "문진석 의원, `상속세법 일부개정법률안`, `조세특례제한법 일부개정법률안` 대표발의",
-    "topic": "조세특례제한법 개정 뉴스",
-    "detectedAt": "2026-11-02T10:40:06+09:00",
-    "plainSummary": "문진석 의원, `상속세법 일부개정법률안`, `조세특례제한법 일부개정법률안` 대표발의",
-    "source": "경기in",
-    "publishedAt": "2026-10-20T16:00:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5vRTBZY0J1OTA4X0VxZS0tWi1mWkNyem5NVVpRdzlDQUZibTlXWlFfSEpWM2xyTGxOUkJMQ3lQRHc?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-invest-credit-dff9ebae8e59802f",
-    "type": "news",
-    "topicId": "news-invest-credit",
-    "label": "내년 투자·R&D 세액공제 27조원…국세감면 증가분 79% 집중",
-    "topic": "통합투자세액공제 뉴스",
-    "detectedAt": "2026-11-02T10:40:06+09:00",
-    "plainSummary": "내년 투자·R&D 세액공제 27조원…국세감면 증가분 79% 집중",
-    "source": "이택스뉴스",
-    "publishedAt": "2026-10-30T08:10:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hN1dhV3g3X3hmbWpMWjZuQUZ4dFZfWUlQRVlsUTdJYURRaG5oaXNNOU5xMG5kbGRTNEp5WERDN3N5T2JvOGZFYWVuOXZDNTZ0THY4bjB2NmczUjZPRXFvUVE3OEVmWUNGckE?oc=5",
-    "tags": [
-      "통합투자세액공제"
-    ]
-  },
-  {
-    "id": "news-invest-credit-86df8c97a745b0f7",
-    "type": "news",
-    "topicId": "news-invest-credit",
-    "label": "\"필수의료 공백 막아야\"...병원 가업상속공제·AI데이터센터 세액공제 추진",
-    "topic": "통합투자세액공제 뉴스",
-    "detectedAt": "2026-11-02T10:40:06+09:00",
-    "plainSummary": "\"필수의료 공백 막아야\"...병원 가업상속공제·AI데이터센터 세액공제 추진",
-    "source": "조세일보",
-    "publishedAt": "2026-10-20T16:00:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1sREJwb0xrVTQ0NDJFVHBiNWg3cEZwcWtYOU1kS3pXY0VRb29EeGZxMTRvaXNsS2FCOTFYQzFnamIzZjV6LXctcTdxRjZMUUlVaXFDbWFLd0xMdzlJZkxqVjEyWUg4VTZHbmtiXy1vUEU?oc=5",
-    "tags": [
-      "통합투자세액공제"
-    ]
-  },
-  {
-    "id": "news-rnd-credit-a451c0d79b9dc994",
-    "type": "news",
-    "topicId": "news-rnd-credit",
-    "label": "R&D 투자 촉진하려면 노사협력이 뒷받침돼야",
-    "topic": "연구개발 세액공제 뉴스",
-    "detectedAt": "2026-11-02T10:40:06+09:00",
-    "plainSummary": "R&D 투자 촉진하려면 노사협력이 뒷받침돼야",
-    "source": "www.ebn.co.kr",
-    "publishedAt": "2026-11-02T09:19:22+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WWVlBLTFmSnFqdGEyNEJFRl9sNXp5UGVkZXRkN3l6X3cxcmZfd2JmZk4tWVZMWlBhOUJuUzdDc0lkbnhEcUgzd1JoQmYxeDBrVEtCanJYcHBkV0NmR25zbm1rbnkxZTRY?oc=5",
-    "tags": [
-      "연구인력개발비세액공제"
-    ]
-  },
-  {
-    "id": "news-rnd-credit-8b3e88b03685feed",
-    "type": "news",
-    "topicId": "news-rnd-credit",
-    "label": "“신약 R&D 세제 지원 확대”… 제약업계, 국세청과 간담회",
-    "topic": "연구개발 세액공제 뉴스",
-    "detectedAt": "2026-11-02T10:40:06+09:00",
-    "plainSummary": "“신약 R&D 세제 지원 확대”… 제약업계, 국세청과 간담회",
-    "source": "간호사신문",
-    "publishedAt": "2026-11-01T08:23:50+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9iZERWY1FMOV9EZ0otdXFybllXaXc2bjVGTlpzWVN3V1Z5cU5hRGRuQmt2Y3JGRm54bTV6b0d5UFc0V0R3akgtNUpZVGRuSl9rWGszeW9uYXVGVmY2Qnc4cGZOTDVVcklIZHdob3VR?oc=5",
-    "tags": [
-      "연구인력개발비세액공제"
-    ]
-  },
-  {
-    "id": "news-rnd-credit-10ee6d56ad6bc541",
-    "type": "news",
-    "topicId": "news-rnd-credit",
-    "label": "제약바이오업계, 국세청에 R&D 세액공제 확대·세무조사 부담 완화 건의",
-    "topic": "연구개발 세액공제 뉴스",
-    "detectedAt": "2026-11-02T10:40:06+09:00",
-    "plainSummary": "제약바이오업계, 국세청에 R&D 세액공제 확대·세무조사 부담 완화 건의",
-    "source": "PRESS9",
-    "publishedAt": "2026-10-30T16:59:42+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9scXdsQXFOV3ItUkF4QlpBdVVoaldMeG9hN1NUT1ZZY0pWMUUwMDhlUDRlamJUc0w1VjBJYWFCZVRSdHFHLUZNUWVaRnd6RjZFQmVqOEN5Q0ZMOHRvcXlGSEMtbjQ?oc=5",
-    "tags": [
-      "연구인력개발비세액공제"
-    ]
-  },
-  {
-    "id": "news-rnd-credit-082315f0378d229a",
-    "type": "news",
-    "topicId": "news-rnd-credit",
-    "label": "제약바이오업계, \"R&D 세제지원 확대 필요\"",
-    "topic": "연구개발 세액공제 뉴스",
-    "detectedAt": "2026-11-02T10:40:06+09:00",
-    "plainSummary": "제약바이오업계, \"R&D 세제지원 확대 필요\"",
-    "source": "e-의료정보",
-    "publishedAt": "2026-10-30T23:48:18+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtZkt3ZzViTGs3TWNSVEhNcFVwM1FvWVMwM3ItbFItS0VhTVRUX1E2ZmN1aDlxRV9TelRIQzVrVElmMV80TDItb2syQmhUeXlEVF9BNnRrS2pSQXJkdHJsaVB1aDE5MDFlQ1FjYURIa9IBb0FVX3lxTFAtZkt3ZzViTGs3TWNSVEhNcFVwM1FvWVMwM3ItbFItS0VhTVRUX1E2ZmN1aDlxRV9TelRIQzVrVElmMV80TDItb2syQmhUeXlEVF9BNnRrS2pSQXJkdHJsaVB1aDE5MDFlQ1FjYURIaw?oc=5",
-    "tags": [
-      "연구인력개발비세액공제"
-    ]
-  },
-  {
-    "id": "news-foreign-credit-6085595f7043fc87",
-    "type": "news",
-    "topicId": "news-foreign-credit",
-    "label": "“증권사 통한 ETF 금융소득 2천만원 초과자 외국납부세액공제 가능”",
-    "topic": "외국납부세액공제 뉴스",
-    "detectedAt": "2026-11-02T10:40:06+09:00",
-    "plainSummary": "“증권사 통한 ETF 금융소득 2천만원 초과자 외국납부세액공제 가능”",
-    "source": "Daily NTN",
-    "publishedAt": "2026-04-24T16:00:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QMmFvWEE3Z3VzMDlmOXZ2d2ZwYXduYTN4X0pmRFZpU1BmRnRmX1NXLUtIS3k5TUZodXFwN3ExajFuZC13YTEyWFctbTkzUkR6YTVjeDNxTWxzMGJ1SnZWT184RzU?oc=5",
-    "tags": [
-      "외국납부세액공제"
-    ]
-  },
-  {
-    "id": "news-construction-d1bf4ed20279f5c8",
-    "type": "news",
-    "topicId": "news-construction",
-    "label": "대한건설협회 이재명 정부에 “건설경기 활성화 위한 세제 개편 등 대책 기대”",
-    "topic": "건설업 세제 뉴스",
-    "detectedAt": "2026-11-02T10:40:06+09:00",
-    "plainSummary": "대한건설협회 이재명 정부에 “건설경기 활성화 위한 세제 개편 등 대책 기대”",
-    "source": "일요신문",
-    "publishedAt": "2025-06-04T16:00:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PUXlUR2VUUEJ2M2xqMVkxdFprZl9kbm9KN3BFUVQzc3Q1TnkybWFLcWZmVEdGNlpFR0RWR2NaQWxlNm92T09KQlhEZ1k4NEQzZjY2TDNyU2lQSGVFUUhmdVBHdkNZQQ?oc=5",
-    "tags": [
-      "construction"
-    ]
-  },
-  {
-    "id": "news-construction-a6bb9a79ce04f851",
-    "type": "news",
-    "topicId": "news-construction",
-    "label": "국힘 “세제개편안 ‘징벌적’ 세금폭력…원점 재검토해야”",
-    "topic": "건설업 세제 뉴스",
-    "detectedAt": "2026-11-02T10:40:06+09:00",
-    "plainSummary": "국힘 “세제개편안 ‘징벌적’ 세금폭력…원점 재검토해야”",
-    "source": "경북매일",
-    "publishedAt": "2026-08-11T16:00:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1EYzY2cFFibUlkemxVZF9sZTU2SThoZHd6aEFGWDlzMEpzaEg0aWJibEphYkhpcGRtbEctZDFWeTV6cWI2WllnOXhsZXNjOU9iems5U3dzTWtyZw?oc=5",
-    "tags": [
-      "construction"
-    ]
-  },
-  {
-    "id": "news-exporter-aad5cc95faac4487",
-    "type": "news",
-    "topicId": "news-exporter",
-    "label": "원주시, 중동리스크 대응 강화",
-    "topic": "수출기업 세제지원 뉴스",
-    "detectedAt": "2026-11-02T10:40:06+09:00",
-    "plainSummary": "원주시, 중동리스크 대응 강화",
-    "source": "강원일보",
-    "publishedAt": "2026-05-03T16:00:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5MQU05em8zM1h3WlE4bE9xX2ZZLXY5NnNTeE80N2F2bXRKMEFCcUktUW5zdDF4a1lwYnI1VzJqekVfNDNMWTE1TWZYck9GUHNkOWZaY3BzaTFESjg?oc=5",
-    "tags": [
-      "exporter"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-1d7207c7d63b493a",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "대형 증권사 9곳 장애인 미고용으로 5년간 부담금 251억원 납부",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-11-02T10:40:06+09:00",
-    "plainSummary": "대형 증권사 9곳 장애인 미고용으로 5년간 부담금 251억원 납부",
-    "source": "매일경제 마켓",
-    "publishedAt": "2026-11-02T10:33:39+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBsdjU1NDEwZVpFeTh5Nl9xUTdoMEtSSWhTZnZNUVpDTlN2RVJPS3djRHgwOUU1S2hfOVVqUHlRZEpHSHUzWURLTlNZMlNvWTRo?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-disabled-levy-725897c656979349",
-    "type": "news",
-    "topicId": "news-disabled-levy",
-    "label": "김남국 의원, “출연연 장애인 고용 4년 새 20% 감소 … 고용부담금만 138억 원 납부”",
-    "topic": "장애인고용부담금 뉴스",
-    "detectedAt": "2026-11-02T10:40:06+09:00",
-    "plainSummary": "김남국 의원, “출연연 장애인 고용 4년 새 20% 감소 … 고용부담금만 138억 원 납부”",
-    "source": "투데이안산",
-    "publishedAt": "2026-10-29T11:09:58+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpZG4xUTBsRURrY2lvMHJ0bXhVVUFKNndjeUxieFpqcmY5UEc4UXRyY0d4d2JkaEF5a0s3dE1EbndCQWVvZkpWcXVpRWhMMEJxZW42R2FyUXhjN3o3WGNrbnhoMzEyY2gtSjdkMnZ5cVJWd9IBckFVX3lxTFBpZG4xUTBsRURrY2lvMHJ0bXhVVUFKNndjeUxieFpqcmY5UEc4UXRyY0d4d2JkaEF5a0s3dE1EbndCQWVvZkpWcXVpRWhMMEJxZW42R2FyUXhjN3o3WGNrbnhoMzEyY2gtSjdkMnZ5cVJWdw?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-interest-nondeductible-8b657d09b38d5afa",
-    "type": "news",
-    "topicId": "news-interest-nondeductible",
-    "label": "[판세] 특수관계인 회생절차 개시되면 업무무관 가지급금 미회수의 ‘정당한 사유’ 인정 여부",
-    "topic": "지급이자 손금불산입 뉴스",
-    "detectedAt": "2026-11-02T10:40:06+09:00",
-    "plainSummary": "[판세] 특수관계인 회생절차 개시되면 업무무관 가지급금 미회수의 ‘정당한 사유’ 인정 여부",
-    "source": "세정일보",
-    "publishedAt": "2026-10-09T16:00:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9Wd19EQlVHU2x6V2NTM2VhaThsTXlNLTJtNWdvRlh2SW9uOENja1dZRDZMaV95M2lHXy1PZXlPTnFkcnZGWF9tSURFVWVPWTdTalB1R0g3d2ZVazlzSF95TjRCZU5LMHc0LWZ4LQ?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-asset-loss-acab75e1125fcce3",
-    "type": "news",
-    "topicId": "news-asset-loss",
-    "label": "키움증권, 평가손실 확대에 실적 부진…목표가 하향 [하나증권]",
-    "topic": "자산평가손실 뉴스",
-    "detectedAt": "2026-11-02T10:40:06+09:00",
-    "plainSummary": "키움증권, 평가손실 확대에 실적 부진…목표가 하향 [하나증권]",
-    "source": "에너지경제신문",
-    "publishedAt": "2026-11-02T08:00:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4yZ2trcVlOTXM4XzVIOFg1QWxFbUx3X0JPNVZsd0JZMjNNVkZuVXdvaXJZLVNzbnRSN1pWc19XcnBBVW1kMGJRSE85d3IwaXhDcUYyMEU2OTlndVo1WDc2bTJyTQ?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-depreciation-0eede3716404c7c0",
-    "type": "news",
-    "topicId": "news-depreciation",
-    "label": "비나선 택시, 3분기 550억 동 적자…인력 20% 감축",
-    "topic": "감가상각비 뉴스",
-    "detectedAt": "2026-11-02T10:40:06+09:00",
-    "plainSummary": "비나선 택시, 3분기 550억 동 적자…인력 20% 감축",
-    "source": "굿모닝베트남미디어",
-    "publishedAt": "2026-11-01T12:32:34+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwR1dEa1ZJRGxOb3ppLXdMLXpycHNOVkVDS1dhSlZod1ZZR0ZjdmMtRTQ4cS1ZQzJHN21OaHM5ekNwYkZwVG95MnE3M3ZIb1BndFRaMnhvSU5OZFVIVWdEU01sY0l1dVFTVU9hcldIWHE?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
-    "id": "news-depreciation-d724b25a1a2866ab",
-    "type": "news",
-    "topicId": "news-depreciation",
-    "label": "\"이걸 1천만 원대로 산다고?\"... 감가 맞은 연비 20.1km/L 하이브리드 세단에 ‘관심’",
-    "topic": "감가상각비 뉴스",
-    "detectedAt": "2026-11-02T10:40:06+09:00",
-    "plainSummary": "\"이걸 1천만 원대로 산다고?\"... 감가 맞은 연비 20.1km/L 하이브리드 세단에 ‘관심’",
-    "source": "토픽트리",
-    "publishedAt": "2026-11-01T12:57:00+09:00",
-    "articleUrl": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT21CTW1xVkNkeENwR1hYRmhSTk9LNXhaMUpNZVViN3g0OFRwTjZ0ckNzV1l6M1U4Qlota200QkJkT0EwU1V0TW52djZ0MElWbGl3cGpPMlFtUXpNS1BkOHN0bkY4R1UxanhkSm1oekQ4R3A5cXI1NFZ3OFZEdXBia2JOU0t5dVNv0gGQAUFVX3lxTE4wc0h0M1doV2dVMWVBN3d4MDhlMkUwZjVxTGtCdkI4QkZsMndnT1lORHBMa3U3MVNBazMxeE92MGlMOWZ0bm5MSTk1RHRiSVpMQ3ZFaERVYXRvNDRnc1lXYjB0R1I5TDVlelBtRVdXUG16emZYWVVONHdTVVVYVmR5Nm1TNE91OE1lalEzcE1sQQ?oc=5",
-    "tags": [
-      "전체"
-    ]
-  },
-  {
     "id": "news-ctpa-revision-2ec914aeff82ad57",
     "type": "news",
     "topicId": "news-ctpa-revision",
@@ -14883,6 +14553,516 @@
     "source": "Daily NTN",
     "publishedAt": "2026-12-31T06:00:00+09:00",
     "articleUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Hd2RkTWxMRjBwa1hLaE5yV0JzUXVrRkpLeks1N1RtU2ZDQWoyek5FbzlYT3V5cUpwZGZGanJPQUtlcVBRMXoycTdkTmI5SVVfLVoxTEd3X2FKNXFVVnZxN09aSC1Pay1nTHc?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-4a809cec9cf70f32",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "지방세기본법·지방세법 개정안, 일몰 앞두고 가까스로 본회의 통과",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "지방세기본법·지방세법 개정안, 일몰 앞두고 가까스로 본회의 통과",
+    "source": "KBS 뉴스",
+    "publishedAt": "2026-12-31T21:23:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsU3B3ZE1ONGZnRDBqNmh5TE1GTXNKV3dDaEpUZ3RWMlV4TEM4Q3huaDMxNk9ZNG8yNWdxTEZTd3RubGtLV01HR2IyR1I3bm1fRjBEenAyenhrem8?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-33fc7bead184f7dd",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "경기도, 소방재원 확보 지방세법 개정에 \"의미 있는 진전\"",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "경기도, 소방재원 확보 지방세법 개정에 \"의미 있는 진전\"",
+    "source": "OhmyNews",
+    "publishedAt": "2027-01-01T08:43:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMid0FVX3lxTE85Rnp3V2gwbUlfdWJtZUJidDhyQ1lnSUhyZmJwV3V6YmNPa0lrNjcyb0VGMjZLUnQ1LUY4dUlLX0hBZWE1bENmbGRndTRFLUxZMU9Gc0xvSVVHbnBDU0ZaRGJ6dHRlSGFZREZ0YUNVN1hyS1BpNkdR0gF0QVVfeXFMUFJVclpubGVMTVRibVhjQ0I4SzlVWGNEMTJyWGNWU1R1WENWTGxlTXRWSjFCakR4aDQ0X0h5UGtRZFBBb1plT1hSV2V4dFNkVjBZeUhNTGdVWHhBVUc3WnBjTDdaZjJCZXNtU0lzWXV3bGh0TzI?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-fb473808fd20c045",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "박용갑 의원 발의 지방세법 개정안 국회 통과…연 7조 원 지방재정 지원 연장",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "박용갑 의원 발의 지방세법 개정안 국회 통과…연 7조 원 지방재정 지원 연장",
+    "source": "https://www.sisaworld.kr/",
+    "publishedAt": "2027-01-01T11:26:54+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44Mkl0VlVvNnpDX1FWY19BX2tHX0ZpdU85Uy1yWDgybjJzNjlIcU4zYXp2TnRfTFNQRUhnYmhSNmFCMWxtWnNscERveE1kZTBsNUMwMzNHMkNNeXkya2xVY3B3b2gtNXBJY2c?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-0dcab61dc4de9ca7",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "지방세기본법·지방세법 일몰 4시간 전 국회 통과",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "지방세기본법·지방세법 일몰 4시간 전 국회 통과",
+    "source": "에너지경제신문",
+    "publishedAt": "2027-01-01T04:08:32+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EVFNteFRncDFhdkFNc2h1c1p4VTd0V2x4eUJFSnpaWWVoQlFmVkwzblFTSmNKRVNGNnRIU0ZaVG1NLXUxWW9fVEtva3ZWQXE0cmNXRm85R2xvX2EwSFlmNkxjRQ?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-b5258d4b65b7808c",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "(국회)국회 지방세기본법·지방세법 개정안 통과…연간 1조5000억원 재원 전환",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "(국회)국회 지방세기본법·지방세법 개정안 통과…연간 1조5000억원 재원 전환",
+    "source": "콜뉴스24",
+    "publishedAt": "2026-12-31T20:57:01+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15ZldBenhxSm9kd2xMUmRBbzRWbXRyc3ZFTV9SYUdaQUlfaXVWV3BzdlhQMlBUN2JSTVp3cUxEbU5aZjdMSWxkYTlJMkMyYWtGSXFuVzl6UWdEelNvTXR2N19qdlVMLVZRNjBxcg?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-23cfff8f3425cf58",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "지방세기본법·지방세법, 일몰 4시간 남기고 가까스로 국회 통과(종합)",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "지방세기본법·지방세법, 일몰 4시간 남기고 가까스로 국회 통과(종합)",
+    "source": "연합뉴스",
+    "publishedAt": "2026-12-31T20:27:52+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5vTGVaZVJvYUF0SUxCdEREVTZHSEc2eTN6UGlWbGhhbng3VFRzd1hQSWZHaXRQYTZ2Uzg3dnduQmMwSFpBQXR1MW5vRVVSeklmUWdWYmEtUW5nS0HSAWBBVV95cUxQeVczOXUyc19NbHE2WjZGbXdiSk52c3Y5cjE2V3hhVWFrUXppQVpSaEx6ZzhZWnMtSU5MMVdQc0dHQWZ0c0MwMV9jWkRBVXhfOXhuLVVQNWhZMEZGbHk5QWI?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-61b159aa379d5d3c",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "경기도, 지방세법 개정안 국회 통과 환영…추미애 지사 제안 이어 소방공무원 인건비 전면 국고 지원 촉구",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "경기도, 지방세법 개정안 국회 통과 환영…추미애 지사 제안 이어 소방공무원 인건비 전면 국고 지원 촉구",
+    "source": "월드장애인사랑뉴스",
+    "publishedAt": "2027-01-01T09:00:46+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05ZjVvcEd1bjMxd1NwVGNWc1dOUVVITXM4LXRONUFyU3E1UEdkQkJsMm11aURsY0s3djAycVZxU0FWdElGUW9MWjNtNmk3b0w3NGRyS0o5NUZwS0xWZy0ya2x0ZG16MWpodzZnUGlLUQ?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-9bbb336112dde8b8",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "국회, 지방세법 개정안 극적 처리…1조5000억원 지방재정 일몰 막았다",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "국회, 지방세법 개정안 극적 처리…1조5000억원 지방재정 일몰 막았다",
+    "source": "글로벌이코노믹",
+    "publishedAt": "2026-12-31T21:25:47+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOdnJTLXE4UEZObXVJUmxaT3BsVklGZWlXRzEwUkNfS2ttY2RWNnNqSS1VdVdpRmhhYU1fSF8wYkFsSFFyOGpsN0FyTmlLbHlaZDBXVml2T3lZRVJpaXJZd3RnNjFCTUQwRWRyX2o0MDVUdnR2NmJucGJlM2QyWmZoZUttZjc?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-66f6fdd5592f10bb",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "여야, 사흘 만에 필버 대치 종료…일몰 4시간 앞두고 지방세법 극적 통과",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "여야, 사흘 만에 필버 대치 종료…일몰 4시간 앞두고 지방세법 극적 통과",
+    "source": "주간조선",
+    "publishedAt": "2026-12-31T21:08:22+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HUUFvLXRqMm01ZGVLemtBbFRiVHdTVDBwUXNDQS1DdVhKUjNzQWgwdjA1SnIwa2N0ZTR4Wnd0MGh5S3hQaTFmMXdnQTI3UzFiTkh0YU1UbmxRa041czVVMkxqVUlDMlhOWUZz?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-d557bd8da67d5145",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "경기도, 지방세법 개정안 국회 통과 환영… 소방공무원 인건비 국고 지원 법제화 촉구",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "경기도, 지방세법 개정안 국회 통과 환영… 소방공무원 인건비 국고 지원 법제화 촉구",
+    "source": "중앙뉴스타임스",
+    "publishedAt": "2026-12-31T21:27:49+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WTWE4eVkySlRyV0NrX0FRMTBXMXNqMW93VURVOHZOMERLV3hkZGQ2cHRjWHNINUdHRVdJTDk0TDhSVF85UGJLVC13RUlHUkllbFVOQWRDTkpoM1BLMTd2czdyVjg?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-9ff78f6ee7b07cae",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "지방세기본법·지방세법, 여야 막판 합의로 국회 본회의 통과",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "지방세기본법·지방세법, 여야 막판 합의로 국회 본회의 통과",
+    "source": "KB Think",
+    "publishedAt": "2026-12-31T20:34:03+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tOVY4NUk3VDBKS0dtaVQxWmxuOVB4amxFaVQ2cUxnV0dBZjlMMTFQUlhaUDBicmZSdW9KV1l4ZVV0OGdwTlBuZEpnSFRwTXU5VGsyZl80cTY5MkZjVk1WOUFrVnRzQ1JtQWFsb2lrOHFWZw?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-2b221e83e4967992",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "지방세기본법·지방세법 일몰 4시간 앞두고 본회의 통과",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "지방세기본법·지방세법 일몰 4시간 앞두고 본회의 통과",
+    "source": "경향신문",
+    "publishedAt": "2026-12-31T22:00:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZa2lCMmxyTFlITzhrZnczSENTMU1FWTFhZ1VIV2VkRXFTREY0V0lxcFVpMThGWTJaVXBJSFhmZFVtbGlBNlBJMTBoc3FXV0h4Q2V1d25fX2dBd9IBX0FVX3lxTE11aW5TeDJLWHVZRGRWekJMd2tudThVWHN4bTVQTFFSQndzbDR3Q0tNR2tpbVBMeXU0ZWhQb0ZWS1ZSakhCZHhEckMxbWxHODUwM0Q4WWdsUG5fUnVVTkxz?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-4000ef2e9b8abcb4",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "경기도, 지방세법 개정안 통과 환영...\"소방 인건비 전면 국고 지원해야\"",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "경기도, 지방세법 개정안 통과 환영...\"소방 인건비 전면 국고 지원해야\"",
+    "source": "경인종합일보",
+    "publishedAt": "2026-12-31T21:36:58+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FTk5ENXpwMWpvTmo1R1hhUElIT0FRa1c5MUJmTkNyUF9RWmRUWWNDRlpOLVBXb251TnctTHRSWlRWZVFQTFJ4SzhXV0R6RGc4QXhqd3A0T1RzMzBRZVFmVDBHVFRHTWd5bWN4Ti1n?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-bac95ed3292017b9",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "지방세법 등 일몰법 5건 국회 통과…나머지 3건 폐기 수순",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "지방세법 등 일몰법 5건 국회 통과…나머지 3건 폐기 수순",
+    "source": "JTBC",
+    "publishedAt": "2026-12-31T20:42:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBWNUd2bW1UMWE3NEFNdkRBck1mZ2cxaWxDaTEzSk85dG9xWThxVFF1UG0zSUlMSUZqYk1BYVROOWhVVGNTM1VaSTJudE1fR2RyUlBkTQ?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-tax-law-revision-e7f88da5ebceeda1",
+    "type": "news",
+    "topicId": "news-tax-law-revision",
+    "label": "경기도, 소방 재원 확충 지방세법 개정 환영…\"국고 지원 법제화 시급\"",
+    "topic": "세법개정안 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "경기도, 소방 재원 확충 지방세법 개정 환영…\"국고 지원 법제화 시급\"",
+    "source": "아시아경제",
+    "publishedAt": "2027-01-01T10:36:32+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKSElURzduNGwyR1psdVVwYmkySmZXT0xzMGk1bTZKLVNiVkpsT3hCZlVKbER4ek1EZGRYQjFOMi1LQU8zRkJCSjFod2Y5VWNoRVpkUVhEdV9lS1NCRkllMQ?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-ctpa-revision-595a9d986afe4010",
+    "type": "news",
+    "topicId": "news-ctpa-revision",
+    "label": "송옥주 의원 \"5000억 과세는 농업인 피해” 조세특례제한법·농협법 개정안 제출",
+    "topic": "조세특례제한법 개정 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "송옥주 의원 \"5000억 과세는 농업인 피해” 조세특례제한법·농협법 개정안 제출",
+    "source": "서울뉴스통신",
+    "publishedAt": "2026-12-31T14:42:02+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KWmJacFFxcGNCTnVLeEoyUGZzcjM0NE5UTkxfVVhfNXpVT1QxdXdkMnhiRC1tZlhIckRSaWo2ckg4MW10TDR1YWFGUngyUTNON2RSbUxZZzBMZi0zOExkaEl3NkhrLVNoZHl5cg?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-ctpa-revision-e73232ee3d2043b5",
+    "type": "news",
+    "topicId": "news-ctpa-revision",
+    "label": "농협 상호금융 추가이자 과세 막는다…국회서 입법 추진",
+    "topic": "조세특례제한법 개정 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "농협 상호금융 추가이자 과세 막는다…국회서 입법 추진",
+    "source": "한국농어민신문",
+    "publishedAt": "2026-12-31T15:24:12+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5VRFJYZWItUVdKeEQxSG5BNHIxcTU0STFRN2h3TE1xNUxEeC1XSWxIaWVuZDlPQUkxUm5reHVnMkpsbDN3WVA2ejlReWlrdnlpbk9XLVVtRjdncnBGZ0d4THhmay1PNktNYXNVVA?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-ctpa-revision-0c238184bf04af0b",
+    "type": "news",
+    "topicId": "news-ctpa-revision",
+    "label": "송옥주 의원, 농협 상호금융 추가이자 과세 막는 입법 추진",
+    "topic": "조세특례제한법 개정 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "송옥주 의원, 농협 상호금융 추가이자 과세 막는 입법 추진",
+    "source": "화성저널",
+    "publishedAt": "2026-12-31T14:47:18+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5UOHlDakRJc2w2b3pFankxLTJXcE9LdnZCMUxGVVZnblplbDVCREJuYXJJOEdPUzFyN1RvSGNLN2VIbDJybmQxMXJyRUNlVjQyZnFJU3ExZDRWZkwtZVZsdjVneVlQZw?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-ctpa-revision-7656501facc553be",
+    "type": "news",
+    "topicId": "news-ctpa-revision",
+    "label": "농협 상호금융 추가이자 비용 인정…송옥주, 농협법·조특법 개정안 발의",
+    "topic": "조세특례제한법 개정 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "농협 상호금융 추가이자 비용 인정…송옥주, 농협법·조특법 개정안 발의",
+    "source": "불탑뉴스",
+    "publishedAt": "2026-12-31T17:06:45+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJdXBQcnV5NGZGaGJ4V3k3Ri1PTXN5dndxTzE3V2NuQ0VLbHdoTXY4cUVRM1dJcGxZM25zdHFRd2VDendMWEMxMEhFaV9UTzY3ZXlrTmtpd1BnV2J0SGc?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-ctpa-revision-5a8fdfb3b5518f88",
+    "type": "news",
+    "topicId": "news-ctpa-revision",
+    "label": "송옥주 의원, 농협 추가이자 5,000억 원 과세 논란 해결 나서…농업인 보호 위한 개정안 2건 대표발의",
+    "topic": "조세특례제한법 개정 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "송옥주 의원, 농협 추가이자 5,000억 원 과세 논란 해결 나서…농업인 보호 위한 개정안 2건 대표발의",
+    "source": "월드장애인사랑뉴스",
+    "publishedAt": "2026-12-31T16:09:20+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rTWhRSUxwR3JpTWJYdEpmdjRQLUp4bXNMdURjQ3ZnZ2JyNTJLZlVTWWRSOWMyNUxtdHNBaFhkU2FkckhmUGdwQ0RCbkRWbUpfYkRIVmI5ZnZRUFlKQjJmMG1CNXp0YTA1T0c1eTJZRQ?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-ctpa-revision-9887e762eece3624",
+    "type": "news",
+    "topicId": "news-ctpa-revision",
+    "label": "송옥주 의원, 농협 ‘추가이자 인정’ 개정안 발의",
+    "topic": "조세특례제한법 개정 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "송옥주 의원, 농협 ‘추가이자 인정’ 개정안 발의",
+    "source": "이뉴스투데이",
+    "publishedAt": "2026-12-31T15:34:46+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DeFYyVXNJVzRrRGhUNVhXdWs5SjNWRTIzMENOYmFOcW9OOTVXRkpWekppR0xhYllhWmxQc2J2eV9SZHdOLVJnY1NfdmQ4N3FhLVJLSExRTDgzZWI4ZHFuQ1k5WUNnOFY5c3ZlNUF1VE3SAXRBVV95cUxQTFBZMmpUeUp0Wl95c0xXYjg2UXQ5bWhIWWlVRzlEbHRtNVZfOG1lUWctcE9sb2lOVGdGWHBzd1hOX1R1dm5kRlNYUVU0Zll5em93T2xEOVp3LTVDVUpXV0Vxd0hYbmgzMmEyTWtCVndzdUZqZg?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-ctpa-revision-345d7c7dc8204ecf",
+    "type": "news",
+    "topicId": "news-ctpa-revision",
+    "label": "송옥주 의원, 지역 농·축협 경영 안정 위한 상호금융 과세 개선 추진",
+    "topic": "조세특례제한법 개정 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "송옥주 의원, 지역 농·축협 경영 안정 위한 상호금융 과세 개선 추진",
+    "source": "아주경제",
+    "publishedAt": "2026-12-31T15:11:55+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5kWnctdFRUdTE2a0Z4Wk1oVGZGTFRhU05QUHFnbEhFQ1V4RkQxYzVkNktmaXFFb3ZyS0NVeURFbEZ2S21Tdks5T2RXMGRzZy1vSnhYM3NrN004Zw?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-invest-credit-762082d2f94dc0da",
+    "type": "news",
+    "topicId": "news-invest-credit",
+    "label": "[27년 달라지는 경제제도①] 국내생산 세액공제 신설…지방 투자·제조업 AI 전환 지원 확대",
+    "topic": "통합투자세액공제 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "[27년 달라지는 경제제도①] 국내생산 세액공제 신설…지방 투자·제조업 AI 전환 지원 확대",
+    "source": "인더뉴스",
+    "publishedAt": "2027-01-01T00:04:42+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FY01wdG5GbzVoNmpIU05IN09HNTZwaEs1S0xjU0JOUFN3WjdVUkxZRS1EeFI4Z1RpMEt1RHZoTWwtd2ItWEdyMFV4TkJLbXZlblhpYzBfN2tmd0VtUmp3cl9KM0M?oc=5",
+    "tags": [
+      "통합투자세액공제"
+    ]
+  },
+  {
+    "id": "news-invest-credit-4f67c9e5a6a3bceb",
+    "type": "news",
+    "topicId": "news-invest-credit",
+    "label": "2027년 국내생산세액공제 신설·지방 R&D 세제 우대… 제조 AI·피지컬 AI 실증 본격화",
+    "topic": "통합투자세액공제 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "2027년 국내생산세액공제 신설·지방 R&D 세제 우대… 제조 AI·피지컬 AI 실증 본격화",
+    "source": "기계신문",
+    "publishedAt": "2026-12-31T11:05:13+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ob1lTTHNYb3BxMll3aTdMZFJSRUpFZUU5Y1ZnSjA5SEQ4Ykh2c1FIZGZVWFZqcEduOE16ZGFpVXlfYlRsTDFmOHZERXBFbVk0VTZXSlpQel90RU9QcFdZTHZBZnBCaVE?oc=5",
+    "tags": [
+      "통합투자세액공제"
+    ]
+  },
+  {
+    "id": "news-invest-credit-44387c55c0c52e3b",
+    "type": "news",
+    "topicId": "news-invest-credit",
+    "label": "[새해 달라지는 것] 근로장려금 대상·지급액 확대…월세공제 한도 늘려",
+    "topic": "통합투자세액공제 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "[새해 달라지는 것] 근로장려금 대상·지급액 확대…월세공제 한도 늘려",
+    "source": "연합뉴스",
+    "publishedAt": "2026-12-31T10:00:09+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBBSmhESnpVLUZabUFqTGdFNHJRa1l3MFc2b1JKS0Vfblhwc08tMGZUWk1UczNOeHk1VElDaGRhZXRQY2ZOODJUTEplakVUNjJnSWJFdVBHM0dSZlROUDB2YdIBYEFVX3lxTFBBSmhESnpVLUZabUFqTGdFNHJRa1l3MFc2b1JKS0Vfblhwc08tMGZUWk1UczNOeHk1VElDaGRhZXRQY2ZOODJUTEplakVUNjJnSWJFdVBHM0dSZlROUDB2YQ?oc=5",
+    "tags": [
+      "통합투자세액공제"
+    ]
+  },
+  {
+    "id": "news-invest-credit-03dce0c807acbadf",
+    "type": "news",
+    "topicId": "news-invest-credit",
+    "label": "세액공제 2027년부터 국내생산·AI 투자까지 확대",
+    "topic": "통합투자세액공제 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "세액공제 2027년부터 국내생산·AI 투자까지 확대",
+    "source": "재경일보",
+    "publishedAt": "2027-01-01T07:50:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1Hc2djTjRXY2FoblE1MFlJU2R6M0Fka1ZWdWt5MnBJUWc1Mm1QNTNhanBsdUpnT0QzamxMNjlOYmpJZEVvSkRkdksyVQ?oc=5",
+    "tags": [
+      "통합투자세액공제"
+    ]
+  },
+  {
+    "id": "news-sme-credit-aa1b2006dea9d095",
+    "type": "news",
+    "topicId": "news-sme-credit",
+    "label": "etaxkorea",
+    "topic": "중소기업 특별세액감면 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "etaxkorea",
+    "source": "조세금융신문",
+    "publishedAt": "2026-12-26T09:00:01+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBnT21GdzlkWmlvMWdCeUhSUnNKRlItSFJOY2tZSWNKa29GYTlsQmF0VzhpSXpIdVhXZFlRaUgzNkRTYzVnUE5ic1V2cjJvYVh3VjdMYWNOX2V1LUFpWWhEUQ?oc=5",
+    "tags": [
+      "중소기업특별세액감면"
+    ]
+  },
+  {
+    "id": "news-foreign-credit-b48761bb6179a384",
+    "type": "news",
+    "topicId": "news-foreign-credit",
+    "label": "조세일보 세금신고가이드",
+    "topic": "외국납부세액공제 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "조세일보 세금신고가이드",
+    "source": "조세일보",
+    "publishedAt": "2026-12-31T17:56:08+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObXpZMUk1ODNHV0pJcjJTUlhFVWl2cG55dkYyRnVKY3ZxQV80dy0wUUE0TDZZeTEwYWFuNXVzSXh6U2VSeWY5eFlVQnliRWYxVFg5SXFRWU83VzJfSEcxMUk0cWxhYUQxcVVPbndSMGxSTzdUaUxwLTY1a0cwLWZMYWpsTFM3WEFscFNFVDhKWF9IckZqb0FxVU40SjZoa0thc1Vibg?oc=5",
+    "tags": [
+      "외국납부세액공제"
+    ]
+  },
+  {
+    "id": "news-foreign-credit-4bad8dc7f37c405d",
+    "type": "news",
+    "topicId": "news-foreign-credit",
+    "label": "대법 '외국납부세액공제 계산시 괌은 미국과 별개 국가로 봐야'",
+    "topic": "외국납부세액공제 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "대법 '외국납부세액공제 계산시 괌은 미국과 별개 국가로 봐야'",
+    "source": "뉴스통",
+    "publishedAt": "2026-12-31T13:52:30+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTE96dmpBcTlRSzN5SWFyMEpDaE9maTc0QnhYaDY0NnZwSlNta0NsLUw3TGtRSTFKUjNDWFBFbjlaMUpieS1fZmFlV3NaYkNsUk5aS1AyaHNrek9vZVZnT0wwdldDQktpNUl0bEtZLWxXSHV0Y2RabEs5ZDRWQ1FWc1I3b0pReXpnMk5EWWN4Y1ZvR0NjU2RfdFA2SDV0bk1NdWpYMTQyNzRPRlQ2MWt2S0ZTVlZPX1hPTGcyZUpfR2F5ZWM?oc=5",
+    "tags": [
+      "외국납부세액공제"
+    ]
+  },
+  {
+    "id": "news-construction-95fd86c9ac3df817",
+    "type": "news",
+    "topicId": "news-construction",
+    "label": "김성은 주건협 회장 \"지방 스트레스 DSR 제외·미분양 세제 지원 추진\"",
+    "topic": "건설업 세제 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "김성은 주건협 회장 \"지방 스트레스 DSR 제외·미분양 세제 지원 추진\"",
+    "source": "마켓인",
+    "publishedAt": "2026-12-31T11:14:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vd3hZRUVuVjI5WG9heTNJdzVDN3d3VE9PRnFLUy1HY2FBTk5NOFRoVUJxRlRSN0hMU280Q2FCb0RIS281VnRLVzBnbUlYLVBYckl1bEdZLWg5dXRwejUxNkFVYVFieFZ2V0d4eFdPMU40Vk0?oc=5",
+    "tags": [
+      "construction"
+    ]
+  },
+  {
+    "id": "news-disabled-levy-84642577822f291c",
+    "type": "news",
+    "topicId": "news-disabled-levy",
+    "label": "전북특별자치도장애인재활협회, 고용부담금 감면 ‘연계고용’으로 지역 장애인 일자리 확대",
+    "topic": "장애인고용부담금 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "전북특별자치도장애인재활협회, 고용부담금 감면 ‘연계고용’으로 지역 장애인 일자리 확대",
+    "source": "전북도민일보",
+    "publishedAt": "2026-12-28T14:59:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRm1TTmlKQ0VHVXNDclBaWkpQcVJPQk9vZnBfano1X0laRVJDRUxBWG5aaldGRnJvZWFJWmZoUGNfMG5HeTdXenpXSzJqeTNMVTJOVkJsRUFLZ19Md3NaclJ1OXNRTHFyU2RuQXFWbXFQZzZWWTZqNFg2Z1gzN0hVejlwUVd5eUE?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-disabled-levy-c1254fac5a0cb77b",
+    "type": "news",
+    "topicId": "news-disabled-levy",
+    "label": "​장애인 의무고용률과 부담금 동반 인상 대비 에프앤비네트웍스 ‘한국장애인고용정보센터’ 컨설팅 지원",
+    "topic": "장애인고용부담금 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "​장애인 의무고용률과 부담금 동반 인상 대비 에프앤비네트웍스 ‘한국장애인고용정보센터’ 컨설팅 지원",
+    "source": "피앤피뉴스",
+    "publishedAt": "2026-12-29T09:00:17+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WM0c2LXA5UE9heHVQZHhfMDNoQzRWRF9Fbl82QTNPV25lTG1wdDB5eTZQcDlkdXlONm5QcnJlMGppcHFzdzVwNG1PR3BrNXJzN0JEclMwaG1FZEZJaEHSAVZBVV95cUxPVENsZHJjTk5WVzVGb05mc2tNY2haT1BwUmhUR3p1OXJZMk1ZSEVHY0xpREFIQWl4ZWdQQWlyNUl4UUplUmlJaUt2SmtHRENTQ0l2UEJidw?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-depreciation-b9c3746d337e3e10",
+    "type": "news",
+    "topicId": "news-depreciation",
+    "label": "G90 연두색 번호판 면제 개인사업자도 새해 출고면 감가상각 한도가 700만원이다",
+    "topic": "감가상각비 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "G90 연두색 번호판 면제 개인사업자도 새해 출고면 감가상각 한도가 700만원이다",
+    "source": "래디언스리포트",
+    "publishedAt": "2026-12-31T19:41:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPWDk0VHBGaHAyVGR0N3Y5eXJ0djR4dzJ1Q0pCOTVTaEl4U0tkSXM2T0VRdndScTBONXp5Wi1wam4tSXhKcTBYamViWXR2bllaMm9mRFl6RTJza1puckx6TnV2QVR5dUwtaUlDbVNBOUjSAXRBVV95cUxQZmNlNi1iOUdadDJIYnA4YzRzQXhrNVNQU0lkbFpDdHZHb1h1N3pmeVlXRDhzc1FyOVBVSHVmQjBCbEpjRFRhRVJkVzVnMWhzOWxicHdxWnYtdHpMZmozLTBfb1JNZDNfdEtrOUQ4TUdoa2wyTA?oc=5",
+    "tags": [
+      "전체"
+    ]
+  },
+  {
+    "id": "news-depreciation-586254ac1b8e6750",
+    "type": "news",
+    "topicId": "news-depreciation",
+    "label": "주차장·약국 가업상속공제 제외…업무용 전기차 감가상각 1000만원 [새해 달라지는 것]",
+    "topic": "감가상각비 뉴스",
+    "detectedAt": "2027-01-01T11:49:05+09:00",
+    "plainSummary": "주차장·약국 가업상속공제 제외…업무용 전기차 감가상각 1000만원 [새해 달라지는 것]",
+    "source": "뉴시스",
+    "publishedAt": "2026-12-31T10:00:00+09:00",
+    "articleUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE41MTMzclhPRmwxNVhNRXkzWGozTG90Z2FlalhIR3IyRG1acGowcjhsNnFGSkUzbnFmQ0hTUEpYMnVLNV9vbnFZdm9lZzRUamloUHJvZ3NhR2M3ajJYbFhXZw?oc=5",
     "tags": [
       "전체"
     ]
